@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 2: Classification for Customer Churn</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../">
+<div class="module-head wrap">
+  <div class="eyebrow muted">Module 2 · Supervised learning: classification · about 3 hours</div>
+  <h1>Classification for Customer Churn</h1>
+  <p class="muted">By the end you can build a model that scores each customer's risk of leaving, judge it with the right metrics, and choose a cut-off that maximizes the profit of a retention campaign.</p>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#learn">1 · Learn</a><a href="#case">2 · Case</a><a href="#data">3 · Data</a><a href="#lab-section">4 · Lab</a><a href="#practice">5 · Practice</a><a href="#materials">6 · Materials</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="learn">
+  <h2>1 · Learn: classification and logistic regression</h2>
+  <p>In <strong>classification</strong> the outcome is a category, such as <em>churned</em> or <em>stayed</em>, <em>fraud</em> or <em>legitimate</em>, <em>buys</em> or <em>doesn't buy</em>. Most classifiers output a <strong>probability</strong>, and the business then chooses a <strong>threshold</strong> that turns probabilities into actions.</p>
+  <p><strong>Logistic regression</strong> is the workhorse classifier. It computes a weighted score like linear regression, then squeezes it into a probability between 0 and 1:</p>
+  <div class="formula">score = b<sub>0</sub> + b<sub>1</sub>·tenure + b<sub>2</sub>·monthly charges + …  &nbsp;&nbsp;→&nbsp;&nbsp; P(churn) = 1 / (1 + e<sup>−score</sup>)</div>
+  <p>A positive coefficient raises the churn probability; a negative one lowers it.</p>
+
+  <h3>Try it: score to probability</h3>
+  <div class="two-col">
+    <canvas id="sig-canvas" width="520" height="260" style="width:100%;border:1px solid var(--line);border-radius:8px;background:#fff" aria-label="Logistic curve"></canvas>
+    <div>
+      <label>Customer's score: <strong id="score-val"></strong><br><input id="score" type="range" min="-6" max="6" step="0.1" value="0" style="width:100%"></label>
+      <p>Predicted churn probability: <strong id="prob-val"></strong></p>
+      <label>Call threshold: <strong id="thr-val"></strong><br><input id="thr" type="range" min="0.05" max="0.95" step="0.01" value="0.5" style="width:100%"></label>
+      <p>Decision: <strong id="decision"></strong></p>
+    </div>
+  </div>
+
+  <h3>How to judge a classifier</h3>
+  <div class="grid">
+    <div class="card"><h3>Confusion matrix</h3><p>Counts of correct and wrong predictions in each class: true/false positives and negatives.</p></div>
+    <div class="card"><h3>Precision &amp; recall</h3><p><strong>Precision:</strong> of the customers we flag, how many really churn? <strong>Recall:</strong> of all churners, how many did we catch?</p></div>
+    <div class="card"><h3>ROC AUC</h3><p>How well the model ranks churners above non-churners across all thresholds. 0.5 = coin flip, 1.0 = perfect.</p></div>
+  </div>
+</section>
+
+<section class="block" id="case">
+  <h2>2 · Case: ConnectCo's retention campaign</h2>
+  <div class="two-col">
+    <div>
+      <p>ConnectCo sells phone and internet subscriptions. About <strong>one in three</strong> customers cancels within a year, and winning a new customer costs five times more than keeping one.</p>
+      <p>The retention team can phone at-risk customers and offer a discount. Each call plus discount costs about <strong>$40</strong>. A customer who stays is worth about <strong>$300</strong> in future profit, and the offer persuades about half of the would-be churners.</p>
+      <p>The head of retention asks: <em>"Give me a list of who to call this month, and tell me what drives customers to leave."</em></p>
+    </div>
+    <div>
+      <h3>Stakeholders</h3>
+      <ul>
+        <li><strong>Head of retention:</strong> limited call-center capacity and budget.</li>
+        <li><strong>Finance:</strong> wants the campaign to be profitable, not just accurate.</li>
+        <li><strong>Product team:</strong> wants to know which service problems cause churn.</li>
+      </ul>
+      <h3>Questions to keep in mind</h3>
+      <ul>
+        <li>Which mistake is more costly: calling a loyal customer, or missing a churner?</li>
+        <li>Is it fair to offer discounts only to some customers?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data">
+  <h2>3 · Data: <code>telecom_churn.csv</code></h2>
+  <p>3,000 subscribers, one row each, with whether they cancelled in the following 90 days. Synthetic data modeled on typical telecom churn studies.</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>Column</th><th>Type</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>customer_id</td><td>text</td><td>Unique customer ID (not used as a feature)</td></tr>
+      <tr><td>tenure_months</td><td>number</td><td>Months as a customer (1 to 72)</td></tr>
+      <tr><td>contract</td><td>category</td><td>Month-to-month, One year, Two year</td></tr>
+      <tr><td>internet_service</td><td>category</td><td>Fiber, DSL or None</td></tr>
+      <tr><td>monthly_charges</td><td>number</td><td>Current monthly bill, $</td></tr>
+      <tr><td>support_calls_90d</td><td>count</td><td>Calls to customer support in the last 90 days</td></tr>
+      <tr><td>payment_method</td><td>category</td><td>Card (auto), Bank transfer (auto), Electronic check, Mailed check</td></tr>
+      <tr><td>paperless_billing</td><td>0/1</td><td>1 if the customer receives bills online only</td></tr>
+      <tr><td>senior_citizen</td><td>0/1</td><td>1 if the customer is 65 or older</td></tr>
+      <tr><td>churned</td><td>0/1</td><td><strong>Target:</strong> 1 if the customer cancelled in the next 90 days</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Preview</h3>
+  <div class="data-preview" data-file="telecom_churn.csv" data-rows="8"></div>
+</section>
+
+<section class="block" id="lab-section">
+  <h2>4 · Lab: build the churn model</h2>
+  <p>The code below runs <strong>in your browser</strong> using real Python. Edit any cell and run it again to see what changes.</p>
+  <div class="lab-toolbar">
+    <button class="btn" id="run-all">▶ Run all cells</button>
+    <button class="btn ghost" id="restart">Restart Python</button>
+    <span id="py-status" data-state="idle">Python starts when you run your first cell</span>
+  </div>
+  <div id="lab"></div>
+</section>
+
+<section class="block" id="practice">
+  <h2>5 · Practice</h2>
+  <ol>
+    <li><strong>Costs change the answer.</strong> Set <code>CALL_COST = 100</code>. What happens to the best threshold and the number of customers called? Explain why.</li>
+    <li><strong>Try a decision tree.</strong> Replace the logistic regression with <code>DecisionTreeClassifier(max_depth=4)</code> from <code>sklearn.tree</code>. Compare ROC AUC. Which model would you rather explain to the head of retention?</li>
+    <li><strong>Capacity limit.</strong> The call center can make only 100 calls. Which 100 test customers would you call, and how much profit does that earn?</li>
+    <li><strong>Write to the head of retention.</strong> Name the three features that most raise churn risk and suggest one product change for each.</li>
+  </ol>
+  <div class="callout"><strong>Discussion:</strong> A model with 74% accuracy sounds mediocre. Why is accuracy the wrong yardstick here, and what would a model that predicts "nobody churns" score?</div>
+</section>
+
+<section class="block" id="materials">
+  <h2>6 · Materials for offline practice</h2>
+  <ul class="dl-list">
+    <li><span class="ext zip">ZIP</span><a href="../../downloads/02-classification-churn.zip" download>Everything for Module 2</a><span class="muted small">notebook + data + slides</span></li>
+    <li><span class="ext ipynb">IPYNB</span><a href="../../downloads/02-classification-churn/02-classification-churn.ipynb" download>Lab notebook</a></li>
+    <li><span class="ext csv">CSV</span><a href="../../downloads/02-classification-churn/telecom_churn.csv" download>telecom_churn.csv</a></li>
+    <li><span class="ext pptx">PPTX</span><a href="../../downloads/02-classification-churn/02-classification-churn-slides.pptx" download>Lecture slides</a></li>
+  </ul>
+  <p class="small muted">New to Jupyter? See <a href="../../setup.html">Offline setup</a>. Previous: <a href="../01-regression-marketing/index.html">← Module 1 · Linear Regression for Marketing Decisions</a> · <a href="../03-trees-supreme-court/index.html">Module 3 · Decision Trees and Ensembles →</a></p>
+</section>
+</main>
+<script src="../../assets/js/data/telecom_churn.js"></script>
+<script src="cells.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="../../assets/js/runner.js"></script>
+<script>
+// Score -> probability widget.
+(function () {
+  const cv = document.getElementById("sig-canvas"), ctx = cv.getContext("2d");
+  const score = document.getElementById("score"), thr = document.getElementById("thr");
+  const W = cv.width, H = cv.height, pad = 36;
+  const px = (z) => pad + (z + 6) / 12 * (W - pad - 12), py = (p) => H - pad - p * (H - pad - 14);
+  const sig = (z) => 1 / (1 + Math.exp(-z));
+  function draw() {
+    const z = +score.value, t = +thr.value, p = sig(z);
+    ctx.clearRect(0, 0, W, H);
+    ctx.font = "12px Segoe UI, sans-serif"; ctx.fillStyle = "#5b6475"; ctx.strokeStyle = "#c9ced8";
+    ctx.beginPath(); ctx.moveTo(pad, 10); ctx.lineTo(pad, H - pad); ctx.lineTo(W - 12, H - pad); ctx.stroke();
+    ctx.fillText("score", W / 2, H - 8); ctx.fillText("1", 20, py(1) + 4); ctx.fillText("0", 20, py(0) + 4);
+    for (let k = -6; k <= 6; k += 2) ctx.fillText(k, px(k) - 5, H - pad + 15);
+    ctx.setLineDash([5, 4]); ctx.strokeStyle = "#b42318"; ctx.beginPath(); ctx.moveTo(pad, py(t)); ctx.lineTo(W - 12, py(t)); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = "#b42318"; ctx.fillText("threshold", W - 70, py(t) - 6);
+    ctx.strokeStyle = "#1f3a5f"; ctx.lineWidth = 2.5; ctx.beginPath();
+    for (let x = -6; x <= 6.001; x += 0.1) { const X = px(x), Y = py(sig(x)); x === -6 ? ctx.moveTo(X, Y) : ctx.lineTo(X, Y); }
+    ctx.stroke(); ctx.lineWidth = 1;
+    ctx.fillStyle = "#0f766e"; ctx.beginPath(); ctx.arc(px(z), py(p), 6, 0, 7); ctx.fill();
+    document.getElementById("score-val").textContent = z.toFixed(1);
+    document.getElementById("prob-val").textContent = (p * 100).toFixed(1) + "%";
+    document.getElementById("thr-val").textContent = (t * 100).toFixed(0) + "%";
+    document.getElementById("decision").textContent = p >= t ? "Call this customer" : "Don't call";
+  }
+  score.addEventListener("input", draw); thr.addEventListener("input", draw); draw();
+})();
+</script>
+</body>
+</html>

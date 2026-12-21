@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Class Competition · Applied Machine Learning in Business Analytics</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../">
+<script src="config.js"></script><!-- Instructor: edit competition/config.js for the invite link and dates -->
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Graded class competition</div>
+    <h1>HotelStay Cancellation Challenge</h1>
+    <p>Predict which hotel bookings will be cancelled. Submit your predictions, climb the live public leaderboard, and earn your mark on the hidden private leaderboard.</p>
+    <p id="cta"></p>
+  </div>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#overview">Overview</a><a href="#join">How to join</a><a href="#data">Data</a><a href="#evaluation">Evaluation</a><a href="#rules">Rules</a><a href="#grading">Grading</a><a href="#faq">FAQ</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="overview">
+  <h2>The business problem</h2>
+  <div class="two-col">
+    <div>
+      <p>HotelStay runs a city hotel and a beach resort. About <strong>four in ten bookings are cancelled</strong>, often at the last minute, leaving rooms empty that could have been sold. Revenue managers want to know, at booking time, how likely each reservation is to be cancelled so they can overbook carefully, ask for deposits, or send reminder offers.</p>
+      <p>Your task: build a model that gives every booking in the test set a <strong>probability of cancellation</strong>.</p>
+    </div>
+    <div>
+      <h3>Key dates</h3>
+      <table class="dict">
+        <tbody>
+          <tr><td>Competition opens</td><td data-c="opens"></td></tr>
+          <tr><td>Final submission deadline</td><td data-c="closes"></td></tr>
+          <tr><td>Short report due</td><td data-c="reportDue"></td></tr>
+          <tr><td>Weight in course grade</td><td data-c="weight"></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="join">
+  <h2>How to join</h2>
+  <ol class="steps">
+    <li>Create a free account at <a href="https://www.kaggle.com" target="_blank" rel="noopener">kaggle.com</a> (or sign in), and verify your phone number when Kaggle asks, which it requires before you can submit.</li>
+    <li>Open the <strong>class invite link</strong>: <span id="kaggle-link"></span>. Click <em>Join Competition</em> and accept the rules.</li>
+    <li>Tell us your Kaggle username so we can match the leaderboard to the class list: <span id="register-link"></span>.</li>
+    <li>Download <code>train.csv</code>, <code>test.csv</code> and <code>sample_submission.csv</code> from the competition's <em>Data</em> tab.</li>
+    <li>Start from the <a href="starter-notebook.ipynb" download>starter notebook</a>. It builds a simple baseline and writes <code>submission.csv</code>. Upload it under <em>Submit Prediction</em> and your public score appears within seconds.</li>
+  </ol>
+</section>
+
+<section class="block" id="data">
+  <h2>Data</h2>
+  <p><code>train.csv</code> has 10,000 past bookings with the answer (<code>is_canceled</code>). <code>test.csv</code> has 5,000 bookings without it: those are the ones you predict. Some values are missing, as in real data.</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>Column</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>booking_id</td><td>Unique booking ID (use it in your submission)</td></tr>
+      <tr><td>hotel</td><td>City or Resort</td></tr>
+      <tr><td>arrival_month</td><td>Month of arrival, 1 to 12</td></tr>
+      <tr><td>lead_time_days</td><td>Days between booking and arrival</td></tr>
+      <tr><td>weekend_nights, week_nights</td><td>Nights booked on weekends / weekdays</td></tr>
+      <tr><td>adults, children</td><td>Number of guests</td></tr>
+      <tr><td>market_segment</td><td>Online TA, Offline TA/TO, Direct, Corporate, Groups (TA = travel agent, TO = tour operator)</td></tr>
+      <tr><td>customer_type</td><td>Transient, Transient-Party, Contract, Group</td></tr>
+      <tr><td>guest_region</td><td>Domestic, Europe, North America, Asia, Other</td></tr>
+      <tr><td>deposit_type</td><td>No Deposit, Non Refund, Refundable</td></tr>
+      <tr><td>avg_daily_rate</td><td>Average price per night, $</td></tr>
+      <tr><td>is_repeated_guest</td><td>1 if the guest has stayed before</td></tr>
+      <tr><td>previous_cancellations</td><td>Earlier bookings this guest cancelled</td></tr>
+      <tr><td>booking_changes</td><td>Changes made to the booking</td></tr>
+      <tr><td>special_requests</td><td>Number of special requests (high floor, extra bed…)</td></tr>
+      <tr><td>parking_requested</td><td>1 if a parking space was requested</td></tr>
+      <tr><td>days_on_waiting_list</td><td>Days before the booking was confirmed</td></tr>
+      <tr><td>is_canceled</td><td><strong>Target</strong> (train only): 1 if the booking was cancelled</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="block" id="evaluation">
+  <h2>Evaluation and leaderboards</h2>
+  <p>Submissions are scored with <strong>ROC AUC</strong> (area under the ROC curve, covered in Module 2): 0.5 is random guessing, 1.0 is perfect. AUC measures how well you <em>rank</em> bookings, so submit probabilities, not 0/1 labels.</p>
+  <div class="two-col">
+    <div class="card"><h3>Public leaderboard (live)</h3><p>Scored on <strong>about 30%</strong> of the test set. Updates as soon as you submit. Use it for feedback, but don't chase it.</p></div>
+    <div class="card"><h3>Private leaderboard (final)</h3><p>Scored on the <strong>other 70%</strong>, hidden until the competition closes. <strong>Your grade comes from this one.</strong> Models tuned only to the public leaderboard usually drop here.</p></div>
+  </div>
+  <h3>Submission format</h3>
+  <p>A CSV with a header and exactly 5,000 rows, one per test booking:</p>
+  <pre class="formula">booking_id,is_canceled
+110003,0.82
+110007,0.15
+…</pre>
+  <p>Before the deadline, <strong>select up to 2 submissions</strong> on Kaggle's <em>My Submissions</em> page for final scoring. If you select none, Kaggle uses your best public scores.</p>
+</section>
+
+<section class="block" id="rules">
+  <h2>Rules</h2>
+  <ul>
+    <li><strong>Individual work.</strong> One Kaggle account per student; no teams. Do not share code or predictions with other students.</li>
+    <li><strong>Submission limit:</strong> 5 per day. This stops anyone from tuning to the public leaderboard by trial and error.</li>
+    <li><strong>Data:</strong> use only the competition data. No external data and no hand-labelling.</li>
+    <li><strong>Tools:</strong> any Python library is fine. AI assistants may be used only as the course policy allows, and must be acknowledged in your report.</li>
+    <li><strong>Reproducibility:</strong> your notebook must recreate your selected submission from the raw files.</li>
+  </ul>
+</section>
+
+<section class="block" id="grading">
+  <h2>Grading</h2>
+  <p>The competition is worth <strong data-c="weight"></strong> of the course grade:</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>Component</th><th>Weight</th><th>How it is assessed</th></tr></thead>
+    <tbody>
+      <tr><td>Private leaderboard score</td><td>60%</td><td>Scaled between the starter baseline (pass mark) and the class's top score. Beating the baseline is the minimum.</td></tr>
+      <tr><td>Notebook</td><td>20%</td><td>Clean, commented and reproducible. Shows data cleaning, feature engineering and validation.</td></tr>
+      <tr><td>Two-page business report</td><td>20%</td><td>Explains your model to HotelStay's revenue manager: key drivers of cancellation and one recommended action.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="block" id="faq">
+  <h2>FAQ</h2>
+  <p><strong>Why did my rank drop when the private leaderboard was revealed?</strong> The public leaderboard is a small sample. If you picked models because they scored well there, you may have overfit to it. Trust your own cross-validation.</p>
+  <p><strong>Where do I start?</strong> Run the starter notebook, then revisit Module 2: encode the categorical columns (deposit type is a strong clue), handle missing values, and try tree-based models.</p>
+  <p><strong>My submission failed.</strong> Check that it has 5,000 rows, the columns <code>booking_id,is_canceled</code>, and no missing values.</p>
+</section>
+</main>
+<script src="../assets/js/site.js"></script>
+<script>
+(function () {
+  const C = window.COMPETITION;
+  document.querySelectorAll("[data-c]").forEach((el) => (el.textContent = C[el.dataset.c]));
+  const soon = '<em class="muted">posted here when the competition opens</em>';
+  document.getElementById("kaggle-link").innerHTML = C.kaggleUrl ? `<a href="${C.kaggleUrl}" target="_blank" rel="noopener">join on Kaggle</a>` : soon;
+  document.getElementById("register-link").innerHTML = C.registerUrl ? `<a href="${C.registerUrl}" target="_blank" rel="noopener">registration form</a>` : "your instructor will share the form";
+  document.getElementById("cta").innerHTML = (C.kaggleUrl ? `<a class="btn" href="${C.kaggleUrl}" target="_blank" rel="noopener">Join the competition →</a> ` : "") +
+    `<a class="btn ghost" style="color:#fff;border-color:#fff" href="starter-notebook.ipynb" download>Starter notebook</a>`;
+})();
+</script>
+</body>
+</html>

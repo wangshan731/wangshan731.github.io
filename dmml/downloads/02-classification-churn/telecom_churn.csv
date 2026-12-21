@@ -1,0 +1,3001 @@
+customer_id,tenure_months,contract,internet_service,monthly_charges,support_calls_90d,payment_method,paperless_billing,senior_citizen,churned
+C100000,37,Month-to-month,None,18.0,0,Electronic check,0,0,0
+C100001,3,Month-to-month,Fiber,81.48,3,Electronic check,1,0,1
+C100002,15,One year,None,33.13,0,Card (auto),0,0,0
+C100003,22,Month-to-month,DSL,49.54,1,Bank transfer (auto),0,0,0
+C100004,2,Month-to-month,DSL,62.27,3,Electronic check,1,0,1
+C100005,30,Two year,Fiber,67.24,4,Mailed check,1,0,0
+C100006,37,Month-to-month,Fiber,65.7,5,Electronic check,1,0,0
+C100007,10,Month-to-month,DSL,38.06,0,Electronic check,1,1,0
+C100008,12,Two year,None,32.63,2,Electronic check,1,0,0
+C100009,17,One year,Fiber,74.84,3,Bank transfer (auto),0,0,0
+C100010,21,Month-to-month,DSL,60.15,0,Mailed check,1,0,0
+C100011,31,Month-to-month,DSL,39.92,0,Electronic check,1,0,0
+C100012,65,One year,None,33.67,1,Card (auto),0,0,0
+C100013,22,Month-to-month,Fiber,73.92,1,Electronic check,1,0,1
+C100014,7,Month-to-month,Fiber,83.19,3,Mailed check,1,0,1
+C100015,72,One year,Fiber,79.05,1,Mailed check,1,0,0
+C100016,49,One year,Fiber,76.69,3,Bank transfer (auto),1,0,0
+C100017,36,Month-to-month,None,18.0,1,Card (auto),1,0,0
+C100018,14,Two year,Fiber,79.7,0,Electronic check,1,0,0
+C100019,4,Month-to-month,Fiber,67.53,0,Card (auto),1,0,1
+C100020,1,Two year,None,51.48,1,Electronic check,1,0,0
+C100021,10,Month-to-month,DSL,73.75,1,Electronic check,0,0,0
+C100022,10,One year,None,55.01,0,Electronic check,1,1,0
+C100023,44,Month-to-month,Fiber,70.03,4,Electronic check,1,0,1
+C100024,23,Month-to-month,Fiber,78.35,2,Electronic check,0,0,1
+C100025,63,One year,Fiber,65.81,1,Electronic check,0,0,0
+C100026,19,Month-to-month,DSL,60.94,1,Bank transfer (auto),1,0,0
+C100027,7,Two year,DSL,59.86,1,Electronic check,1,1,0
+C100028,18,Two year,Fiber,91.05,1,Electronic check,1,0,1
+C100029,11,Month-to-month,DSL,61.93,1,Electronic check,1,0,1
+C100030,7,Month-to-month,Fiber,59.68,4,Bank transfer (auto),1,0,1
+C100031,1,Month-to-month,None,23.08,0,Mailed check,0,1,1
+C100032,23,Month-to-month,DSL,82.55,2,Bank transfer (auto),1,0,1
+C100033,54,Two year,Fiber,76.25,2,Electronic check,1,0,0
+C100034,1,Month-to-month,None,32.7,3,Electronic check,1,0,1
+C100035,2,Month-to-month,DSL,50.89,0,Electronic check,0,1,1
+C100036,17,One year,DSL,64.96,2,Electronic check,1,0,0
+C100037,4,Month-to-month,DSL,58.86,2,Bank transfer (auto),1,0,1
+C100038,14,Two year,None,26.03,0,Card (auto),0,1,0
+C100039,28,Month-to-month,Fiber,88.2,1,Card (auto),1,0,0
+C100040,1,Month-to-month,None,19.81,1,Bank transfer (auto),1,0,0
+C100041,23,Month-to-month,Fiber,84.7,2,Electronic check,1,0,1
+C100042,13,Month-to-month,Fiber,80.91,2,Card (auto),1,0,0
+C100043,52,Month-to-month,Fiber,87.13,2,Bank transfer (auto),0,1,0
+C100044,12,Two year,None,24.02,0,Electronic check,0,1,0
+C100045,33,One year,Fiber,55.35,1,Card (auto),0,0,0
+C100046,16,Month-to-month,Fiber,76.36,0,Electronic check,0,0,1
+C100047,10,Month-to-month,Fiber,71.53,4,Electronic check,0,0,1
+C100048,5,Month-to-month,Fiber,68.07,2,Card (auto),1,1,1
+C100049,57,Two year,None,31.92,1,Mailed check,1,0,0
+C100050,10,Month-to-month,DSL,31.52,2,Mailed check,0,1,0
+C100051,72,One year,DSL,55.67,0,Mailed check,1,0,0
+C100052,15,Month-to-month,Fiber,84.85,2,Card (auto),1,1,1
+C100053,7,Month-to-month,Fiber,85.86,0,Bank transfer (auto),1,1,0
+C100054,55,Two year,Fiber,90.2,2,Electronic check,1,0,0
+C100055,1,One year,Fiber,79.59,1,Mailed check,1,0,0
+C100056,1,Month-to-month,DSL,45.11,0,Card (auto),1,1,1
+C100057,17,Month-to-month,None,38.87,2,Bank transfer (auto),1,0,1
+C100058,20,Month-to-month,Fiber,81.4,2,Electronic check,1,0,0
+C100059,3,Month-to-month,None,28.22,2,Card (auto),1,1,0
+C100060,1,Month-to-month,DSL,53.97,0,Card (auto),0,0,1
+C100061,72,Two year,Fiber,80.07,4,Mailed check,1,0,0
+C100062,18,Month-to-month,Fiber,91.68,0,Electronic check,0,1,1
+C100063,2,Month-to-month,Fiber,83.68,3,Electronic check,1,0,0
+C100064,2,One year,None,23.45,0,Card (auto),1,0,0
+C100065,1,Month-to-month,Fiber,93.22,3,Bank transfer (auto),0,0,0
+C100066,16,Month-to-month,Fiber,87.83,2,Card (auto),1,0,0
+C100067,52,One year,DSL,57.73,1,Card (auto),1,1,0
+C100068,6,Two year,Fiber,80.52,2,Card (auto),1,0,0
+C100069,7,Month-to-month,None,35.6,0,Card (auto),1,1,0
+C100070,20,Two year,DSL,40.2,1,Electronic check,1,1,0
+C100071,3,Month-to-month,None,18.0,1,Bank transfer (auto),1,0,0
+C100072,13,Month-to-month,DSL,69.32,0,Mailed check,1,1,0
+C100073,1,Month-to-month,DSL,53.18,1,Card (auto),0,1,1
+C100074,2,Month-to-month,DSL,51.54,0,Bank transfer (auto),1,0,0
+C100075,39,One year,Fiber,96.54,1,Bank transfer (auto),1,0,0
+C100076,21,Month-to-month,DSL,67.34,0,Bank transfer (auto),1,0,0
+C100077,66,Two year,Fiber,82.87,1,Electronic check,1,1,0
+C100078,13,Month-to-month,Fiber,88.79,2,Electronic check,1,0,1
+C100079,2,Month-to-month,None,28.73,1,Bank transfer (auto),1,1,0
+C100080,32,Month-to-month,Fiber,79.91,0,Bank transfer (auto),0,0,0
+C100081,10,Two year,DSL,66.21,5,Electronic check,0,0,0
+C100082,50,Two year,Fiber,91.4,0,Bank transfer (auto),0,0,0
+C100083,17,Month-to-month,DSL,55.31,1,Electronic check,1,0,0
+C100084,11,Month-to-month,DSL,56.82,2,Electronic check,1,0,1
+C100085,3,Month-to-month,Fiber,64.93,1,Card (auto),0,1,0
+C100086,39,One year,DSL,47.96,2,Electronic check,1,0,0
+C100087,27,Month-to-month,Fiber,68.25,2,Electronic check,1,0,1
+C100088,11,Month-to-month,DSL,67.25,2,Electronic check,1,0,0
+C100089,1,Month-to-month,DSL,69.4,1,Card (auto),1,1,1
+C100090,5,Month-to-month,None,18.0,1,Bank transfer (auto),0,0,0
+C100091,45,Two year,Fiber,85.25,4,Electronic check,0,0,0
+C100092,72,One year,None,40.3,1,Bank transfer (auto),1,0,0
+C100093,12,Month-to-month,None,31.76,0,Bank transfer (auto),1,1,1
+C100094,1,One year,DSL,40.9,3,Card (auto),0,0,0
+C100095,32,One year,None,18.88,1,Electronic check,0,0,0
+C100096,7,One year,None,30.48,0,Electronic check,0,0,0
+C100097,61,Two year,Fiber,90.23,0,Electronic check,1,0,0
+C100098,10,Month-to-month,DSL,60.55,4,Bank transfer (auto),1,0,1
+C100099,17,One year,None,30.29,2,Card (auto),0,0,0
+C100100,1,Month-to-month,DSL,56.08,1,Bank transfer (auto),1,0,1
+C100101,11,Month-to-month,None,34.1,1,Bank transfer (auto),1,0,0
+C100102,11,One year,DSL,49.22,1,Card (auto),0,0,0
+C100103,17,Two year,Fiber,85.59,1,Bank transfer (auto),0,0,0
+C100104,17,One year,DSL,50.7,0,Bank transfer (auto),0,1,0
+C100105,29,Month-to-month,Fiber,85.63,1,Electronic check,1,0,1
+C100106,17,Month-to-month,DSL,27.58,1,Mailed check,1,0,0
+C100107,4,Month-to-month,Fiber,84.87,2,Bank transfer (auto),0,0,1
+C100108,72,Two year,Fiber,71.83,3,Electronic check,0,0,0
+C100109,23,Month-to-month,Fiber,87.12,0,Card (auto),1,0,0
+C100110,28,Month-to-month,Fiber,59.78,2,Card (auto),0,0,0
+C100111,3,Month-to-month,Fiber,83.26,0,Mailed check,0,0,1
+C100112,16,Month-to-month,None,18.0,1,Electronic check,0,0,1
+C100113,72,Two year,None,23.74,2,Electronic check,0,0,0
+C100114,2,One year,Fiber,72.45,0,Mailed check,0,1,0
+C100115,1,Month-to-month,Fiber,56.2,2,Mailed check,1,0,1
+C100116,7,Month-to-month,DSL,71.9,0,Mailed check,0,0,0
+C100117,19,Month-to-month,Fiber,82.45,2,Electronic check,1,0,1
+C100118,16,One year,Fiber,73.57,2,Mailed check,1,0,0
+C100119,8,Month-to-month,None,32.53,3,Bank transfer (auto),1,0,0
+C100120,12,Month-to-month,Fiber,60.41,0,Electronic check,1,0,0
+C100121,5,Month-to-month,None,20.65,3,Card (auto),0,1,1
+C100122,54,One year,DSL,65.69,1,Card (auto),1,0,0
+C100123,37,One year,DSL,47.11,1,Bank transfer (auto),1,0,0
+C100124,5,Month-to-month,DSL,55.69,0,Bank transfer (auto),1,0,1
+C100125,26,One year,DSL,68.33,2,Electronic check,0,1,0
+C100126,4,Month-to-month,Fiber,77.53,1,Bank transfer (auto),1,0,1
+C100127,1,Month-to-month,DSL,54.78,2,Card (auto),0,0,0
+C100128,3,Month-to-month,Fiber,76.84,0,Electronic check,1,0,1
+C100129,53,Month-to-month,None,28.42,2,Bank transfer (auto),1,0,0
+C100130,72,Two year,Fiber,84.22,3,Electronic check,0,1,0
+C100131,1,Month-to-month,Fiber,74.04,1,Electronic check,1,0,1
+C100132,5,Month-to-month,None,43.63,1,Mailed check,0,0,0
+C100133,12,One year,DSL,51.1,0,Mailed check,0,0,0
+C100134,39,Two year,Fiber,70.27,1,Electronic check,1,0,0
+C100135,25,Two year,DSL,50.55,2,Bank transfer (auto),1,0,0
+C100136,72,One year,Fiber,89.4,1,Electronic check,1,0,0
+C100137,34,Month-to-month,DSL,55.88,0,Bank transfer (auto),0,1,0
+C100138,34,Two year,DSL,60.29,0,Electronic check,0,0,0
+C100139,16,One year,Fiber,49.42,3,Electronic check,1,1,1
+C100140,26,Month-to-month,DSL,56.98,0,Electronic check,0,0,0
+C100141,25,Month-to-month,DSL,54.94,1,Bank transfer (auto),1,0,0
+C100142,4,Month-to-month,Fiber,63.05,2,Bank transfer (auto),0,0,1
+C100143,72,Two year,None,18.0,1,Card (auto),0,0,0
+C100144,1,One year,Fiber,90.47,2,Mailed check,1,0,1
+C100145,10,Two year,Fiber,95.17,0,Mailed check,0,0,1
+C100146,20,One year,None,18.0,0,Electronic check,1,0,0
+C100147,11,Month-to-month,DSL,34.87,0,Mailed check,1,0,0
+C100148,51,One year,Fiber,78.34,1,Card (auto),0,0,0
+C100149,2,Month-to-month,DSL,55.74,0,Electronic check,1,0,0
+C100150,2,Month-to-month,Fiber,71.82,2,Bank transfer (auto),1,0,0
+C100151,6,Month-to-month,DSL,41.96,1,Mailed check,1,1,0
+C100152,8,Month-to-month,DSL,27.7,1,Bank transfer (auto),0,1,0
+C100153,6,Month-to-month,DSL,56.28,2,Electronic check,1,0,1
+C100154,6,One year,DSL,48.52,0,Bank transfer (auto),0,1,0
+C100155,39,One year,Fiber,55.8,0,Bank transfer (auto),1,0,0
+C100156,14,Month-to-month,DSL,44.78,2,Mailed check,0,0,0
+C100157,22,One year,DSL,54.48,1,Mailed check,1,0,0
+C100158,1,Month-to-month,DSL,47.32,0,Bank transfer (auto),0,0,0
+C100159,2,One year,Fiber,98.05,2,Mailed check,1,0,0
+C100160,5,Month-to-month,Fiber,77.34,2,Mailed check,1,0,1
+C100161,1,One year,Fiber,76.77,2,Electronic check,0,0,0
+C100162,10,Month-to-month,DSL,67.71,1,Electronic check,1,0,0
+C100163,13,One year,DSL,60.47,0,Mailed check,1,0,0
+C100164,21,One year,Fiber,89.72,1,Electronic check,1,0,0
+C100165,8,Month-to-month,None,24.19,1,Electronic check,1,0,0
+C100166,2,Month-to-month,Fiber,69.03,0,Mailed check,0,0,1
+C100167,57,Two year,Fiber,89.37,2,Electronic check,1,1,0
+C100168,17,Month-to-month,DSL,34.48,1,Electronic check,1,0,1
+C100169,7,Month-to-month,Fiber,77.39,1,Mailed check,0,0,1
+C100170,4,Month-to-month,Fiber,68.94,1,Bank transfer (auto),1,1,0
+C100171,6,Month-to-month,Fiber,76.89,1,Mailed check,1,0,1
+C100172,1,Month-to-month,DSL,53.61,0,Card (auto),1,0,0
+C100173,15,One year,Fiber,86.13,0,Electronic check,1,0,1
+C100174,28,One year,Fiber,53.61,3,Electronic check,0,0,0
+C100175,3,One year,Fiber,83.45,1,Mailed check,0,0,1
+C100176,44,Two year,Fiber,95.55,2,Bank transfer (auto),1,0,0
+C100177,14,One year,DSL,74.54,0,Mailed check,0,0,0
+C100178,2,Month-to-month,Fiber,75.57,2,Electronic check,0,1,1
+C100179,72,One year,DSL,71.11,1,Mailed check,1,1,0
+C100180,10,Month-to-month,Fiber,70.62,2,Bank transfer (auto),0,0,1
+C100181,72,One year,Fiber,80.27,0,Electronic check,1,0,0
+C100182,51,Month-to-month,Fiber,84.99,2,Bank transfer (auto),0,0,1
+C100183,1,Month-to-month,Fiber,67.93,3,Mailed check,1,0,0
+C100184,72,Two year,DSL,52.24,1,Mailed check,1,0,0
+C100185,13,One year,DSL,40.71,0,Card (auto),1,0,0
+C100186,31,One year,Fiber,90.58,1,Mailed check,1,1,1
+C100187,4,One year,Fiber,80.51,4,Bank transfer (auto),1,0,1
+C100188,30,One year,Fiber,110.11,1,Electronic check,1,0,0
+C100189,25,Month-to-month,None,21.96,3,Card (auto),0,0,1
+C100190,20,One year,Fiber,80.23,4,Electronic check,0,0,0
+C100191,1,Month-to-month,Fiber,102.76,1,Mailed check,0,0,1
+C100192,1,One year,DSL,59.84,0,Bank transfer (auto),0,0,0
+C100193,72,Two year,Fiber,88.35,0,Card (auto),0,0,0
+C100194,55,One year,None,18.0,0,Mailed check,0,1,0
+C100195,5,Two year,Fiber,88.04,1,Electronic check,1,0,0
+C100196,12,Month-to-month,Fiber,66.34,0,Card (auto),1,0,0
+C100197,20,Two year,Fiber,83.02,1,Electronic check,1,0,0
+C100198,9,Month-to-month,DSL,40.44,1,Card (auto),1,0,1
+C100199,24,Two year,DSL,67.3,0,Electronic check,1,0,0
+C100200,23,Month-to-month,Fiber,84.72,4,Bank transfer (auto),0,0,0
+C100201,11,Month-to-month,DSL,34.02,0,Card (auto),0,0,1
+C100202,27,One year,None,18.0,2,Bank transfer (auto),1,0,0
+C100203,25,Month-to-month,DSL,56.94,0,Bank transfer (auto),1,0,0
+C100204,4,Month-to-month,None,18.0,1,Electronic check,1,0,0
+C100205,33,Two year,None,23.26,0,Electronic check,1,1,0
+C100206,4,Month-to-month,Fiber,74.27,2,Electronic check,1,0,1
+C100207,17,One year,Fiber,64.82,4,Card (auto),1,0,0
+C100208,6,Month-to-month,Fiber,78.54,2,Electronic check,0,0,1
+C100209,16,Month-to-month,Fiber,86.64,1,Mailed check,1,0,0
+C100210,5,Month-to-month,DSL,64.89,3,Mailed check,1,0,0
+C100211,18,Month-to-month,Fiber,72.69,2,Bank transfer (auto),0,0,0
+C100212,4,Month-to-month,Fiber,85.66,0,Electronic check,1,0,0
+C100213,47,Two year,DSL,44.85,1,Card (auto),1,0,0
+C100214,6,Month-to-month,Fiber,82.77,2,Electronic check,1,0,1
+C100215,19,Month-to-month,Fiber,62.95,1,Card (auto),0,0,1
+C100216,3,Month-to-month,Fiber,86.63,2,Card (auto),1,0,0
+C100217,30,Month-to-month,None,22.27,2,Electronic check,0,0,1
+C100218,29,Two year,DSL,41.43,0,Bank transfer (auto),1,1,0
+C100219,4,Month-to-month,None,42.58,0,Electronic check,0,1,0
+C100220,2,Two year,DSL,76.38,1,Card (auto),0,1,0
+C100221,6,Month-to-month,None,18.0,0,Card (auto),1,0,0
+C100222,9,Month-to-month,Fiber,84.6,6,Card (auto),0,0,1
+C100223,18,Month-to-month,DSL,65.51,0,Mailed check,1,0,0
+C100224,15,Month-to-month,DSL,61.62,1,Card (auto),0,0,0
+C100225,59,One year,DSL,55.41,0,Mailed check,1,0,0
+C100226,1,Month-to-month,Fiber,75.53,0,Card (auto),1,0,0
+C100227,4,Month-to-month,DSL,53.3,2,Card (auto),1,1,0
+C100228,22,Month-to-month,None,20.43,3,Electronic check,0,0,0
+C100229,72,Two year,Fiber,100.53,3,Electronic check,1,1,0
+C100230,60,One year,Fiber,65.29,2,Card (auto),1,0,0
+C100231,12,Month-to-month,Fiber,77.61,4,Bank transfer (auto),1,0,1
+C100232,7,Month-to-month,DSL,59.14,1,Card (auto),1,0,1
+C100233,14,One year,DSL,44.68,2,Bank transfer (auto),1,0,0
+C100234,72,Two year,Fiber,89.11,2,Bank transfer (auto),1,0,0
+C100235,23,Month-to-month,None,20.23,2,Electronic check,1,1,1
+C100236,4,Month-to-month,Fiber,94.95,3,Electronic check,0,0,1
+C100237,7,Month-to-month,None,18.0,3,Card (auto),1,0,1
+C100238,2,Month-to-month,None,56.1,1,Electronic check,1,0,1
+C100239,19,Month-to-month,Fiber,92.33,3,Mailed check,1,0,0
+C100240,32,Month-to-month,Fiber,99.01,3,Bank transfer (auto),1,0,1
+C100241,24,Month-to-month,DSL,61.63,1,Electronic check,1,0,0
+C100242,17,Month-to-month,DSL,44.55,2,Bank transfer (auto),0,0,0
+C100243,51,One year,Fiber,72.71,1,Bank transfer (auto),1,1,0
+C100244,14,One year,Fiber,66.77,3,Electronic check,0,0,1
+C100245,2,Month-to-month,Fiber,57.07,3,Card (auto),0,0,1
+C100246,4,Month-to-month,Fiber,85.53,5,Electronic check,0,0,1
+C100247,16,Month-to-month,DSL,47.05,1,Electronic check,1,0,1
+C100248,26,Two year,None,25.32,0,Bank transfer (auto),0,0,0
+C100249,17,Two year,Fiber,95.54,1,Card (auto),1,0,0
+C100250,6,Month-to-month,Fiber,63.93,2,Mailed check,0,0,0
+C100251,1,Two year,None,32.04,3,Electronic check,0,0,0
+C100252,26,Two year,DSL,40.17,3,Card (auto),1,0,0
+C100253,5,Month-to-month,Fiber,74.09,2,Electronic check,1,0,1
+C100254,6,One year,Fiber,70.33,2,Card (auto),1,0,0
+C100255,11,Month-to-month,Fiber,79.9,1,Bank transfer (auto),1,0,0
+C100256,10,Month-to-month,Fiber,66.64,1,Card (auto),1,1,0
+C100257,6,One year,Fiber,83.07,1,Mailed check,1,0,0
+C100258,38,Month-to-month,Fiber,68.73,3,Electronic check,0,0,0
+C100259,15,One year,None,24.41,3,Electronic check,0,0,1
+C100260,52,Two year,None,24.61,2,Bank transfer (auto),1,0,0
+C100261,17,Two year,DSL,54.09,1,Bank transfer (auto),1,0,0
+C100262,3,Month-to-month,Fiber,95.75,2,Card (auto),1,0,1
+C100263,8,Month-to-month,DSL,56.97,3,Mailed check,0,0,0
+C100264,61,Two year,Fiber,74.16,3,Card (auto),1,0,0
+C100265,70,Two year,None,18.0,0,Electronic check,1,0,0
+C100266,72,Two year,Fiber,92.15,2,Card (auto),0,0,0
+C100267,1,One year,Fiber,69.26,3,Card (auto),1,0,1
+C100268,52,One year,Fiber,72.26,3,Card (auto),1,0,0
+C100269,11,Month-to-month,None,26.14,1,Bank transfer (auto),0,1,0
+C100270,3,Month-to-month,None,29.26,2,Card (auto),0,0,1
+C100271,3,Month-to-month,DSL,57.19,1,Mailed check,0,0,0
+C100272,9,One year,Fiber,64.7,2,Electronic check,0,0,0
+C100273,1,Month-to-month,Fiber,68.95,2,Card (auto),0,1,1
+C100274,14,One year,None,18.0,1,Card (auto),1,0,0
+C100275,7,Month-to-month,Fiber,56.06,1,Bank transfer (auto),1,0,0
+C100276,11,Month-to-month,None,18.0,0,Mailed check,1,1,0
+C100277,33,Two year,DSL,59.17,1,Card (auto),1,0,0
+C100278,2,Month-to-month,Fiber,75.42,2,Electronic check,1,0,1
+C100279,23,Month-to-month,Fiber,56.22,3,Card (auto),1,0,1
+C100280,2,Month-to-month,Fiber,77.26,5,Mailed check,1,1,1
+C100281,39,Two year,Fiber,77.78,1,Card (auto),0,0,0
+C100282,5,Month-to-month,None,45.58,0,Card (auto),1,0,0
+C100283,63,Month-to-month,DSL,62.83,0,Electronic check,1,0,0
+C100284,18,Month-to-month,DSL,60.92,0,Bank transfer (auto),1,0,1
+C100285,13,One year,Fiber,102.03,1,Mailed check,0,0,0
+C100286,26,Month-to-month,DSL,63.44,1,Electronic check,1,0,0
+C100287,1,Month-to-month,DSL,43.34,0,Electronic check,1,0,1
+C100288,4,Month-to-month,DSL,40.89,1,Mailed check,1,1,1
+C100289,8,Month-to-month,Fiber,98.66,3,Bank transfer (auto),1,1,1
+C100290,46,One year,DSL,79.4,1,Card (auto),1,0,0
+C100291,23,Month-to-month,None,43.51,0,Bank transfer (auto),0,0,0
+C100292,72,Two year,Fiber,100.51,0,Bank transfer (auto),0,0,0
+C100293,62,Two year,Fiber,108.63,0,Card (auto),1,0,0
+C100294,25,Two year,Fiber,96.17,3,Bank transfer (auto),0,0,0
+C100295,6,One year,Fiber,76.41,1,Card (auto),0,0,0
+C100296,12,Month-to-month,Fiber,78.75,2,Card (auto),1,0,0
+C100297,2,Month-to-month,DSL,53.23,1,Electronic check,1,0,0
+C100298,45,Month-to-month,DSL,51.11,0,Card (auto),1,1,0
+C100299,7,Month-to-month,DSL,47.74,0,Mailed check,1,0,0
+C100300,6,Month-to-month,Fiber,76.55,0,Card (auto),1,0,1
+C100301,11,One year,Fiber,99.13,1,Card (auto),0,1,1
+C100302,4,Month-to-month,DSL,84.02,0,Electronic check,0,0,0
+C100303,20,Month-to-month,None,34.68,0,Mailed check,0,0,0
+C100304,11,Month-to-month,Fiber,67.29,0,Electronic check,1,0,0
+C100305,42,One year,Fiber,70.63,2,Mailed check,1,0,0
+C100306,11,Month-to-month,Fiber,79.74,1,Bank transfer (auto),0,1,1
+C100307,1,Month-to-month,DSL,57.74,0,Card (auto),1,0,0
+C100308,17,One year,DSL,60.89,0,Card (auto),1,0,0
+C100309,8,Month-to-month,DSL,58.81,1,Mailed check,1,1,0
+C100310,2,Month-to-month,None,47.02,1,Electronic check,1,0,1
+C100311,18,One year,None,34.06,2,Mailed check,1,1,0
+C100312,1,Month-to-month,Fiber,94.96,2,Mailed check,1,0,0
+C100313,41,Two year,Fiber,86.53,3,Electronic check,0,0,0
+C100314,7,Month-to-month,DSL,66.74,0,Electronic check,1,0,1
+C100315,44,One year,DSL,50.24,1,Card (auto),1,0,0
+C100316,18,Month-to-month,DSL,53.19,3,Mailed check,0,0,1
+C100317,55,Month-to-month,Fiber,97.18,2,Mailed check,1,1,0
+C100318,19,One year,Fiber,62.33,4,Electronic check,1,0,1
+C100319,4,Month-to-month,Fiber,67.33,0,Bank transfer (auto),1,0,1
+C100320,20,Month-to-month,DSL,71.71,1,Electronic check,0,0,1
+C100321,12,Month-to-month,Fiber,89.96,4,Electronic check,1,0,1
+C100322,1,Month-to-month,DSL,47.77,1,Card (auto),0,0,0
+C100323,26,Month-to-month,Fiber,69.51,5,Mailed check,1,0,1
+C100324,10,One year,None,43.66,0,Bank transfer (auto),1,0,0
+C100325,70,Two year,DSL,52.75,2,Card (auto),1,0,0
+C100326,27,Month-to-month,None,43.41,1,Electronic check,0,0,0
+C100327,7,Month-to-month,DSL,62.86,1,Card (auto),1,1,1
+C100328,47,One year,DSL,61.02,1,Mailed check,0,1,0
+C100329,33,Month-to-month,None,26.46,0,Mailed check,1,1,0
+C100330,25,Month-to-month,Fiber,73.68,1,Electronic check,0,0,0
+C100331,4,Month-to-month,DSL,46.12,2,Card (auto),1,0,0
+C100332,13,Month-to-month,Fiber,73.08,3,Mailed check,1,0,0
+C100333,33,Month-to-month,Fiber,101.73,2,Card (auto),0,1,1
+C100334,8,One year,Fiber,93.65,1,Electronic check,0,0,0
+C100335,16,One year,Fiber,97.0,2,Card (auto),1,0,1
+C100336,22,One year,Fiber,74.91,1,Electronic check,1,0,1
+C100337,72,Two year,None,22.29,0,Electronic check,1,1,0
+C100338,37,Month-to-month,Fiber,59.71,2,Bank transfer (auto),1,0,0
+C100339,7,One year,Fiber,76.82,2,Card (auto),0,0,1
+C100340,21,Month-to-month,DSL,52.9,0,Mailed check,1,0,0
+C100341,4,Month-to-month,Fiber,56.9,1,Mailed check,0,0,0
+C100342,11,Two year,Fiber,76.51,2,Card (auto),0,0,0
+C100343,1,One year,DSL,35.16,1,Mailed check,1,1,0
+C100344,36,Two year,None,25.85,4,Electronic check,1,0,0
+C100345,25,Two year,DSL,67.73,0,Bank transfer (auto),1,0,0
+C100346,4,Two year,DSL,52.65,2,Electronic check,0,0,0
+C100347,24,Month-to-month,DSL,51.22,0,Card (auto),1,0,0
+C100348,43,Month-to-month,None,27.52,1,Electronic check,0,0,0
+C100349,35,Month-to-month,Fiber,79.96,0,Electronic check,0,0,1
+C100350,68,Month-to-month,None,39.67,0,Electronic check,1,0,0
+C100351,11,One year,DSL,45.17,1,Card (auto),0,0,0
+C100352,15,Month-to-month,None,31.39,1,Electronic check,0,0,0
+C100353,12,Month-to-month,None,22.93,1,Electronic check,0,0,0
+C100354,72,One year,DSL,37.0,0,Card (auto),1,0,0
+C100355,28,Month-to-month,DSL,56.38,1,Mailed check,0,1,0
+C100356,12,One year,Fiber,88.45,0,Electronic check,1,0,0
+C100357,7,Month-to-month,Fiber,96.98,1,Card (auto),1,0,0
+C100358,23,Month-to-month,Fiber,62.78,2,Bank transfer (auto),0,0,1
+C100359,19,One year,Fiber,71.77,1,Electronic check,1,0,0
+C100360,11,One year,None,25.6,0,Electronic check,1,0,1
+C100361,20,Month-to-month,Fiber,48.35,3,Bank transfer (auto),0,0,1
+C100362,1,Month-to-month,None,19.55,3,Electronic check,0,0,1
+C100363,59,Two year,Fiber,84.67,2,Electronic check,1,0,0
+C100364,10,Month-to-month,DSL,77.54,1,Card (auto),1,0,1
+C100365,28,Month-to-month,Fiber,84.31,3,Card (auto),1,0,1
+C100366,6,Month-to-month,DSL,39.55,0,Mailed check,1,0,0
+C100367,9,Month-to-month,DSL,61.23,0,Bank transfer (auto),1,1,0
+C100368,13,Two year,None,35.56,3,Electronic check,1,0,0
+C100369,1,Month-to-month,DSL,31.48,1,Card (auto),0,0,1
+C100370,38,Two year,Fiber,84.09,0,Bank transfer (auto),0,0,0
+C100371,13,Month-to-month,DSL,76.92,1,Bank transfer (auto),0,0,0
+C100372,23,Month-to-month,Fiber,85.24,2,Card (auto),0,1,0
+C100373,44,One year,DSL,54.82,1,Card (auto),1,0,0
+C100374,17,Month-to-month,Fiber,68.96,1,Card (auto),1,0,0
+C100375,1,Month-to-month,Fiber,70.49,3,Electronic check,0,0,1
+C100376,11,Month-to-month,DSL,78.32,0,Bank transfer (auto),1,1,1
+C100377,1,Month-to-month,Fiber,79.45,2,Bank transfer (auto),1,1,1
+C100378,15,Month-to-month,DSL,65.14,0,Electronic check,0,0,1
+C100379,2,Month-to-month,None,38.76,1,Electronic check,1,1,1
+C100380,72,Two year,DSL,65.67,3,Mailed check,1,0,0
+C100381,21,Month-to-month,Fiber,81.52,2,Electronic check,1,0,1
+C100382,34,Month-to-month,Fiber,84.94,4,Mailed check,0,0,1
+C100383,34,One year,DSL,36.51,1,Bank transfer (auto),0,0,0
+C100384,10,Two year,Fiber,68.67,2,Mailed check,1,0,0
+C100385,1,Month-to-month,DSL,56.04,2,Mailed check,0,0,1
+C100386,1,Month-to-month,DSL,69.37,0,Electronic check,0,0,0
+C100387,2,One year,DSL,85.64,2,Mailed check,0,0,0
+C100388,72,One year,DSL,51.34,1,Card (auto),1,0,0
+C100389,2,One year,DSL,72.93,0,Mailed check,1,1,0
+C100390,63,Month-to-month,DSL,66.22,0,Card (auto),0,1,1
+C100391,2,Month-to-month,Fiber,75.23,1,Electronic check,1,1,1
+C100392,8,One year,DSL,53.49,0,Card (auto),1,0,0
+C100393,72,One year,Fiber,66.25,0,Electronic check,1,0,0
+C100394,68,Two year,Fiber,92.37,1,Electronic check,1,0,0
+C100395,28,One year,DSL,77.53,1,Bank transfer (auto),1,0,0
+C100396,3,Month-to-month,Fiber,77.56,1,Bank transfer (auto),1,1,1
+C100397,1,Month-to-month,DSL,55.91,1,Electronic check,1,0,1
+C100398,72,Two year,DSL,64.98,1,Bank transfer (auto),1,1,0
+C100399,72,One year,Fiber,89.84,3,Bank transfer (auto),1,0,0
+C100400,9,One year,Fiber,70.53,1,Mailed check,1,0,0
+C100401,5,One year,DSL,62.43,0,Bank transfer (auto),0,0,1
+C100402,16,Month-to-month,Fiber,78.24,1,Mailed check,0,0,1
+C100403,10,Month-to-month,None,42.27,1,Bank transfer (auto),1,1,1
+C100404,7,One year,None,35.57,0,Mailed check,1,0,0
+C100405,5,Month-to-month,Fiber,66.89,6,Electronic check,0,1,1
+C100406,10,One year,DSL,57.52,1,Mailed check,0,0,0
+C100407,11,Two year,Fiber,93.1,1,Electronic check,0,0,0
+C100408,8,Two year,None,28.84,3,Electronic check,1,0,0
+C100409,1,Month-to-month,None,18.0,1,Mailed check,1,0,0
+C100410,14,Month-to-month,DSL,35.17,0,Electronic check,0,0,0
+C100411,8,Two year,DSL,46.55,0,Mailed check,1,0,0
+C100412,39,Month-to-month,Fiber,74.2,2,Electronic check,1,0,0
+C100413,41,Two year,DSL,47.62,3,Bank transfer (auto),0,0,0
+C100414,30,Month-to-month,None,18.0,2,Bank transfer (auto),0,0,0
+C100415,24,Month-to-month,Fiber,85.48,3,Bank transfer (auto),1,0,1
+C100416,9,Month-to-month,Fiber,84.42,2,Mailed check,1,0,1
+C100417,31,Two year,None,18.0,1,Bank transfer (auto),1,0,0
+C100418,6,Two year,Fiber,89.31,0,Bank transfer (auto),1,1,0
+C100419,1,Month-to-month,DSL,58.43,1,Mailed check,1,0,0
+C100420,13,One year,DSL,49.1,3,Electronic check,1,0,1
+C100421,8,One year,Fiber,84.84,2,Bank transfer (auto),1,1,1
+C100422,22,Month-to-month,None,18.0,1,Electronic check,1,0,0
+C100423,51,Two year,Fiber,84.64,4,Bank transfer (auto),0,0,1
+C100424,52,One year,Fiber,62.03,1,Card (auto),1,1,0
+C100425,43,Two year,None,21.77,1,Mailed check,1,1,0
+C100426,18,Month-to-month,Fiber,62.41,1,Card (auto),1,1,1
+C100427,2,Month-to-month,Fiber,86.41,3,Mailed check,1,0,1
+C100428,13,Month-to-month,Fiber,96.88,5,Bank transfer (auto),0,0,1
+C100429,11,One year,Fiber,102.95,2,Electronic check,0,0,1
+C100430,19,One year,DSL,52.37,1,Electronic check,0,0,1
+C100431,1,Month-to-month,None,18.0,0,Bank transfer (auto),0,0,0
+C100432,5,Month-to-month,Fiber,90.39,1,Mailed check,1,0,1
+C100433,72,Month-to-month,Fiber,88.04,1,Bank transfer (auto),1,0,0
+C100434,4,Month-to-month,DSL,43.52,0,Mailed check,1,0,1
+C100435,38,Two year,None,36.05,1,Electronic check,0,0,0
+C100436,16,Month-to-month,Fiber,83.48,3,Mailed check,0,0,1
+C100437,21,Month-to-month,DSL,69.47,1,Card (auto),0,0,0
+C100438,24,Month-to-month,DSL,46.91,1,Card (auto),0,1,1
+C100439,21,Month-to-month,DSL,43.23,0,Bank transfer (auto),0,0,0
+C100440,19,Two year,DSL,51.55,1,Mailed check,1,0,0
+C100441,22,Month-to-month,Fiber,77.17,2,Bank transfer (auto),1,0,1
+C100442,45,Two year,None,30.95,1,Electronic check,0,0,0
+C100443,72,One year,Fiber,79.77,1,Electronic check,1,1,0
+C100444,72,Two year,None,26.69,1,Card (auto),0,0,0
+C100445,26,Month-to-month,None,36.63,1,Electronic check,0,0,1
+C100446,15,Two year,None,19.68,2,Card (auto),1,0,0
+C100447,72,One year,Fiber,71.27,3,Electronic check,1,0,0
+C100448,30,One year,None,37.59,0,Card (auto),0,0,0
+C100449,32,One year,Fiber,69.34,1,Electronic check,1,1,1
+C100450,15,One year,DSL,45.61,1,Bank transfer (auto),0,1,0
+C100451,1,Month-to-month,DSL,49.7,1,Electronic check,0,0,0
+C100452,10,One year,Fiber,75.13,1,Bank transfer (auto),0,0,0
+C100453,2,Month-to-month,None,41.66,2,Electronic check,0,0,1
+C100454,9,Month-to-month,Fiber,58.99,2,Bank transfer (auto),0,0,1
+C100455,26,One year,DSL,61.54,1,Bank transfer (auto),0,0,0
+C100456,34,Month-to-month,Fiber,84.59,0,Mailed check,1,0,0
+C100457,7,Two year,Fiber,70.06,3,Electronic check,1,0,0
+C100458,6,Month-to-month,None,29.39,2,Card (auto),1,0,1
+C100459,14,Two year,DSL,62.75,2,Bank transfer (auto),0,0,0
+C100460,36,Two year,Fiber,94.18,4,Electronic check,0,1,0
+C100461,54,Two year,DSL,58.84,2,Electronic check,1,0,0
+C100462,56,Two year,Fiber,70.46,1,Electronic check,0,0,0
+C100463,4,Month-to-month,DSL,75.45,2,Electronic check,1,0,1
+C100464,5,Month-to-month,None,27.24,1,Electronic check,0,0,0
+C100465,3,Month-to-month,Fiber,89.68,0,Mailed check,1,0,1
+C100466,29,Month-to-month,Fiber,82.99,3,Card (auto),1,0,1
+C100467,11,Month-to-month,Fiber,83.16,1,Mailed check,1,0,1
+C100468,9,Month-to-month,Fiber,84.13,1,Bank transfer (auto),1,0,0
+C100469,5,Month-to-month,None,18.0,0,Electronic check,0,0,0
+C100470,72,Two year,DSL,66.86,1,Bank transfer (auto),1,0,0
+C100471,18,Month-to-month,DSL,67.95,0,Bank transfer (auto),1,1,0
+C100472,27,One year,DSL,64.53,2,Bank transfer (auto),1,0,0
+C100473,15,Month-to-month,DSL,56.71,0,Electronic check,0,0,1
+C100474,57,One year,Fiber,54.67,0,Electronic check,0,0,0
+C100475,50,Two year,Fiber,70.97,0,Electronic check,1,1,0
+C100476,27,Month-to-month,Fiber,80.16,2,Card (auto),1,0,1
+C100477,4,Month-to-month,Fiber,71.52,1,Card (auto),1,0,1
+C100478,3,Month-to-month,Fiber,85.38,4,Card (auto),0,0,0
+C100479,17,Month-to-month,DSL,63.69,0,Card (auto),0,0,0
+C100480,1,Month-to-month,Fiber,77.09,6,Bank transfer (auto),1,0,1
+C100481,6,Month-to-month,Fiber,62.65,0,Bank transfer (auto),1,0,1
+C100482,10,Month-to-month,DSL,34.76,1,Electronic check,1,0,1
+C100483,59,One year,None,18.0,1,Mailed check,0,0,0
+C100484,8,Month-to-month,Fiber,90.29,1,Mailed check,1,1,1
+C100485,42,Month-to-month,DSL,71.76,2,Electronic check,1,0,1
+C100486,22,Two year,Fiber,80.15,3,Mailed check,0,0,0
+C100487,45,Month-to-month,Fiber,88.06,4,Electronic check,0,0,1
+C100488,57,Month-to-month,Fiber,92.65,4,Electronic check,1,1,0
+C100489,7,Month-to-month,DSL,66.44,1,Mailed check,1,0,1
+C100490,11,Two year,Fiber,71.22,2,Electronic check,0,0,0
+C100491,21,One year,DSL,34.07,0,Bank transfer (auto),0,0,0
+C100492,47,One year,DSL,51.22,0,Mailed check,0,0,1
+C100493,11,Two year,Fiber,76.44,2,Electronic check,1,0,0
+C100494,4,Month-to-month,None,18.0,3,Mailed check,0,0,1
+C100495,4,Two year,None,32.93,1,Mailed check,0,1,0
+C100496,4,Month-to-month,None,36.63,0,Electronic check,1,0,1
+C100497,4,Month-to-month,Fiber,78.5,4,Card (auto),1,0,1
+C100498,41,One year,Fiber,60.24,0,Card (auto),1,0,0
+C100499,24,One year,DSL,65.72,3,Card (auto),1,1,0
+C100500,15,Month-to-month,None,18.0,0,Electronic check,1,0,0
+C100501,2,Month-to-month,DSL,53.0,0,Card (auto),1,0,0
+C100502,15,Month-to-month,Fiber,91.58,3,Electronic check,0,0,0
+C100503,24,Month-to-month,DSL,52.14,3,Bank transfer (auto),1,1,1
+C100504,72,Two year,DSL,67.77,2,Card (auto),0,0,0
+C100505,40,Two year,DSL,60.59,2,Mailed check,1,0,0
+C100506,72,One year,None,37.95,0,Card (auto),1,1,0
+C100507,16,One year,DSL,75.14,1,Mailed check,0,0,1
+C100508,72,Two year,None,36.71,0,Electronic check,1,0,0
+C100509,57,Month-to-month,DSL,54.47,0,Bank transfer (auto),0,0,0
+C100510,2,Two year,DSL,57.05,0,Card (auto),0,0,0
+C100511,1,Month-to-month,None,18.0,2,Electronic check,1,0,0
+C100512,28,Month-to-month,Fiber,81.09,1,Bank transfer (auto),1,0,1
+C100513,2,Month-to-month,Fiber,67.88,2,Electronic check,1,0,1
+C100514,30,One year,DSL,53.3,3,Electronic check,1,0,0
+C100515,34,One year,Fiber,62.82,1,Card (auto),1,0,0
+C100516,72,One year,Fiber,102.15,5,Bank transfer (auto),0,1,0
+C100517,5,Month-to-month,DSL,61.46,2,Electronic check,1,0,1
+C100518,18,One year,DSL,59.3,1,Card (auto),1,0,0
+C100519,32,Two year,None,31.16,2,Electronic check,1,0,0
+C100520,72,One year,Fiber,65.78,6,Electronic check,0,0,1
+C100521,7,Two year,Fiber,81.39,2,Mailed check,0,0,0
+C100522,8,Month-to-month,DSL,48.68,0,Mailed check,1,1,1
+C100523,37,Two year,None,26.99,1,Bank transfer (auto),1,0,0
+C100524,10,Month-to-month,Fiber,90.21,1,Mailed check,1,0,0
+C100525,14,Two year,Fiber,75.94,1,Card (auto),1,0,0
+C100526,27,Month-to-month,DSL,44.97,0,Card (auto),1,0,0
+C100527,6,Two year,DSL,56.84,2,Electronic check,1,0,0
+C100528,12,Month-to-month,None,26.61,0,Card (auto),1,0,0
+C100529,15,One year,DSL,57.88,1,Electronic check,0,0,1
+C100530,52,Two year,None,26.41,0,Bank transfer (auto),0,0,0
+C100531,59,One year,Fiber,94.45,4,Electronic check,1,0,0
+C100532,51,One year,DSL,58.24,2,Bank transfer (auto),0,1,0
+C100533,72,Two year,DSL,60.11,1,Bank transfer (auto),1,1,0
+C100534,18,Month-to-month,Fiber,74.35,2,Electronic check,1,0,0
+C100535,28,Month-to-month,DSL,47.28,0,Mailed check,0,0,0
+C100536,48,One year,None,29.44,0,Card (auto),1,0,0
+C100537,21,Two year,DSL,53.44,2,Card (auto),0,0,0
+C100538,65,One year,DSL,34.42,0,Card (auto),1,1,0
+C100539,6,Month-to-month,Fiber,85.76,1,Mailed check,1,0,1
+C100540,7,Month-to-month,None,23.56,0,Electronic check,1,0,0
+C100541,3,Month-to-month,Fiber,86.32,1,Card (auto),1,0,0
+C100542,3,Month-to-month,DSL,59.68,0,Card (auto),1,0,1
+C100543,14,Month-to-month,DSL,54.93,0,Electronic check,0,0,0
+C100544,20,One year,DSL,42.89,0,Card (auto),1,0,0
+C100545,21,Month-to-month,None,23.95,0,Electronic check,1,0,0
+C100546,23,Two year,DSL,50.12,3,Card (auto),1,0,1
+C100547,28,Month-to-month,DSL,56.48,0,Bank transfer (auto),1,0,0
+C100548,40,Month-to-month,DSL,61.67,0,Bank transfer (auto),1,0,0
+C100549,29,Month-to-month,DSL,57.73,0,Electronic check,0,0,0
+C100550,52,Two year,Fiber,67.89,2,Mailed check,1,0,0
+C100551,1,Month-to-month,Fiber,62.89,1,Electronic check,1,0,1
+C100552,5,Month-to-month,DSL,60.3,0,Mailed check,0,1,1
+C100553,5,Two year,Fiber,59.87,1,Electronic check,1,0,0
+C100554,10,Month-to-month,None,31.2,1,Bank transfer (auto),0,0,0
+C100555,43,Two year,DSL,59.38,0,Bank transfer (auto),1,0,0
+C100556,11,Month-to-month,DSL,43.51,2,Bank transfer (auto),1,0,0
+C100557,12,Two year,Fiber,72.61,1,Mailed check,0,1,0
+C100558,44,Month-to-month,None,18.31,0,Electronic check,0,0,0
+C100559,15,Month-to-month,DSL,48.59,1,Card (auto),1,0,1
+C100560,14,One year,None,26.28,1,Card (auto),1,0,0
+C100561,20,Two year,DSL,38.61,1,Electronic check,0,0,0
+C100562,57,Two year,DSL,59.81,1,Electronic check,1,1,0
+C100563,19,One year,Fiber,73.41,2,Electronic check,1,0,1
+C100564,53,Two year,Fiber,73.69,1,Electronic check,0,0,0
+C100565,7,Two year,None,32.55,2,Card (auto),0,0,0
+C100566,72,One year,DSL,58.54,3,Card (auto),0,0,0
+C100567,46,Month-to-month,Fiber,59.82,2,Bank transfer (auto),1,0,0
+C100568,16,Two year,Fiber,72.9,4,Bank transfer (auto),0,0,1
+C100569,17,Month-to-month,DSL,44.99,2,Electronic check,0,0,1
+C100570,20,Month-to-month,DSL,67.17,0,Mailed check,1,1,0
+C100571,1,Month-to-month,DSL,52.37,2,Electronic check,0,0,0
+C100572,21,Month-to-month,DSL,55.88,1,Electronic check,1,0,1
+C100573,2,Month-to-month,Fiber,85.67,1,Electronic check,0,0,1
+C100574,10,Month-to-month,DSL,70.52,1,Bank transfer (auto),1,0,1
+C100575,4,One year,Fiber,78.89,3,Electronic check,1,0,0
+C100576,14,One year,Fiber,83.04,0,Mailed check,1,0,0
+C100577,11,Two year,Fiber,91.44,1,Mailed check,1,0,0
+C100578,38,Two year,DSL,53.7,1,Mailed check,0,0,0
+C100579,4,Two year,Fiber,98.06,2,Bank transfer (auto),1,0,0
+C100580,72,One year,Fiber,89.96,1,Card (auto),1,1,0
+C100581,5,One year,DSL,60.15,1,Card (auto),0,0,0
+C100582,52,One year,Fiber,99.71,0,Electronic check,0,0,0
+C100583,7,Month-to-month,Fiber,83.77,1,Card (auto),0,0,1
+C100584,17,Month-to-month,DSL,80.5,1,Electronic check,0,0,0
+C100585,1,One year,Fiber,80.52,1,Bank transfer (auto),0,0,0
+C100586,13,Month-to-month,None,31.81,1,Bank transfer (auto),1,0,0
+C100587,40,One year,None,31.32,2,Bank transfer (auto),1,0,0
+C100588,6,Month-to-month,DSL,51.73,0,Mailed check,0,1,1
+C100589,7,Month-to-month,Fiber,79.67,1,Bank transfer (auto),1,0,1
+C100590,72,One year,DSL,66.37,1,Electronic check,0,0,0
+C100591,61,Month-to-month,None,18.0,1,Mailed check,1,0,0
+C100592,17,Month-to-month,Fiber,83.1,1,Electronic check,1,0,1
+C100593,17,Month-to-month,Fiber,105.0,1,Electronic check,1,0,1
+C100594,40,Month-to-month,DSL,51.93,1,Mailed check,1,0,0
+C100595,26,Month-to-month,DSL,61.86,2,Bank transfer (auto),1,0,1
+C100596,22,One year,Fiber,81.38,0,Card (auto),1,1,1
+C100597,12,Month-to-month,Fiber,97.43,4,Card (auto),0,0,1
+C100598,6,Month-to-month,None,59.03,0,Card (auto),0,0,0
+C100599,8,One year,Fiber,69.84,2,Card (auto),0,1,1
+C100600,24,Two year,Fiber,73.6,0,Mailed check,1,0,0
+C100601,19,Month-to-month,DSL,62.62,4,Mailed check,1,0,1
+C100602,9,Month-to-month,DSL,75.89,0,Mailed check,0,0,1
+C100603,32,Month-to-month,Fiber,56.95,2,Card (auto),0,0,0
+C100604,17,Month-to-month,DSL,52.06,0,Card (auto),1,0,1
+C100605,11,Month-to-month,Fiber,79.36,1,Electronic check,0,0,0
+C100606,2,Month-to-month,DSL,56.52,1,Electronic check,1,0,0
+C100607,1,Month-to-month,Fiber,99.38,0,Electronic check,0,0,1
+C100608,3,Month-to-month,Fiber,79.71,2,Bank transfer (auto),0,0,1
+C100609,6,Month-to-month,DSL,64.64,1,Electronic check,1,0,0
+C100610,7,One year,Fiber,64.77,2,Electronic check,1,0,0
+C100611,16,Month-to-month,Fiber,84.05,2,Electronic check,1,0,1
+C100612,39,Month-to-month,None,20.4,1,Bank transfer (auto),1,1,1
+C100613,8,Month-to-month,Fiber,100.13,3,Bank transfer (auto),0,0,1
+C100614,47,Month-to-month,Fiber,86.53,1,Card (auto),0,1,0
+C100615,13,Month-to-month,Fiber,72.04,4,Bank transfer (auto),1,0,0
+C100616,11,Month-to-month,Fiber,79.57,1,Bank transfer (auto),1,1,0
+C100617,62,Two year,None,18.57,0,Bank transfer (auto),0,0,0
+C100618,72,One year,None,18.0,1,Electronic check,1,0,1
+C100619,12,Month-to-month,DSL,53.62,0,Mailed check,0,0,0
+C100620,11,Month-to-month,DSL,56.72,2,Bank transfer (auto),1,0,0
+C100621,1,Month-to-month,DSL,41.29,2,Electronic check,1,0,0
+C100622,21,Month-to-month,Fiber,62.38,3,Electronic check,0,0,1
+C100623,9,Month-to-month,DSL,62.59,0,Bank transfer (auto),0,1,1
+C100624,72,One year,Fiber,83.99,2,Card (auto),1,0,0
+C100625,1,Month-to-month,Fiber,80.86,1,Bank transfer (auto),1,0,1
+C100626,1,Month-to-month,DSL,63.73,1,Mailed check,1,0,0
+C100627,31,One year,Fiber,74.96,3,Mailed check,1,0,0
+C100628,32,One year,None,23.09,1,Mailed check,1,1,0
+C100629,72,Month-to-month,DSL,73.68,0,Electronic check,1,0,1
+C100630,10,Two year,DSL,44.16,2,Electronic check,0,1,0
+C100631,9,Month-to-month,Fiber,99.1,2,Card (auto),1,0,0
+C100632,28,Month-to-month,Fiber,87.34,3,Card (auto),1,1,1
+C100633,5,One year,Fiber,88.5,0,Mailed check,0,0,0
+C100634,23,One year,Fiber,78.18,1,Card (auto),1,1,0
+C100635,53,Two year,DSL,67.08,1,Card (auto),1,0,0
+C100636,5,Two year,DSL,59.45,2,Mailed check,0,0,0
+C100637,7,One year,None,18.0,1,Bank transfer (auto),0,0,0
+C100638,23,One year,Fiber,77.05,1,Card (auto),1,0,0
+C100639,71,One year,DSL,50.22,1,Card (auto),1,0,0
+C100640,32,Month-to-month,DSL,60.99,2,Card (auto),0,0,0
+C100641,72,One year,Fiber,80.12,2,Electronic check,0,0,0
+C100642,3,Month-to-month,Fiber,78.97,3,Card (auto),0,0,0
+C100643,2,Month-to-month,Fiber,67.52,1,Electronic check,1,1,0
+C100644,36,Month-to-month,Fiber,86.21,2,Bank transfer (auto),1,0,1
+C100645,22,Month-to-month,Fiber,76.43,0,Card (auto),1,0,1
+C100646,2,Two year,Fiber,73.94,1,Bank transfer (auto),1,0,0
+C100647,5,One year,None,18.0,0,Electronic check,1,0,0
+C100648,15,One year,DSL,59.76,0,Bank transfer (auto),0,0,0
+C100649,10,Month-to-month,Fiber,76.18,4,Bank transfer (auto),1,0,1
+C100650,28,Month-to-month,DSL,39.72,0,Bank transfer (auto),1,0,0
+C100651,10,Month-to-month,DSL,60.56,1,Mailed check,0,0,0
+C100652,3,One year,None,18.0,0,Mailed check,0,0,1
+C100653,13,Two year,Fiber,88.48,0,Bank transfer (auto),1,0,0
+C100654,41,One year,Fiber,72.79,3,Electronic check,1,0,1
+C100655,72,Two year,DSL,70.84,2,Mailed check,0,0,0
+C100656,14,Month-to-month,DSL,59.06,1,Electronic check,1,0,0
+C100657,4,One year,Fiber,62.27,1,Electronic check,0,1,0
+C100658,7,Month-to-month,None,27.48,0,Card (auto),0,0,0
+C100659,25,Month-to-month,Fiber,44.52,2,Mailed check,1,0,1
+C100660,4,Month-to-month,DSL,44.75,2,Card (auto),1,0,0
+C100661,2,Month-to-month,DSL,62.96,1,Mailed check,0,1,0
+C100662,55,Month-to-month,Fiber,71.68,2,Card (auto),0,0,0
+C100663,32,Month-to-month,Fiber,82.12,2,Card (auto),0,1,1
+C100664,2,Month-to-month,DSL,64.37,0,Bank transfer (auto),1,0,0
+C100665,51,One year,DSL,61.24,2,Bank transfer (auto),0,0,0
+C100666,34,Month-to-month,DSL,69.55,4,Card (auto),1,0,0
+C100667,9,Month-to-month,DSL,44.47,0,Card (auto),0,1,1
+C100668,12,Month-to-month,None,22.3,2,Mailed check,0,0,0
+C100669,14,Month-to-month,DSL,58.13,1,Card (auto),1,0,0
+C100670,15,Two year,Fiber,86.73,4,Card (auto),0,0,0
+C100671,1,Two year,None,18.0,0,Bank transfer (auto),1,0,0
+C100672,9,Month-to-month,None,18.0,0,Electronic check,1,0,1
+C100673,7,Two year,None,18.0,2,Card (auto),0,0,0
+C100674,70,Two year,Fiber,76.04,1,Electronic check,1,0,0
+C100675,3,Month-to-month,None,29.94,0,Electronic check,1,0,0
+C100676,7,Month-to-month,DSL,50.65,3,Mailed check,1,1,1
+C100677,19,One year,DSL,54.05,2,Card (auto),0,1,0
+C100678,18,Month-to-month,Fiber,89.09,2,Card (auto),0,0,0
+C100679,62,Two year,Fiber,59.38,1,Electronic check,1,0,0
+C100680,1,Month-to-month,None,18.0,2,Mailed check,1,0,0
+C100681,56,One year,Fiber,60.67,0,Card (auto),1,1,0
+C100682,6,One year,DSL,66.54,1,Electronic check,1,1,0
+C100683,1,Month-to-month,Fiber,81.36,1,Bank transfer (auto),1,0,1
+C100684,72,Two year,Fiber,93.95,3,Electronic check,1,0,0
+C100685,3,Month-to-month,Fiber,53.09,5,Bank transfer (auto),1,0,1
+C100686,41,Month-to-month,Fiber,61.67,1,Mailed check,0,0,0
+C100687,26,Month-to-month,None,18.0,0,Electronic check,1,1,0
+C100688,1,Month-to-month,DSL,56.19,0,Bank transfer (auto),1,0,0
+C100689,25,One year,Fiber,81.79,1,Bank transfer (auto),0,1,1
+C100690,3,Month-to-month,Fiber,86.05,3,Electronic check,1,0,1
+C100691,50,Two year,None,30.15,1,Bank transfer (auto),1,0,0
+C100692,4,Month-to-month,DSL,40.28,1,Bank transfer (auto),1,0,0
+C100693,26,Two year,None,18.0,1,Mailed check,1,0,0
+C100694,14,Month-to-month,DSL,44.54,3,Card (auto),0,0,0
+C100695,52,Month-to-month,Fiber,93.35,3,Electronic check,1,0,0
+C100696,20,Month-to-month,Fiber,91.3,1,Card (auto),1,1,1
+C100697,12,Month-to-month,Fiber,86.24,3,Card (auto),0,0,0
+C100698,8,Month-to-month,Fiber,76.8,1,Electronic check,1,0,1
+C100699,32,Month-to-month,Fiber,82.65,5,Bank transfer (auto),0,0,1
+C100700,72,Two year,Fiber,82.0,1,Bank transfer (auto),0,1,0
+C100701,58,One year,Fiber,105.65,0,Card (auto),0,0,0
+C100702,72,One year,Fiber,88.38,3,Mailed check,1,1,0
+C100703,23,Month-to-month,Fiber,70.69,4,Electronic check,0,0,0
+C100704,39,Two year,Fiber,74.68,1,Card (auto),1,0,0
+C100705,27,Month-to-month,None,18.0,2,Bank transfer (auto),0,0,0
+C100706,8,One year,None,37.94,3,Bank transfer (auto),0,0,0
+C100707,2,Two year,Fiber,67.08,6,Electronic check,1,0,1
+C100708,24,One year,DSL,56.72,2,Electronic check,1,0,0
+C100709,48,Month-to-month,Fiber,63.6,0,Bank transfer (auto),1,0,0
+C100710,29,Month-to-month,DSL,59.77,3,Electronic check,0,0,0
+C100711,41,Two year,DSL,59.42,0,Electronic check,0,0,0
+C100712,19,One year,DSL,54.04,0,Card (auto),0,1,0
+C100713,72,One year,Fiber,71.75,0,Bank transfer (auto),1,0,0
+C100714,1,Month-to-month,DSL,83.34,2,Bank transfer (auto),0,1,1
+C100715,29,Month-to-month,Fiber,87.51,2,Electronic check,1,0,0
+C100716,53,Two year,DSL,58.58,0,Card (auto),0,1,1
+C100717,31,Month-to-month,DSL,53.36,0,Bank transfer (auto),0,0,0
+C100718,72,Two year,Fiber,80.62,4,Card (auto),1,0,0
+C100719,24,Month-to-month,None,33.56,0,Card (auto),1,1,0
+C100720,9,Month-to-month,Fiber,81.34,1,Bank transfer (auto),0,0,1
+C100721,21,Month-to-month,None,34.75,2,Card (auto),0,1,0
+C100722,13,Month-to-month,None,19.8,3,Electronic check,0,0,0
+C100723,5,One year,Fiber,86.15,1,Card (auto),1,0,0
+C100724,31,One year,None,25.41,0,Mailed check,0,0,0
+C100725,28,Month-to-month,DSL,60.57,2,Mailed check,0,0,1
+C100726,19,Month-to-month,Fiber,80.49,2,Mailed check,1,1,0
+C100727,10,One year,DSL,50.13,0,Card (auto),1,0,0
+C100728,14,Month-to-month,Fiber,79.12,1,Card (auto),1,0,1
+C100729,4,Month-to-month,Fiber,80.69,2,Mailed check,1,1,1
+C100730,14,Two year,DSL,56.9,2,Card (auto),1,0,0
+C100731,4,One year,Fiber,64.09,4,Card (auto),1,0,1
+C100732,3,Month-to-month,None,31.61,2,Card (auto),1,0,1
+C100733,18,Two year,Fiber,76.64,2,Electronic check,1,0,0
+C100734,72,One year,Fiber,89.74,1,Electronic check,1,0,0
+C100735,6,One year,None,30.24,2,Card (auto),0,0,0
+C100736,5,Month-to-month,None,18.0,2,Bank transfer (auto),0,1,0
+C100737,1,One year,Fiber,69.73,1,Bank transfer (auto),1,0,0
+C100738,19,Month-to-month,DSL,60.78,0,Mailed check,1,0,0
+C100739,20,Month-to-month,None,22.59,0,Electronic check,0,0,0
+C100740,15,Month-to-month,Fiber,79.14,2,Bank transfer (auto),1,1,1
+C100741,21,Month-to-month,Fiber,77.99,2,Bank transfer (auto),0,0,0
+C100742,1,Month-to-month,Fiber,91.33,0,Bank transfer (auto),0,0,0
+C100743,6,Month-to-month,DSL,56.79,2,Bank transfer (auto),0,0,1
+C100744,72,One year,DSL,48.18,1,Electronic check,1,1,0
+C100745,8,One year,Fiber,71.95,1,Card (auto),0,0,0
+C100746,3,One year,DSL,48.41,2,Electronic check,1,0,0
+C100747,10,Two year,Fiber,85.23,2,Electronic check,0,1,0
+C100748,9,Month-to-month,DSL,35.2,2,Electronic check,1,0,1
+C100749,5,Month-to-month,DSL,48.5,1,Bank transfer (auto),1,0,1
+C100750,37,Month-to-month,DSL,48.35,0,Electronic check,1,0,0
+C100751,4,Month-to-month,DSL,61.24,1,Card (auto),1,0,1
+C100752,11,Month-to-month,Fiber,69.41,0,Card (auto),1,0,0
+C100753,8,Month-to-month,DSL,52.45,0,Card (auto),1,0,0
+C100754,33,Month-to-month,Fiber,76.83,1,Bank transfer (auto),1,0,1
+C100755,3,Month-to-month,None,25.32,2,Bank transfer (auto),1,0,0
+C100756,7,One year,Fiber,66.36,2,Bank transfer (auto),1,0,0
+C100757,53,Month-to-month,DSL,67.84,2,Bank transfer (auto),0,0,0
+C100758,72,One year,DSL,85.96,2,Electronic check,1,0,0
+C100759,17,Month-to-month,DSL,45.93,1,Electronic check,1,0,1
+C100760,8,Month-to-month,DSL,65.94,0,Electronic check,1,0,0
+C100761,7,Month-to-month,DSL,56.91,0,Electronic check,1,1,0
+C100762,1,Month-to-month,Fiber,90.49,1,Card (auto),1,0,1
+C100763,7,Month-to-month,DSL,53.12,2,Bank transfer (auto),0,1,0
+C100764,21,One year,DSL,65.02,0,Bank transfer (auto),1,1,0
+C100765,14,Two year,None,38.76,0,Electronic check,0,0,0
+C100766,10,Month-to-month,Fiber,94.72,4,Bank transfer (auto),0,0,1
+C100767,41,One year,DSL,40.45,0,Electronic check,0,0,0
+C100768,6,One year,Fiber,83.54,4,Electronic check,1,0,1
+C100769,11,One year,None,42.69,0,Electronic check,0,0,0
+C100770,41,Month-to-month,None,41.57,2,Card (auto),0,0,0
+C100771,38,Two year,Fiber,76.78,2,Mailed check,1,1,0
+C100772,7,Month-to-month,None,18.0,0,Mailed check,0,0,1
+C100773,7,Month-to-month,None,49.38,2,Electronic check,1,0,0
+C100774,66,Month-to-month,DSL,51.62,3,Electronic check,1,0,0
+C100775,48,Two year,Fiber,82.19,2,Card (auto),0,0,0
+C100776,9,One year,None,33.88,2,Electronic check,0,1,0
+C100777,27,Two year,DSL,54.54,0,Electronic check,0,0,0
+C100778,18,Month-to-month,Fiber,70.26,1,Mailed check,1,0,1
+C100779,28,One year,DSL,62.21,0,Electronic check,0,0,0
+C100780,33,One year,Fiber,79.06,0,Card (auto),0,0,0
+C100781,1,Month-to-month,DSL,53.32,0,Electronic check,1,1,1
+C100782,18,One year,Fiber,87.7,2,Mailed check,1,0,0
+C100783,2,One year,Fiber,86.05,1,Card (auto),0,0,0
+C100784,1,Month-to-month,Fiber,96.27,1,Electronic check,0,0,0
+C100785,18,One year,Fiber,92.8,1,Bank transfer (auto),0,0,0
+C100786,2,Month-to-month,DSL,45.98,2,Bank transfer (auto),0,0,0
+C100787,6,Month-to-month,DSL,67.93,0,Mailed check,0,1,0
+C100788,19,Month-to-month,Fiber,76.6,1,Mailed check,1,1,1
+C100789,5,Month-to-month,Fiber,102.36,0,Bank transfer (auto),0,0,1
+C100790,11,One year,Fiber,65.88,3,Electronic check,0,0,0
+C100791,24,One year,Fiber,79.17,3,Bank transfer (auto),1,0,0
+C100792,9,Month-to-month,DSL,37.77,0,Electronic check,1,0,1
+C100793,19,Month-to-month,None,40.18,1,Card (auto),1,0,0
+C100794,4,Month-to-month,None,27.53,0,Electronic check,1,0,0
+C100795,25,One year,Fiber,78.77,0,Card (auto),0,0,0
+C100796,19,Month-to-month,Fiber,69.09,0,Card (auto),0,0,1
+C100797,29,Month-to-month,Fiber,68.38,3,Card (auto),0,0,0
+C100798,21,Month-to-month,DSL,40.7,1,Mailed check,1,1,0
+C100799,23,Month-to-month,Fiber,66.56,2,Electronic check,1,0,1
+C100800,32,Month-to-month,Fiber,79.3,4,Electronic check,1,0,1
+C100801,1,Two year,None,20.73,2,Mailed check,0,0,0
+C100802,2,Month-to-month,None,42.59,0,Electronic check,0,0,1
+C100803,65,One year,Fiber,66.49,2,Card (auto),0,0,0
+C100804,12,Month-to-month,DSL,47.44,2,Card (auto),1,1,1
+C100805,21,One year,DSL,49.11,0,Card (auto),1,0,0
+C100806,22,Month-to-month,DSL,63.61,2,Card (auto),0,0,0
+C100807,1,Month-to-month,Fiber,78.61,0,Card (auto),1,0,1
+C100808,16,Month-to-month,None,18.0,1,Bank transfer (auto),1,0,0
+C100809,45,One year,Fiber,87.74,1,Bank transfer (auto),0,0,0
+C100810,42,One year,Fiber,86.63,0,Electronic check,1,0,0
+C100811,17,One year,DSL,33.8,1,Bank transfer (auto),1,0,0
+C100812,14,Month-to-month,Fiber,93.62,2,Electronic check,1,1,1
+C100813,1,Month-to-month,None,29.94,1,Bank transfer (auto),1,0,0
+C100814,1,Month-to-month,None,25.2,2,Mailed check,1,0,1
+C100815,18,Month-to-month,DSL,59.3,0,Electronic check,1,1,0
+C100816,17,One year,None,58.99,3,Card (auto),1,0,0
+C100817,6,Month-to-month,DSL,60.5,0,Bank transfer (auto),0,0,1
+C100818,3,Month-to-month,Fiber,76.67,2,Bank transfer (auto),0,0,1
+C100819,38,Month-to-month,Fiber,74.94,2,Electronic check,0,1,1
+C100820,61,One year,Fiber,70.35,1,Card (auto),1,0,0
+C100821,1,Month-to-month,Fiber,99.94,3,Mailed check,0,0,1
+C100822,1,Month-to-month,DSL,84.77,0,Electronic check,0,1,1
+C100823,7,One year,DSL,66.57,1,Mailed check,1,0,0
+C100824,30,One year,DSL,61.97,1,Bank transfer (auto),0,1,0
+C100825,42,Month-to-month,Fiber,100.51,2,Mailed check,1,1,1
+C100826,1,Month-to-month,None,18.0,0,Card (auto),1,0,1
+C100827,62,Two year,DSL,56.96,2,Electronic check,1,0,0
+C100828,5,Month-to-month,Fiber,88.75,2,Card (auto),1,0,1
+C100829,33,One year,None,26.47,0,Mailed check,0,1,0
+C100830,25,Month-to-month,DSL,64.01,1,Bank transfer (auto),1,0,0
+C100831,9,One year,DSL,41.02,0,Electronic check,0,0,0
+C100832,12,Month-to-month,DSL,31.03,2,Bank transfer (auto),0,1,1
+C100833,17,Month-to-month,Fiber,81.25,0,Electronic check,1,0,1
+C100834,6,One year,DSL,48.25,0,Bank transfer (auto),1,0,1
+C100835,18,Month-to-month,DSL,70.99,3,Bank transfer (auto),0,0,1
+C100836,72,Two year,DSL,63.07,5,Card (auto),0,0,0
+C100837,3,One year,Fiber,62.17,1,Mailed check,1,0,0
+C100838,26,Month-to-month,DSL,61.56,1,Electronic check,0,0,0
+C100839,1,Month-to-month,DSL,46.36,0,Bank transfer (auto),0,1,0
+C100840,15,Month-to-month,None,18.0,2,Electronic check,1,0,0
+C100841,1,Two year,Fiber,105.15,0,Electronic check,1,0,1
+C100842,14,Month-to-month,DSL,65.56,1,Mailed check,1,0,1
+C100843,4,Month-to-month,Fiber,73.48,2,Electronic check,1,0,1
+C100844,18,Month-to-month,Fiber,77.09,3,Mailed check,1,0,1
+C100845,1,One year,Fiber,99.88,0,Electronic check,0,0,1
+C100846,4,One year,Fiber,86.56,5,Electronic check,0,0,1
+C100847,21,Month-to-month,Fiber,113.0,1,Electronic check,1,0,1
+C100848,37,Month-to-month,None,26.66,0,Mailed check,0,0,0
+C100849,5,One year,Fiber,66.84,1,Card (auto),0,0,1
+C100850,12,Month-to-month,Fiber,78.88,4,Bank transfer (auto),0,1,1
+C100851,16,Month-to-month,Fiber,94.37,2,Bank transfer (auto),1,0,0
+C100852,69,One year,DSL,62.78,1,Electronic check,0,0,0
+C100853,2,Month-to-month,Fiber,74.75,1,Card (auto),1,0,1
+C100854,4,Month-to-month,DSL,44.41,1,Electronic check,1,0,0
+C100855,5,Month-to-month,Fiber,84.62,0,Bank transfer (auto),0,0,0
+C100856,72,Month-to-month,DSL,67.46,0,Card (auto),0,0,0
+C100857,21,Month-to-month,Fiber,103.42,0,Card (auto),1,0,1
+C100858,14,Month-to-month,Fiber,62.06,3,Mailed check,0,0,1
+C100859,18,Two year,Fiber,70.28,1,Card (auto),1,1,0
+C100860,1,Month-to-month,Fiber,82.58,0,Card (auto),0,0,0
+C100861,1,Month-to-month,DSL,54.48,2,Bank transfer (auto),1,0,1
+C100862,16,Month-to-month,Fiber,74.82,1,Card (auto),1,0,0
+C100863,52,Two year,DSL,59.86,0,Bank transfer (auto),1,0,0
+C100864,72,Two year,Fiber,67.83,0,Mailed check,1,1,0
+C100865,53,One year,DSL,26.48,0,Bank transfer (auto),0,1,0
+C100866,67,Two year,None,41.08,3,Electronic check,1,0,0
+C100867,53,One year,Fiber,73.09,2,Electronic check,1,0,0
+C100868,20,One year,Fiber,70.59,0,Mailed check,1,0,0
+C100869,2,Month-to-month,Fiber,88.72,0,Electronic check,0,0,1
+C100870,1,Month-to-month,Fiber,86.44,2,Electronic check,1,0,1
+C100871,31,One year,None,18.0,2,Bank transfer (auto),1,0,0
+C100872,24,One year,DSL,68.31,0,Electronic check,1,0,0
+C100873,72,Two year,Fiber,76.67,2,Card (auto),1,0,0
+C100874,32,Month-to-month,None,29.19,3,Card (auto),0,0,0
+C100875,49,Two year,DSL,57.0,0,Electronic check,1,0,0
+C100876,6,Month-to-month,None,36.99,0,Mailed check,1,0,1
+C100877,42,Two year,None,37.46,0,Bank transfer (auto),1,0,0
+C100878,72,Two year,None,25.15,0,Card (auto),1,0,0
+C100879,35,Month-to-month,DSL,54.19,0,Electronic check,0,0,0
+C100880,9,Month-to-month,Fiber,101.8,3,Bank transfer (auto),1,0,1
+C100881,17,Two year,DSL,45.44,0,Bank transfer (auto),0,0,0
+C100882,13,Two year,DSL,39.37,4,Mailed check,1,0,0
+C100883,25,One year,Fiber,79.55,0,Electronic check,0,0,1
+C100884,18,Month-to-month,None,18.0,1,Mailed check,1,0,0
+C100885,29,Month-to-month,Fiber,75.43,1,Mailed check,1,1,0
+C100886,3,Month-to-month,DSL,64.48,0,Card (auto),0,1,0
+C100887,25,Two year,None,60.0,0,Electronic check,0,0,0
+C100888,13,Two year,DSL,67.13,2,Electronic check,0,0,0
+C100889,5,Month-to-month,Fiber,73.1,3,Card (auto),1,1,0
+C100890,3,One year,Fiber,73.0,0,Electronic check,1,0,0
+C100891,71,Two year,Fiber,66.19,1,Bank transfer (auto),1,0,0
+C100892,16,Month-to-month,Fiber,83.97,3,Electronic check,1,0,1
+C100893,44,Two year,None,46.64,1,Card (auto),0,0,1
+C100894,9,Month-to-month,DSL,56.59,2,Card (auto),0,0,1
+C100895,3,Month-to-month,Fiber,65.11,6,Electronic check,0,0,1
+C100896,3,Month-to-month,None,48.59,3,Electronic check,0,0,1
+C100897,3,Month-to-month,DSL,61.02,1,Card (auto),1,0,0
+C100898,70,One year,Fiber,77.8,0,Electronic check,0,0,0
+C100899,16,Month-to-month,DSL,70.07,2,Electronic check,0,0,1
+C100900,52,Month-to-month,Fiber,82.39,0,Electronic check,1,0,0
+C100901,5,Month-to-month,DSL,54.91,0,Electronic check,0,0,1
+C100902,10,One year,DSL,46.43,2,Card (auto),1,0,1
+C100903,5,Month-to-month,Fiber,64.13,2,Mailed check,1,0,0
+C100904,17,Month-to-month,DSL,49.38,0,Card (auto),1,0,0
+C100905,1,Month-to-month,Fiber,97.42,1,Card (auto),1,0,1
+C100906,64,One year,Fiber,84.48,0,Electronic check,1,1,0
+C100907,72,Two year,DSL,60.66,0,Mailed check,0,0,0
+C100908,16,One year,Fiber,62.25,1,Mailed check,1,0,1
+C100909,4,One year,DSL,90.67,1,Bank transfer (auto),1,1,0
+C100910,65,One year,DSL,50.75,0,Bank transfer (auto),1,0,1
+C100911,24,Month-to-month,DSL,58.21,0,Electronic check,0,1,0
+C100912,4,Month-to-month,DSL,78.34,2,Card (auto),0,0,1
+C100913,19,Month-to-month,Fiber,81.42,4,Electronic check,1,0,1
+C100914,7,Two year,Fiber,54.41,2,Card (auto),1,0,0
+C100915,14,Month-to-month,None,34.85,0,Card (auto),1,0,1
+C100916,17,One year,DSL,38.37,4,Electronic check,1,0,1
+C100917,18,Month-to-month,Fiber,78.84,1,Electronic check,1,0,1
+C100918,11,Month-to-month,DSL,59.32,2,Bank transfer (auto),1,0,0
+C100919,35,Month-to-month,None,43.65,1,Bank transfer (auto),1,1,1
+C100920,60,Month-to-month,None,46.36,0,Mailed check,0,0,0
+C100921,18,One year,DSL,74.56,0,Electronic check,0,1,0
+C100922,2,Month-to-month,DSL,50.17,1,Bank transfer (auto),1,0,1
+C100923,13,One year,DSL,51.52,0,Card (auto),1,0,0
+C100924,26,Month-to-month,Fiber,87.01,0,Electronic check,1,0,0
+C100925,1,Month-to-month,Fiber,85.85,3,Mailed check,0,0,1
+C100926,2,Month-to-month,None,19.68,2,Electronic check,0,1,0
+C100927,12,Month-to-month,Fiber,78.52,0,Card (auto),1,0,0
+C100928,10,Month-to-month,Fiber,65.23,0,Card (auto),0,1,1
+C100929,60,One year,DSL,48.98,1,Electronic check,1,1,0
+C100930,34,Two year,None,18.0,1,Card (auto),0,0,0
+C100931,72,Two year,None,29.88,1,Electronic check,1,0,0
+C100932,13,Month-to-month,None,20.41,1,Card (auto),0,0,1
+C100933,4,Month-to-month,None,47.36,3,Bank transfer (auto),0,1,1
+C100934,36,Month-to-month,Fiber,84.69,0,Card (auto),0,0,0
+C100935,26,One year,DSL,57.9,1,Card (auto),1,1,0
+C100936,38,Month-to-month,DSL,59.21,1,Card (auto),1,0,0
+C100937,1,One year,DSL,64.37,0,Bank transfer (auto),1,0,0
+C100938,1,Month-to-month,Fiber,80.89,0,Electronic check,1,0,1
+C100939,72,Two year,Fiber,64.06,0,Electronic check,1,0,0
+C100940,13,Month-to-month,Fiber,71.72,1,Mailed check,0,0,0
+C100941,27,Month-to-month,DSL,52.54,0,Bank transfer (auto),0,0,0
+C100942,11,Month-to-month,Fiber,89.27,3,Electronic check,0,0,1
+C100943,72,Two year,Fiber,93.74,4,Electronic check,1,0,0
+C100944,33,One year,Fiber,94.69,1,Electronic check,1,0,0
+C100945,4,Month-to-month,DSL,60.62,2,Bank transfer (auto),0,1,0
+C100946,5,Month-to-month,Fiber,86.24,1,Electronic check,1,0,0
+C100947,65,One year,Fiber,70.36,0,Mailed check,1,0,0
+C100948,5,Month-to-month,None,46.12,0,Mailed check,0,0,1
+C100949,1,Month-to-month,Fiber,70.97,0,Card (auto),1,0,1
+C100950,24,Two year,Fiber,72.47,4,Bank transfer (auto),1,0,0
+C100951,72,Two year,Fiber,83.25,2,Bank transfer (auto),0,0,0
+C100952,8,Month-to-month,DSL,56.68,1,Mailed check,1,0,0
+C100953,32,Month-to-month,Fiber,74.83,2,Card (auto),1,0,1
+C100954,1,Two year,DSL,59.68,0,Bank transfer (auto),1,0,0
+C100955,15,Month-to-month,Fiber,90.7,0,Electronic check,1,1,1
+C100956,5,Two year,DSL,64.15,0,Mailed check,0,0,0
+C100957,72,Two year,Fiber,61.7,3,Mailed check,1,0,0
+C100958,8,One year,Fiber,81.38,0,Card (auto),0,0,1
+C100959,3,One year,None,18.0,1,Bank transfer (auto),1,0,0
+C100960,40,One year,DSL,51.47,0,Bank transfer (auto),1,1,0
+C100961,2,Month-to-month,Fiber,94.83,2,Electronic check,1,0,1
+C100962,50,One year,Fiber,84.61,1,Bank transfer (auto),1,0,0
+C100963,24,Month-to-month,DSL,31.68,0,Card (auto),1,0,1
+C100964,22,One year,DSL,48.82,1,Card (auto),1,0,0
+C100965,7,One year,DSL,74.31,1,Mailed check,0,0,0
+C100966,5,Month-to-month,None,27.54,1,Mailed check,1,0,0
+C100967,6,One year,Fiber,71.82,1,Electronic check,1,0,0
+C100968,4,Month-to-month,None,35.07,2,Electronic check,1,0,1
+C100969,12,Two year,Fiber,84.88,3,Electronic check,1,1,1
+C100970,72,One year,None,29.28,0,Bank transfer (auto),1,0,0
+C100971,12,Month-to-month,None,51.96,2,Bank transfer (auto),1,1,0
+C100972,6,One year,Fiber,111.91,1,Electronic check,0,0,0
+C100973,5,Month-to-month,DSL,51.84,0,Bank transfer (auto),1,0,1
+C100974,4,Month-to-month,None,22.64,0,Electronic check,0,0,1
+C100975,7,Month-to-month,None,29.91,1,Electronic check,1,0,0
+C100976,4,Month-to-month,Fiber,66.9,2,Bank transfer (auto),1,1,1
+C100977,4,Month-to-month,DSL,57.49,0,Card (auto),1,0,1
+C100978,2,Month-to-month,Fiber,69.9,0,Electronic check,1,0,1
+C100979,13,Month-to-month,None,18.29,1,Electronic check,1,0,1
+C100980,15,One year,Fiber,61.79,1,Mailed check,1,0,0
+C100981,1,Month-to-month,Fiber,99.37,2,Card (auto),1,0,1
+C100982,4,Two year,Fiber,62.88,1,Bank transfer (auto),0,0,0
+C100983,36,Month-to-month,DSL,38.43,2,Electronic check,1,0,0
+C100984,72,One year,Fiber,80.97,3,Electronic check,1,0,0
+C100985,3,Month-to-month,Fiber,64.54,2,Electronic check,0,1,1
+C100986,47,Two year,None,23.83,2,Bank transfer (auto),0,0,0
+C100987,72,One year,Fiber,72.48,1,Mailed check,0,0,0
+C100988,9,One year,None,18.47,0,Bank transfer (auto),1,1,0
+C100989,3,Month-to-month,None,34.3,0,Mailed check,1,0,1
+C100990,72,One year,DSL,74.92,1,Bank transfer (auto),1,1,0
+C100991,29,Month-to-month,Fiber,80.28,2,Bank transfer (auto),1,0,0
+C100992,7,One year,None,18.78,0,Bank transfer (auto),0,0,0
+C100993,1,Two year,DSL,57.36,2,Electronic check,0,1,0
+C100994,13,Month-to-month,Fiber,78.67,2,Electronic check,0,0,1
+C100995,42,Month-to-month,Fiber,74.68,2,Electronic check,1,0,0
+C100996,26,One year,DSL,45.28,1,Electronic check,1,0,0
+C100997,53,Two year,Fiber,76.73,5,Electronic check,0,1,0
+C100998,8,Two year,DSL,47.17,0,Electronic check,1,0,0
+C100999,11,Month-to-month,Fiber,78.76,3,Bank transfer (auto),0,0,1
+C101000,10,Two year,Fiber,74.35,0,Card (auto),0,0,0
+C101001,1,Month-to-month,Fiber,93.26,0,Electronic check,1,0,0
+C101002,42,Month-to-month,DSL,56.73,1,Card (auto),1,0,0
+C101003,57,One year,None,24.52,2,Card (auto),0,0,0
+C101004,22,Month-to-month,Fiber,104.39,3,Card (auto),0,1,1
+C101005,17,Two year,DSL,81.31,0,Bank transfer (auto),1,0,0
+C101006,2,Month-to-month,Fiber,80.45,0,Card (auto),0,0,1
+C101007,13,Month-to-month,Fiber,76.82,2,Card (auto),1,0,1
+C101008,42,Two year,None,18.0,2,Electronic check,0,1,0
+C101009,2,Month-to-month,Fiber,85.09,0,Card (auto),0,0,1
+C101010,24,Month-to-month,DSL,49.84,1,Bank transfer (auto),1,0,1
+C101011,1,One year,None,34.57,1,Electronic check,0,0,0
+C101012,47,Two year,DSL,69.08,0,Mailed check,1,0,0
+C101013,24,Month-to-month,Fiber,71.79,1,Bank transfer (auto),0,0,1
+C101014,17,One year,DSL,63.24,1,Card (auto),0,0,1
+C101015,25,Month-to-month,DSL,59.36,1,Mailed check,0,0,0
+C101016,1,Month-to-month,DSL,19.27,0,Card (auto),0,1,1
+C101017,11,Month-to-month,Fiber,68.86,4,Electronic check,0,0,1
+C101018,6,Month-to-month,DSL,57.25,1,Card (auto),1,0,1
+C101019,14,One year,Fiber,75.17,2,Card (auto),0,0,1
+C101020,1,Month-to-month,Fiber,76.58,1,Mailed check,1,0,1
+C101021,30,Month-to-month,Fiber,83.13,2,Electronic check,1,0,0
+C101022,4,One year,None,18.0,2,Card (auto),1,0,1
+C101023,5,Two year,Fiber,92.11,1,Bank transfer (auto),1,0,0
+C101024,3,One year,Fiber,82.6,3,Electronic check,1,0,1
+C101025,10,Month-to-month,Fiber,81.11,3,Card (auto),1,1,1
+C101026,1,Two year,Fiber,65.24,0,Mailed check,1,0,0
+C101027,5,Month-to-month,Fiber,91.88,2,Card (auto),0,0,0
+C101028,33,Month-to-month,None,39.27,1,Electronic check,1,0,0
+C101029,9,Two year,None,22.76,2,Card (auto),0,1,0
+C101030,32,Month-to-month,Fiber,85.39,3,Electronic check,1,0,0
+C101031,4,Month-to-month,Fiber,74.17,2,Card (auto),1,0,1
+C101032,13,Month-to-month,Fiber,74.73,1,Card (auto),1,1,1
+C101033,1,Month-to-month,None,32.91,0,Bank transfer (auto),1,0,0
+C101034,5,Month-to-month,Fiber,74.88,3,Electronic check,0,0,0
+C101035,56,Two year,DSL,55.06,3,Electronic check,1,0,0
+C101036,5,Month-to-month,DSL,61.32,1,Electronic check,0,0,0
+C101037,1,Month-to-month,None,18.0,1,Electronic check,1,0,0
+C101038,16,Month-to-month,Fiber,89.94,1,Electronic check,1,0,1
+C101039,72,Two year,None,18.0,2,Card (auto),0,0,0
+C101040,5,Month-to-month,None,18.0,1,Bank transfer (auto),0,1,0
+C101041,11,Month-to-month,Fiber,94.56,1,Card (auto),1,0,1
+C101042,72,One year,None,37.37,0,Card (auto),0,1,0
+C101043,35,Two year,DSL,56.01,1,Card (auto),0,0,0
+C101044,12,Month-to-month,Fiber,80.1,1,Card (auto),0,0,0
+C101045,72,Two year,Fiber,83.69,0,Card (auto),1,0,0
+C101046,1,Month-to-month,Fiber,75.04,3,Bank transfer (auto),0,0,0
+C101047,2,Month-to-month,None,27.0,2,Card (auto),1,0,1
+C101048,72,One year,Fiber,92.38,5,Mailed check,1,0,0
+C101049,13,Month-to-month,None,30.84,2,Mailed check,0,0,1
+C101050,1,Month-to-month,Fiber,69.38,1,Electronic check,0,0,1
+C101051,16,Month-to-month,None,18.0,0,Bank transfer (auto),1,0,0
+C101052,5,Month-to-month,DSL,35.59,2,Electronic check,1,1,1
+C101053,12,Two year,DSL,70.01,2,Card (auto),1,1,1
+C101054,32,One year,Fiber,92.72,0,Mailed check,1,0,0
+C101055,4,Month-to-month,DSL,65.55,1,Electronic check,0,0,1
+C101056,23,Month-to-month,DSL,46.03,0,Bank transfer (auto),1,0,0
+C101057,15,One year,Fiber,101.65,2,Bank transfer (auto),1,0,1
+C101058,31,Two year,None,18.0,1,Bank transfer (auto),1,0,0
+C101059,17,One year,None,37.94,0,Mailed check,1,0,0
+C101060,15,One year,DSL,66.17,0,Electronic check,0,0,0
+C101061,9,Month-to-month,None,18.0,0,Card (auto),0,0,0
+C101062,46,One year,Fiber,81.96,2,Card (auto),1,1,0
+C101063,33,Two year,Fiber,65.8,2,Electronic check,1,0,0
+C101064,1,Month-to-month,Fiber,75.07,2,Bank transfer (auto),0,0,1
+C101065,24,Month-to-month,DSL,45.8,0,Bank transfer (auto),1,0,0
+C101066,10,Month-to-month,None,32.83,0,Electronic check,0,0,0
+C101067,26,One year,None,42.31,2,Bank transfer (auto),1,0,0
+C101068,22,One year,Fiber,105.04,2,Electronic check,0,1,1
+C101069,16,Month-to-month,None,18.0,0,Electronic check,0,0,0
+C101070,20,Month-to-month,None,31.96,1,Card (auto),0,0,1
+C101071,11,Two year,DSL,51.88,1,Electronic check,1,0,0
+C101072,1,Month-to-month,DSL,59.05,3,Mailed check,1,1,1
+C101073,5,Month-to-month,DSL,36.33,0,Electronic check,1,0,0
+C101074,15,Month-to-month,Fiber,55.06,0,Card (auto),1,0,1
+C101075,34,Month-to-month,Fiber,63.64,0,Bank transfer (auto),0,0,0
+C101076,5,Month-to-month,DSL,70.31,1,Mailed check,1,0,0
+C101077,27,Two year,DSL,39.53,2,Electronic check,1,0,0
+C101078,37,Month-to-month,DSL,65.11,1,Bank transfer (auto),1,0,0
+C101079,3,Month-to-month,Fiber,79.93,3,Electronic check,1,0,0
+C101080,72,Two year,None,33.72,1,Bank transfer (auto),1,0,0
+C101081,3,Month-to-month,Fiber,74.53,1,Mailed check,1,0,0
+C101082,51,Month-to-month,Fiber,93.61,2,Card (auto),0,1,1
+C101083,4,Month-to-month,None,26.28,1,Card (auto),1,0,0
+C101084,9,Month-to-month,DSL,54.63,1,Mailed check,0,0,0
+C101085,15,Month-to-month,DSL,57.76,0,Card (auto),0,0,0
+C101086,16,One year,DSL,54.15,0,Card (auto),1,0,0
+C101087,60,One year,Fiber,65.71,2,Mailed check,1,0,0
+C101088,27,One year,Fiber,79.27,1,Mailed check,1,0,0
+C101089,11,One year,DSL,60.14,2,Electronic check,1,0,0
+C101090,72,One year,None,26.03,0,Card (auto),1,1,0
+C101091,16,Month-to-month,Fiber,73.3,0,Card (auto),1,0,1
+C101092,18,One year,None,23.08,0,Card (auto),0,0,1
+C101093,28,One year,Fiber,68.11,2,Card (auto),0,0,1
+C101094,3,Month-to-month,DSL,59.58,0,Card (auto),1,0,1
+C101095,1,Month-to-month,None,19.5,2,Bank transfer (auto),1,0,0
+C101096,19,Month-to-month,Fiber,84.77,3,Electronic check,1,0,0
+C101097,4,Two year,DSL,59.83,1,Card (auto),1,0,1
+C101098,13,Month-to-month,DSL,62.4,0,Card (auto),1,0,0
+C101099,29,Month-to-month,DSL,58.53,1,Card (auto),1,0,0
+C101100,6,One year,None,30.18,2,Card (auto),1,0,0
+C101101,11,One year,Fiber,68.73,0,Card (auto),0,0,0
+C101102,58,Two year,Fiber,92.45,2,Bank transfer (auto),0,0,0
+C101103,7,One year,None,27.62,0,Bank transfer (auto),1,0,0
+C101104,53,Month-to-month,None,28.1,1,Card (auto),1,0,0
+C101105,23,Month-to-month,Fiber,82.05,2,Card (auto),0,0,0
+C101106,19,One year,DSL,75.74,1,Card (auto),1,0,0
+C101107,17,One year,Fiber,73.21,2,Electronic check,1,1,1
+C101108,10,Two year,None,44.43,1,Card (auto),1,0,0
+C101109,7,Month-to-month,None,58.12,3,Electronic check,1,0,1
+C101110,18,One year,DSL,56.22,1,Mailed check,0,1,0
+C101111,26,Month-to-month,DSL,48.95,1,Card (auto),0,0,0
+C101112,13,Month-to-month,DSL,34.91,0,Card (auto),0,0,1
+C101113,1,Two year,DSL,60.52,0,Electronic check,1,0,0
+C101114,57,Month-to-month,None,26.08,2,Electronic check,0,1,0
+C101115,6,Month-to-month,None,18.0,0,Card (auto),1,0,0
+C101116,6,Two year,None,18.0,0,Mailed check,0,1,0
+C101117,28,One year,None,18.0,2,Card (auto),1,1,0
+C101118,9,Month-to-month,Fiber,88.09,2,Electronic check,0,0,1
+C101119,37,One year,Fiber,61.89,1,Card (auto),1,0,0
+C101120,15,Two year,DSL,52.16,2,Electronic check,1,0,0
+C101121,20,Two year,DSL,59.63,0,Card (auto),0,1,0
+C101122,43,Month-to-month,None,35.68,1,Electronic check,0,0,0
+C101123,12,Month-to-month,Fiber,80.62,5,Electronic check,1,1,1
+C101124,4,Month-to-month,Fiber,74.92,1,Bank transfer (auto),0,1,0
+C101125,33,Month-to-month,None,29.62,0,Bank transfer (auto),1,1,0
+C101126,2,One year,Fiber,71.84,3,Bank transfer (auto),1,0,1
+C101127,45,Two year,Fiber,70.37,3,Bank transfer (auto),1,0,0
+C101128,10,Month-to-month,Fiber,61.09,3,Bank transfer (auto),0,0,1
+C101129,2,Month-to-month,None,25.07,2,Card (auto),0,0,0
+C101130,31,Month-to-month,DSL,44.11,1,Card (auto),1,0,0
+C101131,36,One year,None,30.2,2,Electronic check,0,0,0
+C101132,14,One year,Fiber,92.39,5,Bank transfer (auto),1,0,0
+C101133,4,Month-to-month,None,19.05,1,Electronic check,1,0,0
+C101134,48,One year,Fiber,84.37,1,Electronic check,0,0,0
+C101135,56,Two year,Fiber,82.52,2,Electronic check,1,0,0
+C101136,68,Two year,DSL,53.24,0,Bank transfer (auto),0,0,0
+C101137,9,Month-to-month,DSL,72.4,1,Mailed check,1,0,1
+C101138,47,One year,DSL,54.88,1,Bank transfer (auto),1,0,0
+C101139,34,One year,None,36.55,0,Bank transfer (auto),0,0,0
+C101140,32,Two year,Fiber,76.38,2,Bank transfer (auto),1,0,0
+C101141,21,Month-to-month,Fiber,100.67,3,Card (auto),1,0,1
+C101142,4,Month-to-month,Fiber,79.42,2,Mailed check,1,0,1
+C101143,8,Month-to-month,DSL,48.28,0,Mailed check,1,0,1
+C101144,7,Month-to-month,None,22.71,1,Mailed check,1,0,1
+C101145,70,Month-to-month,None,26.4,2,Bank transfer (auto),0,0,0
+C101146,37,Two year,DSL,62.53,1,Mailed check,0,0,0
+C101147,28,One year,Fiber,72.62,4,Electronic check,0,0,0
+C101148,72,One year,Fiber,99.46,5,Card (auto),1,1,1
+C101149,6,One year,Fiber,81.13,0,Electronic check,0,0,0
+C101150,8,Month-to-month,Fiber,91.37,1,Card (auto),0,0,1
+C101151,12,Month-to-month,Fiber,70.11,1,Mailed check,1,0,1
+C101152,4,Month-to-month,DSL,59.48,1,Bank transfer (auto),0,0,0
+C101153,14,Two year,Fiber,74.85,0,Mailed check,1,1,0
+C101154,21,One year,DSL,67.16,2,Electronic check,1,0,0
+C101155,17,One year,None,20.16,3,Electronic check,1,1,0
+C101156,7,One year,Fiber,73.93,2,Bank transfer (auto),0,0,0
+C101157,4,One year,Fiber,80.82,0,Electronic check,1,1,0
+C101158,72,Two year,Fiber,80.34,3,Card (auto),0,0,0
+C101159,72,One year,Fiber,79.5,3,Card (auto),1,0,1
+C101160,9,Two year,DSL,55.71,1,Bank transfer (auto),1,0,0
+C101161,31,Two year,DSL,64.66,1,Electronic check,1,0,0
+C101162,4,One year,DSL,67.87,4,Electronic check,1,0,0
+C101163,43,Two year,None,45.19,2,Card (auto),1,0,0
+C101164,29,Month-to-month,DSL,58.16,0,Mailed check,0,0,0
+C101165,9,Month-to-month,DSL,48.6,1,Card (auto),1,1,1
+C101166,72,Two year,None,47.06,2,Mailed check,0,0,0
+C101167,2,Month-to-month,None,25.46,1,Electronic check,0,0,0
+C101168,36,Month-to-month,DSL,66.89,0,Mailed check,0,0,0
+C101169,54,Month-to-month,DSL,57.21,0,Card (auto),1,0,0
+C101170,27,One year,Fiber,82.68,1,Electronic check,0,0,0
+C101171,7,Month-to-month,DSL,41.27,0,Electronic check,1,0,1
+C101172,18,One year,DSL,27.78,1,Card (auto),1,0,0
+C101173,11,Month-to-month,DSL,52.54,0,Electronic check,0,0,0
+C101174,21,One year,Fiber,79.5,0,Electronic check,0,0,1
+C101175,72,Two year,DSL,49.22,4,Mailed check,1,0,0
+C101176,5,One year,Fiber,80.58,2,Mailed check,0,0,0
+C101177,13,Month-to-month,Fiber,80.51,3,Card (auto),1,0,1
+C101178,46,One year,Fiber,77.28,1,Bank transfer (auto),0,0,0
+C101179,10,Two year,DSL,59.66,1,Bank transfer (auto),1,0,0
+C101180,5,One year,Fiber,78.17,0,Electronic check,1,0,1
+C101181,6,Month-to-month,None,18.0,0,Mailed check,1,0,1
+C101182,1,Month-to-month,Fiber,83.13,0,Electronic check,1,0,1
+C101183,1,Two year,DSL,56.47,1,Card (auto),1,0,0
+C101184,37,One year,Fiber,71.16,1,Electronic check,0,0,0
+C101185,2,Month-to-month,DSL,35.44,0,Card (auto),0,0,0
+C101186,66,One year,None,26.22,1,Mailed check,0,0,0
+C101187,7,One year,Fiber,84.61,4,Mailed check,0,0,0
+C101188,8,Month-to-month,DSL,69.58,1,Bank transfer (auto),0,0,1
+C101189,31,Two year,None,19.35,1,Bank transfer (auto),0,0,0
+C101190,7,Month-to-month,DSL,64.14,0,Card (auto),1,0,0
+C101191,40,Month-to-month,Fiber,92.1,0,Electronic check,1,0,1
+C101192,8,Month-to-month,Fiber,73.44,2,Electronic check,0,0,1
+C101193,15,Month-to-month,None,39.6,0,Electronic check,1,1,0
+C101194,20,Two year,DSL,77.36,1,Card (auto),0,0,0
+C101195,66,One year,Fiber,75.67,2,Electronic check,1,0,0
+C101196,14,Month-to-month,DSL,66.03,0,Electronic check,0,0,1
+C101197,17,Month-to-month,Fiber,74.46,3,Mailed check,0,0,0
+C101198,25,Month-to-month,DSL,60.61,1,Card (auto),1,0,0
+C101199,2,One year,None,18.0,3,Electronic check,0,0,0
+C101200,72,Two year,DSL,47.78,0,Bank transfer (auto),0,0,0
+C101201,2,Month-to-month,DSL,74.77,0,Electronic check,1,0,0
+C101202,2,Month-to-month,Fiber,92.44,1,Electronic check,1,0,1
+C101203,15,Month-to-month,None,36.86,0,Bank transfer (auto),1,0,1
+C101204,24,Month-to-month,DSL,97.04,3,Mailed check,1,0,0
+C101205,16,One year,None,23.19,2,Electronic check,0,0,0
+C101206,72,Two year,DSL,44.92,2,Bank transfer (auto),0,0,0
+C101207,2,Month-to-month,None,18.0,0,Mailed check,0,0,0
+C101208,6,Month-to-month,None,18.0,2,Bank transfer (auto),0,0,0
+C101209,21,Month-to-month,DSL,38.5,0,Electronic check,1,0,1
+C101210,15,Month-to-month,DSL,75.83,3,Electronic check,0,0,1
+C101211,22,One year,Fiber,77.79,2,Card (auto),1,0,1
+C101212,2,Month-to-month,Fiber,65.34,4,Bank transfer (auto),0,0,1
+C101213,8,One year,None,26.91,2,Card (auto),1,0,0
+C101214,21,One year,DSL,60.45,0,Mailed check,1,0,0
+C101215,14,Month-to-month,Fiber,81.37,5,Bank transfer (auto),1,0,1
+C101216,8,One year,Fiber,97.55,1,Mailed check,1,0,1
+C101217,11,Month-to-month,None,25.51,0,Electronic check,1,0,1
+C101218,72,One year,Fiber,82.23,1,Electronic check,0,0,0
+C101219,3,Month-to-month,DSL,63.76,0,Card (auto),1,0,1
+C101220,49,One year,DSL,45.49,0,Bank transfer (auto),1,1,0
+C101221,11,One year,Fiber,83.9,2,Mailed check,1,0,0
+C101222,72,One year,None,22.43,0,Electronic check,0,0,0
+C101223,26,Month-to-month,DSL,68.96,0,Mailed check,1,1,1
+C101224,58,Two year,None,34.58,1,Electronic check,1,0,0
+C101225,8,Month-to-month,DSL,30.47,0,Electronic check,1,0,1
+C101226,24,One year,DSL,66.59,0,Electronic check,1,0,0
+C101227,23,Month-to-month,Fiber,84.52,0,Bank transfer (auto),0,0,1
+C101228,4,Month-to-month,None,26.15,4,Card (auto),0,1,1
+C101229,4,One year,Fiber,64.95,2,Electronic check,1,0,1
+C101230,24,Month-to-month,Fiber,101.38,2,Electronic check,0,0,1
+C101231,72,One year,DSL,48.06,3,Mailed check,1,0,1
+C101232,7,Month-to-month,DSL,59.51,2,Bank transfer (auto),0,0,1
+C101233,1,One year,None,18.0,2,Card (auto),0,0,0
+C101234,1,One year,None,34.48,1,Mailed check,0,0,0
+C101235,34,Two year,None,18.15,0,Electronic check,0,0,0
+C101236,1,Month-to-month,DSL,52.58,0,Electronic check,1,1,0
+C101237,1,Month-to-month,Fiber,92.26,3,Electronic check,0,0,0
+C101238,72,Two year,DSL,54.53,1,Card (auto),1,0,0
+C101239,2,Month-to-month,Fiber,77.67,3,Card (auto),1,0,1
+C101240,1,Month-to-month,Fiber,96.8,2,Mailed check,0,0,1
+C101241,15,One year,None,18.0,2,Card (auto),0,0,0
+C101242,51,Month-to-month,DSL,66.52,0,Mailed check,0,0,0
+C101243,14,Two year,None,45.22,1,Mailed check,1,0,0
+C101244,72,One year,Fiber,79.13,2,Card (auto),0,0,0
+C101245,4,One year,DSL,69.05,2,Electronic check,0,0,1
+C101246,30,Month-to-month,Fiber,69.11,2,Bank transfer (auto),0,1,0
+C101247,54,Two year,DSL,55.96,1,Electronic check,1,0,0
+C101248,29,Two year,None,29.36,4,Mailed check,0,0,0
+C101249,7,One year,Fiber,65.79,0,Bank transfer (auto),1,0,0
+C101250,24,Two year,Fiber,55.44,2,Card (auto),0,0,0
+C101251,15,Month-to-month,Fiber,95.07,1,Mailed check,0,0,1
+C101252,72,One year,Fiber,53.39,1,Electronic check,1,0,0
+C101253,72,Two year,DSL,62.27,0,Bank transfer (auto),1,0,0
+C101254,10,Month-to-month,None,23.33,2,Mailed check,0,0,0
+C101255,10,Month-to-month,None,24.02,1,Electronic check,1,1,0
+C101256,3,Month-to-month,Fiber,96.08,5,Card (auto),1,1,0
+C101257,17,Month-to-month,Fiber,80.59,1,Bank transfer (auto),0,0,0
+C101258,17,Month-to-month,Fiber,82.22,2,Electronic check,0,0,0
+C101259,56,Two year,Fiber,90.59,1,Bank transfer (auto),0,0,0
+C101260,72,Two year,Fiber,84.09,1,Electronic check,1,0,0
+C101261,35,One year,Fiber,64.08,1,Card (auto),1,0,0
+C101262,72,One year,None,30.47,0,Electronic check,0,0,0
+C101263,72,One year,Fiber,104.75,2,Card (auto),1,0,0
+C101264,5,Month-to-month,Fiber,69.1,1,Bank transfer (auto),1,0,1
+C101265,5,Month-to-month,Fiber,82.47,2,Electronic check,0,0,1
+C101266,26,Month-to-month,DSL,42.27,0,Card (auto),1,0,0
+C101267,46,Month-to-month,Fiber,59.09,3,Bank transfer (auto),1,0,0
+C101268,42,One year,Fiber,91.91,1,Mailed check,0,0,0
+C101269,9,Month-to-month,DSL,54.33,1,Electronic check,1,1,0
+C101270,37,Month-to-month,DSL,56.67,1,Card (auto),1,0,0
+C101271,17,Month-to-month,DSL,56.98,0,Card (auto),1,0,1
+C101272,12,Month-to-month,DSL,62.85,0,Electronic check,0,0,0
+C101273,47,Two year,Fiber,91.46,2,Card (auto),1,0,0
+C101274,2,Month-to-month,Fiber,85.36,0,Card (auto),1,0,0
+C101275,12,Month-to-month,DSL,57.35,2,Card (auto),0,0,0
+C101276,4,Month-to-month,Fiber,51.79,2,Card (auto),0,0,1
+C101277,1,Month-to-month,Fiber,65.8,1,Electronic check,1,0,0
+C101278,5,Month-to-month,Fiber,76.83,2,Bank transfer (auto),1,0,1
+C101279,24,One year,Fiber,73.65,3,Card (auto),0,0,1
+C101280,26,Month-to-month,DSL,39.23,2,Electronic check,1,0,0
+C101281,19,Two year,DSL,56.78,1,Electronic check,0,0,0
+C101282,3,Month-to-month,DSL,57.65,2,Electronic check,0,0,1
+C101283,4,Month-to-month,DSL,72.08,4,Electronic check,1,0,1
+C101284,20,Two year,DSL,48.29,2,Electronic check,1,0,0
+C101285,7,Month-to-month,Fiber,87.53,1,Card (auto),1,1,1
+C101286,43,One year,Fiber,69.96,1,Card (auto),0,0,0
+C101287,61,Month-to-month,DSL,54.27,1,Bank transfer (auto),0,0,0
+C101288,51,Month-to-month,Fiber,58.24,1,Card (auto),1,0,0
+C101289,35,Month-to-month,DSL,33.42,1,Bank transfer (auto),0,1,0
+C101290,3,Month-to-month,Fiber,92.06,2,Mailed check,0,0,1
+C101291,9,Month-to-month,None,18.0,0,Card (auto),0,0,0
+C101292,6,Month-to-month,Fiber,80.83,2,Electronic check,1,0,1
+C101293,26,Month-to-month,Fiber,73.35,1,Electronic check,1,0,1
+C101294,55,Month-to-month,Fiber,73.97,2,Mailed check,0,0,0
+C101295,11,One year,Fiber,77.47,5,Electronic check,0,0,1
+C101296,18,Month-to-month,DSL,57.79,1,Electronic check,1,0,0
+C101297,9,Month-to-month,DSL,59.47,1,Electronic check,1,0,1
+C101298,49,Two year,None,18.52,1,Electronic check,1,0,0
+C101299,11,Month-to-month,Fiber,78.73,1,Card (auto),1,0,1
+C101300,72,One year,None,18.0,1,Mailed check,1,0,0
+C101301,35,Month-to-month,Fiber,73.61,2,Electronic check,0,0,0
+C101302,13,Two year,Fiber,62.86,3,Card (auto),1,0,0
+C101303,42,Month-to-month,None,18.0,0,Mailed check,0,0,0
+C101304,53,Two year,DSL,39.67,3,Electronic check,1,0,0
+C101305,15,Month-to-month,Fiber,75.3,3,Bank transfer (auto),0,0,1
+C101306,9,Month-to-month,DSL,71.02,3,Electronic check,1,0,0
+C101307,1,One year,None,34.45,1,Bank transfer (auto),0,1,0
+C101308,10,Month-to-month,None,18.0,1,Electronic check,0,0,1
+C101309,17,One year,Fiber,61.45,3,Mailed check,0,0,1
+C101310,16,One year,DSL,37.08,4,Card (auto),1,0,0
+C101311,14,Month-to-month,Fiber,67.23,3,Electronic check,1,1,1
+C101312,12,One year,Fiber,104.66,0,Mailed check,1,1,0
+C101313,2,Month-to-month,Fiber,76.73,2,Mailed check,1,0,1
+C101314,3,Two year,Fiber,59.98,1,Mailed check,1,0,0
+C101315,13,Month-to-month,DSL,61.41,1,Bank transfer (auto),1,0,0
+C101316,4,Month-to-month,Fiber,73.36,1,Card (auto),1,0,0
+C101317,3,One year,DSL,77.91,0,Bank transfer (auto),0,0,0
+C101318,25,Month-to-month,Fiber,92.14,4,Card (auto),1,0,1
+C101319,72,Month-to-month,Fiber,91.44,2,Electronic check,0,0,1
+C101320,19,Two year,Fiber,87.29,2,Card (auto),1,0,1
+C101321,1,Month-to-month,None,28.13,1,Mailed check,0,0,1
+C101322,41,Month-to-month,DSL,47.89,0,Mailed check,1,0,1
+C101323,11,Month-to-month,Fiber,81.72,1,Bank transfer (auto),0,0,0
+C101324,2,One year,Fiber,103.23,4,Electronic check,1,1,1
+C101325,1,One year,Fiber,96.16,1,Bank transfer (auto),1,0,1
+C101326,49,One year,None,27.56,1,Mailed check,0,0,0
+C101327,4,Month-to-month,DSL,59.65,1,Mailed check,0,0,0
+C101328,14,Month-to-month,None,26.76,1,Electronic check,0,1,1
+C101329,2,Month-to-month,Fiber,65.95,1,Electronic check,1,0,1
+C101330,5,Month-to-month,DSL,53.65,1,Card (auto),0,0,0
+C101331,10,Month-to-month,DSL,58.1,2,Mailed check,0,0,1
+C101332,72,Two year,None,30.96,1,Card (auto),0,1,0
+C101333,5,Month-to-month,Fiber,82.21,2,Mailed check,1,0,0
+C101334,19,Month-to-month,Fiber,101.08,1,Electronic check,0,0,1
+C101335,29,One year,None,34.42,0,Mailed check,1,0,0
+C101336,22,Month-to-month,DSL,46.66,2,Bank transfer (auto),1,0,0
+C101337,2,Month-to-month,Fiber,67.85,1,Bank transfer (auto),1,0,1
+C101338,58,Two year,Fiber,73.36,1,Electronic check,1,0,0
+C101339,16,Two year,DSL,52.25,0,Electronic check,0,0,0
+C101340,17,Month-to-month,Fiber,88.8,4,Electronic check,1,0,1
+C101341,38,Two year,Fiber,106.62,0,Card (auto),0,0,0
+C101342,22,Month-to-month,DSL,49.01,0,Card (auto),1,0,1
+C101343,22,One year,None,18.0,1,Bank transfer (auto),1,0,0
+C101344,12,One year,DSL,49.08,2,Bank transfer (auto),0,0,0
+C101345,54,One year,DSL,59.07,1,Electronic check,0,0,0
+C101346,21,Month-to-month,Fiber,90.68,2,Mailed check,0,1,1
+C101347,4,Month-to-month,Fiber,77.74,3,Electronic check,0,0,1
+C101348,51,Two year,DSL,73.37,2,Electronic check,1,1,0
+C101349,13,Month-to-month,DSL,62.37,0,Card (auto),1,0,1
+C101350,25,Month-to-month,Fiber,99.47,3,Bank transfer (auto),0,0,0
+C101351,8,One year,DSL,66.57,0,Mailed check,0,0,0
+C101352,16,One year,Fiber,94.26,3,Mailed check,1,0,1
+C101353,34,Two year,Fiber,93.04,1,Card (auto),1,0,0
+C101354,1,Month-to-month,DSL,49.02,2,Electronic check,1,0,0
+C101355,72,One year,Fiber,50.71,1,Mailed check,0,0,0
+C101356,13,Month-to-month,Fiber,97.86,2,Mailed check,0,0,1
+C101357,37,Month-to-month,DSL,42.03,0,Bank transfer (auto),1,1,0
+C101358,16,Month-to-month,Fiber,71.89,3,Bank transfer (auto),1,1,1
+C101359,25,Month-to-month,DSL,66.9,1,Card (auto),1,1,1
+C101360,5,Month-to-month,None,48.1,2,Bank transfer (auto),0,0,0
+C101361,8,Month-to-month,None,41.26,2,Card (auto),0,0,1
+C101362,44,Two year,Fiber,77.84,1,Electronic check,1,0,0
+C101363,11,Month-to-month,DSL,66.23,2,Card (auto),1,0,1
+C101364,14,Month-to-month,Fiber,71.19,2,Mailed check,1,0,0
+C101365,40,Two year,DSL,51.28,0,Card (auto),1,0,0
+C101366,2,One year,DSL,73.62,0,Card (auto),1,0,0
+C101367,3,One year,Fiber,66.39,1,Mailed check,1,0,0
+C101368,37,Two year,Fiber,58.81,1,Electronic check,0,1,0
+C101369,14,One year,DSL,46.88,1,Electronic check,1,0,0
+C101370,5,Month-to-month,DSL,63.8,0,Electronic check,1,0,0
+C101371,30,Two year,DSL,45.07,1,Card (auto),1,0,0
+C101372,9,Month-to-month,DSL,51.63,1,Card (auto),1,0,0
+C101373,19,Two year,None,31.66,0,Bank transfer (auto),1,0,0
+C101374,2,Month-to-month,DSL,32.89,1,Bank transfer (auto),1,0,0
+C101375,2,Month-to-month,Fiber,109.38,1,Electronic check,0,0,0
+C101376,2,Month-to-month,None,18.0,2,Electronic check,1,0,1
+C101377,3,Month-to-month,Fiber,100.67,3,Electronic check,1,0,1
+C101378,37,Two year,DSL,39.04,0,Electronic check,0,0,0
+C101379,44,Two year,DSL,54.67,0,Electronic check,0,0,0
+C101380,5,One year,None,31.81,0,Electronic check,0,0,1
+C101381,23,Month-to-month,DSL,68.38,3,Card (auto),0,1,0
+C101382,2,Month-to-month,DSL,70.18,1,Electronic check,1,0,0
+C101383,9,Month-to-month,None,28.91,2,Bank transfer (auto),0,0,1
+C101384,9,One year,DSL,31.85,0,Bank transfer (auto),1,0,0
+C101385,4,Month-to-month,Fiber,82.39,2,Card (auto),1,0,0
+C101386,8,Month-to-month,None,21.27,0,Electronic check,1,0,0
+C101387,68,Month-to-month,DSL,46.55,0,Card (auto),1,0,0
+C101388,50,Two year,Fiber,93.14,3,Card (auto),1,1,0
+C101389,1,Two year,Fiber,63.57,1,Electronic check,1,0,0
+C101390,12,Month-to-month,Fiber,104.66,4,Mailed check,0,0,1
+C101391,62,Two year,DSL,59.45,1,Mailed check,0,0,0
+C101392,6,Month-to-month,None,21.6,0,Card (auto),1,0,1
+C101393,5,One year,DSL,61.96,0,Card (auto),1,0,0
+C101394,3,Month-to-month,DSL,68.39,1,Electronic check,0,0,0
+C101395,49,Month-to-month,Fiber,75.72,3,Mailed check,0,0,1
+C101396,15,One year,DSL,63.11,1,Card (auto),0,0,0
+C101397,12,Month-to-month,Fiber,85.29,2,Bank transfer (auto),1,0,1
+C101398,20,Month-to-month,Fiber,73.41,0,Mailed check,1,0,1
+C101399,72,One year,DSL,59.75,1,Electronic check,1,0,0
+C101400,14,One year,Fiber,73.09,2,Electronic check,1,1,1
+C101401,13,Two year,DSL,60.93,0,Electronic check,1,1,0
+C101402,21,Month-to-month,DSL,50.01,0,Card (auto),1,0,0
+C101403,7,Month-to-month,Fiber,89.61,1,Bank transfer (auto),1,0,1
+C101404,14,Month-to-month,Fiber,92.51,1,Card (auto),1,1,1
+C101405,12,Month-to-month,DSL,70.97,1,Electronic check,0,0,0
+C101406,7,Month-to-month,DSL,61.49,0,Electronic check,0,0,0
+C101407,2,Month-to-month,None,18.0,2,Electronic check,1,0,0
+C101408,19,One year,Fiber,74.74,0,Electronic check,1,0,0
+C101409,25,Month-to-month,DSL,39.18,1,Card (auto),0,0,0
+C101410,72,One year,Fiber,95.86,2,Bank transfer (auto),0,1,1
+C101411,9,Month-to-month,Fiber,65.74,0,Card (auto),1,0,0
+C101412,9,Month-to-month,DSL,69.6,2,Card (auto),0,1,0
+C101413,5,Month-to-month,Fiber,89.11,2,Card (auto),0,0,0
+C101414,5,Month-to-month,DSL,49.22,2,Bank transfer (auto),0,0,1
+C101415,6,Month-to-month,DSL,48.27,1,Mailed check,1,0,0
+C101416,15,Month-to-month,None,18.79,0,Mailed check,0,0,0
+C101417,13,One year,Fiber,73.98,0,Bank transfer (auto),0,0,0
+C101418,72,Two year,None,19.87,1,Electronic check,1,0,0
+C101419,1,Month-to-month,Fiber,60.34,0,Bank transfer (auto),1,0,0
+C101420,10,Month-to-month,DSL,73.93,0,Card (auto),0,0,0
+C101421,15,One year,Fiber,84.84,4,Electronic check,1,0,1
+C101422,15,Month-to-month,DSL,59.94,2,Mailed check,1,0,0
+C101423,10,Month-to-month,Fiber,99.43,2,Mailed check,0,0,1
+C101424,52,Two year,DSL,55.13,0,Mailed check,1,1,0
+C101425,24,Month-to-month,DSL,50.7,1,Mailed check,0,0,0
+C101426,55,Two year,Fiber,65.49,1,Mailed check,1,0,0
+C101427,17,One year,DSL,45.38,1,Card (auto),1,0,0
+C101428,10,Month-to-month,DSL,60.27,0,Card (auto),0,0,0
+C101429,14,Month-to-month,None,24.07,1,Bank transfer (auto),0,1,0
+C101430,23,Month-to-month,None,18.0,2,Card (auto),1,0,0
+C101431,6,Month-to-month,Fiber,73.19,2,Card (auto),1,0,1
+C101432,23,Two year,Fiber,60.02,0,Card (auto),0,0,0
+C101433,6,Month-to-month,Fiber,63.87,0,Electronic check,1,0,1
+C101434,27,Month-to-month,DSL,62.53,1,Mailed check,1,1,0
+C101435,23,Month-to-month,Fiber,81.48,2,Electronic check,1,0,1
+C101436,7,Month-to-month,DSL,50.53,1,Electronic check,1,0,1
+C101437,28,Month-to-month,Fiber,78.38,3,Bank transfer (auto),1,1,1
+C101438,3,Two year,Fiber,91.27,1,Mailed check,0,0,0
+C101439,24,One year,DSL,58.34,0,Electronic check,0,0,0
+C101440,51,Two year,DSL,60.74,2,Mailed check,1,0,0
+C101441,9,One year,DSL,41.87,1,Card (auto),1,0,1
+C101442,72,Two year,DSL,59.9,1,Bank transfer (auto),1,0,0
+C101443,46,One year,None,18.0,0,Electronic check,0,1,0
+C101444,13,Month-to-month,DSL,58.85,1,Bank transfer (auto),1,1,1
+C101445,35,One year,Fiber,73.81,1,Bank transfer (auto),1,1,0
+C101446,16,Month-to-month,None,36.96,0,Bank transfer (auto),0,0,1
+C101447,8,Month-to-month,Fiber,79.88,2,Mailed check,0,0,1
+C101448,72,Two year,None,18.0,3,Card (auto),1,0,0
+C101449,5,Month-to-month,Fiber,76.85,0,Electronic check,1,0,1
+C101450,4,Month-to-month,DSL,58.43,0,Card (auto),0,0,0
+C101451,65,Two year,Fiber,88.27,1,Electronic check,0,1,0
+C101452,1,Month-to-month,DSL,66.97,2,Electronic check,1,1,1
+C101453,9,Month-to-month,Fiber,83.04,2,Card (auto),1,0,0
+C101454,4,Month-to-month,Fiber,101.63,0,Electronic check,0,0,1
+C101455,40,Month-to-month,DSL,38.51,0,Card (auto),1,1,0
+C101456,72,Two year,None,21.06,1,Electronic check,0,0,0
+C101457,2,Month-to-month,DSL,36.84,3,Electronic check,0,0,0
+C101458,54,Two year,Fiber,70.64,1,Bank transfer (auto),1,0,0
+C101459,11,Month-to-month,None,18.0,1,Card (auto),0,1,0
+C101460,32,Two year,Fiber,69.06,4,Bank transfer (auto),1,0,0
+C101461,1,Two year,Fiber,90.66,1,Card (auto),1,0,0
+C101462,42,One year,DSL,51.93,1,Electronic check,1,1,0
+C101463,5,One year,Fiber,95.7,1,Electronic check,1,0,0
+C101464,9,Month-to-month,DSL,58.12,0,Mailed check,0,1,0
+C101465,8,Month-to-month,Fiber,87.45,2,Card (auto),1,1,1
+C101466,44,One year,DSL,70.55,0,Bank transfer (auto),0,0,0
+C101467,20,Month-to-month,Fiber,72.38,0,Mailed check,1,0,1
+C101468,1,Month-to-month,None,21.33,0,Electronic check,1,0,0
+C101469,1,One year,None,36.62,0,Electronic check,1,1,0
+C101470,72,One year,Fiber,81.74,2,Bank transfer (auto),1,1,0
+C101471,72,Two year,Fiber,72.5,2,Electronic check,0,0,0
+C101472,25,Month-to-month,None,59.43,0,Electronic check,0,1,0
+C101473,68,Two year,Fiber,57.89,2,Card (auto),0,0,0
+C101474,22,Month-to-month,Fiber,79.32,6,Electronic check,1,0,1
+C101475,72,One year,DSL,57.07,1,Card (auto),1,0,0
+C101476,10,Month-to-month,DSL,50.95,0,Card (auto),1,0,1
+C101477,41,Two year,None,29.69,2,Bank transfer (auto),1,0,0
+C101478,15,Month-to-month,DSL,54.27,2,Card (auto),0,0,1
+C101479,3,Month-to-month,DSL,57.23,2,Card (auto),1,0,1
+C101480,56,Two year,Fiber,81.2,2,Bank transfer (auto),0,0,0
+C101481,2,One year,DSL,50.5,1,Mailed check,0,0,1
+C101482,65,One year,None,29.38,1,Mailed check,1,0,0
+C101483,11,Month-to-month,None,18.0,0,Electronic check,0,0,1
+C101484,13,Month-to-month,DSL,57.46,0,Card (auto),0,0,1
+C101485,72,One year,DSL,41.17,3,Electronic check,1,0,0
+C101486,25,One year,Fiber,92.76,3,Bank transfer (auto),1,0,0
+C101487,21,One year,DSL,73.53,0,Mailed check,1,0,0
+C101488,31,One year,Fiber,72.0,5,Mailed check,1,0,0
+C101489,33,One year,DSL,34.7,1,Card (auto),1,0,0
+C101490,11,Month-to-month,Fiber,59.17,0,Card (auto),1,0,0
+C101491,11,Month-to-month,Fiber,73.25,4,Electronic check,1,0,1
+C101492,33,Month-to-month,Fiber,74.75,1,Mailed check,1,1,1
+C101493,8,One year,DSL,56.84,1,Bank transfer (auto),1,0,0
+C101494,14,Month-to-month,DSL,63.64,0,Electronic check,1,0,1
+C101495,72,One year,Fiber,76.12,1,Card (auto),1,0,0
+C101496,72,One year,DSL,45.05,1,Electronic check,1,0,0
+C101497,72,Two year,DSL,87.07,0,Electronic check,1,0,0
+C101498,72,Two year,Fiber,80.42,3,Mailed check,0,0,0
+C101499,19,Month-to-month,Fiber,81.98,5,Mailed check,1,0,1
+C101500,9,One year,Fiber,71.02,0,Card (auto),1,0,0
+C101501,19,Month-to-month,DSL,57.9,0,Card (auto),1,1,0
+C101502,20,Month-to-month,Fiber,79.01,2,Electronic check,0,0,0
+C101503,1,Month-to-month,Fiber,86.44,2,Card (auto),0,0,1
+C101504,51,Two year,Fiber,78.38,3,Electronic check,0,0,0
+C101505,2,One year,Fiber,61.45,1,Electronic check,0,0,0
+C101506,28,Month-to-month,Fiber,62.82,1,Electronic check,1,0,0
+C101507,1,Month-to-month,DSL,64.6,0,Bank transfer (auto),1,0,0
+C101508,27,One year,Fiber,87.04,1,Mailed check,0,0,0
+C101509,18,Two year,None,23.77,0,Mailed check,1,0,0
+C101510,10,Month-to-month,Fiber,86.59,2,Electronic check,1,0,1
+C101511,3,Month-to-month,Fiber,96.26,1,Electronic check,1,0,1
+C101512,9,One year,None,18.0,1,Card (auto),1,0,1
+C101513,39,One year,Fiber,94.02,1,Card (auto),1,0,0
+C101514,13,Two year,Fiber,101.71,0,Electronic check,1,0,1
+C101515,9,Month-to-month,None,40.29,1,Electronic check,0,1,1
+C101516,32,Month-to-month,DSL,50.15,2,Bank transfer (auto),1,1,0
+C101517,72,Two year,DSL,62.26,0,Electronic check,0,0,0
+C101518,9,Month-to-month,Fiber,77.99,0,Bank transfer (auto),1,0,1
+C101519,3,Month-to-month,Fiber,67.31,2,Mailed check,1,0,1
+C101520,4,Month-to-month,Fiber,70.54,2,Electronic check,0,0,0
+C101521,60,One year,None,18.69,2,Bank transfer (auto),1,0,0
+C101522,17,Month-to-month,Fiber,74.39,1,Mailed check,1,0,1
+C101523,6,Month-to-month,DSL,54.21,2,Bank transfer (auto),1,0,0
+C101524,9,One year,DSL,38.26,0,Electronic check,1,0,0
+C101525,32,Two year,None,18.0,1,Card (auto),1,0,0
+C101526,12,Two year,DSL,44.89,2,Electronic check,1,0,0
+C101527,11,Month-to-month,Fiber,91.43,4,Bank transfer (auto),0,0,1
+C101528,31,One year,Fiber,80.36,2,Card (auto),1,0,0
+C101529,20,Month-to-month,DSL,59.36,0,Electronic check,1,0,1
+C101530,71,Two year,DSL,47.93,0,Electronic check,1,0,0
+C101531,23,One year,DSL,46.41,0,Electronic check,0,0,0
+C101532,55,One year,Fiber,77.91,3,Bank transfer (auto),1,1,0
+C101533,12,Two year,DSL,57.22,0,Electronic check,1,0,0
+C101534,17,Month-to-month,Fiber,84.48,1,Card (auto),0,0,0
+C101535,2,One year,DSL,77.86,1,Card (auto),1,0,0
+C101536,17,Month-to-month,Fiber,94.8,4,Card (auto),0,0,1
+C101537,52,One year,Fiber,87.42,1,Electronic check,0,0,0
+C101538,17,Month-to-month,None,18.0,0,Electronic check,1,0,1
+C101539,1,One year,Fiber,75.32,1,Bank transfer (auto),0,0,0
+C101540,1,Month-to-month,DSL,52.19,1,Electronic check,0,0,1
+C101541,8,Month-to-month,Fiber,66.45,1,Bank transfer (auto),0,0,0
+C101542,64,One year,None,27.49,3,Bank transfer (auto),1,0,0
+C101543,1,One year,None,19.95,0,Electronic check,1,0,0
+C101544,20,One year,None,22.53,1,Mailed check,0,0,0
+C101545,7,Month-to-month,None,26.73,1,Mailed check,1,0,0
+C101546,32,One year,Fiber,70.46,0,Bank transfer (auto),1,0,0
+C101547,21,One year,DSL,59.53,2,Electronic check,0,0,0
+C101548,10,One year,None,18.1,0,Card (auto),0,0,0
+C101549,40,Month-to-month,DSL,54.57,0,Card (auto),1,0,0
+C101550,3,Month-to-month,None,28.41,1,Card (auto),1,0,0
+C101551,12,One year,None,51.99,0,Electronic check,0,0,0
+C101552,1,Month-to-month,DSL,39.58,2,Electronic check,1,0,0
+C101553,43,Two year,DSL,72.71,1,Bank transfer (auto),0,1,0
+C101554,14,Month-to-month,DSL,56.23,1,Bank transfer (auto),0,1,1
+C101555,4,Month-to-month,Fiber,69.41,0,Bank transfer (auto),0,0,1
+C101556,11,Month-to-month,Fiber,75.42,3,Bank transfer (auto),0,0,0
+C101557,4,Month-to-month,Fiber,71.0,2,Mailed check,0,0,1
+C101558,69,Two year,DSL,65.54,0,Bank transfer (auto),1,1,0
+C101559,18,Two year,None,32.95,0,Card (auto),1,0,0
+C101560,72,Two year,DSL,62.93,0,Mailed check,0,0,0
+C101561,19,One year,DSL,65.32,0,Card (auto),0,0,0
+C101562,69,Two year,DSL,41.71,0,Mailed check,1,0,0
+C101563,9,Month-to-month,DSL,33.34,2,Bank transfer (auto),0,0,0
+C101564,13,Month-to-month,None,31.03,0,Electronic check,0,0,0
+C101565,5,Month-to-month,DSL,51.91,0,Electronic check,1,0,1
+C101566,2,Month-to-month,DSL,44.24,3,Electronic check,1,0,0
+C101567,72,Two year,DSL,68.77,1,Electronic check,1,0,0
+C101568,9,One year,Fiber,103.97,3,Electronic check,1,0,0
+C101569,2,Month-to-month,DSL,70.99,0,Mailed check,0,0,1
+C101570,19,Month-to-month,Fiber,75.67,4,Electronic check,1,0,1
+C101571,25,One year,None,50.25,0,Electronic check,1,1,0
+C101572,10,One year,None,44.39,2,Electronic check,1,0,1
+C101573,4,Month-to-month,DSL,41.5,1,Bank transfer (auto),0,0,1
+C101574,32,Month-to-month,None,29.4,1,Bank transfer (auto),1,0,1
+C101575,6,Month-to-month,Fiber,79.26,1,Electronic check,1,0,0
+C101576,8,Month-to-month,Fiber,65.74,2,Bank transfer (auto),1,0,1
+C101577,3,One year,DSL,60.02,1,Card (auto),1,0,0
+C101578,22,Month-to-month,Fiber,84.42,0,Electronic check,1,0,1
+C101579,1,Month-to-month,Fiber,60.26,0,Bank transfer (auto),0,1,1
+C101580,11,Two year,None,18.0,0,Electronic check,1,0,0
+C101581,6,Month-to-month,Fiber,66.97,2,Mailed check,1,0,1
+C101582,6,Month-to-month,None,18.0,1,Mailed check,0,0,0
+C101583,1,Two year,Fiber,66.0,2,Mailed check,1,1,1
+C101584,9,Month-to-month,DSL,48.84,2,Card (auto),0,0,1
+C101585,35,Month-to-month,Fiber,94.09,1,Mailed check,0,0,0
+C101586,25,Two year,DSL,57.17,1,Mailed check,1,0,0
+C101587,1,Month-to-month,DSL,43.31,0,Bank transfer (auto),0,0,0
+C101588,1,Two year,DSL,35.46,0,Bank transfer (auto),0,0,0
+C101589,9,One year,DSL,45.58,2,Bank transfer (auto),1,0,1
+C101590,7,Month-to-month,DSL,44.72,0,Card (auto),0,1,1
+C101591,28,Month-to-month,Fiber,75.96,1,Electronic check,1,0,1
+C101592,52,Two year,DSL,64.62,2,Card (auto),1,0,0
+C101593,12,Month-to-month,Fiber,61.11,0,Card (auto),1,0,0
+C101594,16,Month-to-month,Fiber,81.15,1,Bank transfer (auto),1,0,1
+C101595,27,Two year,Fiber,92.74,2,Mailed check,1,1,0
+C101596,21,Month-to-month,DSL,58.36,0,Card (auto),1,0,1
+C101597,22,Two year,Fiber,81.48,2,Electronic check,0,0,0
+C101598,5,One year,DSL,43.13,0,Mailed check,1,0,1
+C101599,7,One year,Fiber,72.89,1,Mailed check,0,0,1
+C101600,3,Month-to-month,DSL,75.75,0,Card (auto),1,0,1
+C101601,8,One year,Fiber,81.91,1,Bank transfer (auto),1,0,0
+C101602,72,Two year,Fiber,84.53,1,Card (auto),1,0,0
+C101603,9,Month-to-month,DSL,51.49,0,Electronic check,1,0,0
+C101604,1,Month-to-month,None,18.0,1,Card (auto),1,0,0
+C101605,10,Month-to-month,Fiber,80.12,0,Electronic check,1,0,0
+C101606,1,Month-to-month,DSL,56.45,1,Mailed check,0,0,0
+C101607,12,Month-to-month,None,18.34,0,Electronic check,0,0,0
+C101608,28,Two year,None,41.47,0,Mailed check,1,0,0
+C101609,49,Month-to-month,None,34.37,2,Electronic check,1,1,0
+C101610,7,Month-to-month,Fiber,62.61,0,Card (auto),0,0,1
+C101611,1,Month-to-month,DSL,52.09,0,Card (auto),1,0,0
+C101612,1,Month-to-month,Fiber,66.6,2,Mailed check,1,0,0
+C101613,10,Month-to-month,Fiber,77.49,2,Card (auto),0,0,0
+C101614,5,Month-to-month,DSL,21.44,0,Bank transfer (auto),1,0,0
+C101615,32,Month-to-month,None,27.36,1,Bank transfer (auto),0,0,0
+C101616,12,One year,Fiber,82.05,0,Electronic check,1,0,0
+C101617,4,Month-to-month,Fiber,67.65,1,Mailed check,0,0,1
+C101618,8,Month-to-month,None,43.67,1,Electronic check,1,0,1
+C101619,10,Two year,DSL,61.0,3,Card (auto),1,1,1
+C101620,42,One year,Fiber,80.25,1,Card (auto),0,0,0
+C101621,5,Month-to-month,Fiber,82.07,0,Electronic check,1,0,1
+C101622,13,Two year,Fiber,77.47,0,Card (auto),1,0,0
+C101623,15,One year,Fiber,72.82,2,Bank transfer (auto),0,1,0
+C101624,5,Month-to-month,None,20.0,1,Electronic check,1,0,1
+C101625,3,Month-to-month,DSL,61.63,1,Electronic check,0,0,0
+C101626,10,Month-to-month,Fiber,68.12,4,Bank transfer (auto),1,0,1
+C101627,11,Month-to-month,Fiber,66.74,1,Bank transfer (auto),1,0,0
+C101628,2,Month-to-month,Fiber,93.19,1,Mailed check,0,0,1
+C101629,8,Month-to-month,None,18.0,1,Electronic check,0,0,1
+C101630,13,Two year,None,27.11,1,Card (auto),1,0,0
+C101631,6,One year,Fiber,67.57,2,Electronic check,0,0,0
+C101632,15,Month-to-month,Fiber,78.71,2,Electronic check,1,1,0
+C101633,23,Month-to-month,DSL,46.78,0,Mailed check,0,0,0
+C101634,4,Month-to-month,Fiber,71.79,3,Bank transfer (auto),0,0,0
+C101635,2,Month-to-month,Fiber,78.96,0,Mailed check,0,1,1
+C101636,3,Month-to-month,DSL,58.38,1,Electronic check,1,1,0
+C101637,18,Month-to-month,DSL,51.96,3,Card (auto),1,0,0
+C101638,72,Two year,Fiber,96.34,5,Card (auto),1,0,0
+C101639,17,Month-to-month,Fiber,83.27,0,Card (auto),0,0,0
+C101640,43,One year,DSL,49.56,1,Card (auto),1,0,0
+C101641,30,One year,Fiber,81.38,1,Electronic check,1,0,0
+C101642,2,Month-to-month,None,29.14,0,Card (auto),1,0,0
+C101643,42,One year,Fiber,89.62,3,Electronic check,0,0,0
+C101644,4,Month-to-month,None,18.0,0,Electronic check,0,0,1
+C101645,2,Month-to-month,Fiber,60.15,4,Mailed check,0,0,1
+C101646,2,Month-to-month,DSL,35.53,3,Bank transfer (auto),0,0,1
+C101647,6,Two year,None,18.0,1,Mailed check,0,0,0
+C101648,64,Month-to-month,DSL,67.25,2,Mailed check,0,0,0
+C101649,26,Two year,Fiber,57.11,1,Electronic check,1,0,0
+C101650,3,Month-to-month,Fiber,95.13,0,Bank transfer (auto),1,0,0
+C101651,5,Month-to-month,Fiber,81.08,2,Electronic check,1,0,1
+C101652,72,Two year,DSL,62.82,0,Mailed check,1,0,0
+C101653,61,One year,None,18.0,0,Mailed check,0,1,0
+C101654,20,Month-to-month,Fiber,74.2,3,Electronic check,0,1,1
+C101655,56,Two year,Fiber,91.56,0,Card (auto),0,0,0
+C101656,19,One year,DSL,45.02,3,Card (auto),0,0,0
+C101657,6,Month-to-month,Fiber,97.33,2,Mailed check,1,0,1
+C101658,31,One year,None,30.69,0,Electronic check,0,0,0
+C101659,9,One year,Fiber,78.93,4,Bank transfer (auto),0,0,1
+C101660,9,Month-to-month,DSL,69.96,1,Bank transfer (auto),1,0,0
+C101661,24,One year,None,22.96,1,Mailed check,1,0,0
+C101662,20,Two year,Fiber,82.74,3,Bank transfer (auto),1,0,0
+C101663,33,One year,DSL,59.65,0,Card (auto),1,0,0
+C101664,2,One year,DSL,39.09,0,Electronic check,0,1,1
+C101665,47,Two year,DSL,58.52,2,Mailed check,1,0,0
+C101666,17,One year,DSL,67.21,2,Electronic check,0,0,0
+C101667,12,Month-to-month,DSL,66.13,1,Card (auto),1,0,1
+C101668,20,One year,Fiber,97.63,2,Card (auto),1,0,1
+C101669,12,One year,Fiber,83.75,2,Bank transfer (auto),1,0,0
+C101670,1,One year,Fiber,69.33,3,Mailed check,1,0,1
+C101671,11,Month-to-month,DSL,75.37,0,Card (auto),0,0,0
+C101672,40,Month-to-month,DSL,34.67,1,Bank transfer (auto),0,0,0
+C101673,1,Month-to-month,Fiber,86.92,1,Card (auto),0,0,1
+C101674,13,Two year,Fiber,52.91,1,Bank transfer (auto),1,0,0
+C101675,22,Month-to-month,Fiber,76.98,2,Mailed check,1,1,1
+C101676,20,Month-to-month,Fiber,105.11,0,Bank transfer (auto),1,1,1
+C101677,17,Two year,Fiber,61.28,3,Electronic check,1,0,1
+C101678,20,Month-to-month,DSL,75.22,4,Mailed check,1,0,1
+C101679,5,Month-to-month,Fiber,75.94,1,Card (auto),1,1,1
+C101680,17,Month-to-month,Fiber,71.14,4,Bank transfer (auto),1,0,0
+C101681,4,Month-to-month,None,22.59,1,Bank transfer (auto),0,1,0
+C101682,72,One year,None,22.31,1,Card (auto),1,0,0
+C101683,1,Month-to-month,None,30.89,1,Card (auto),1,0,0
+C101684,16,Month-to-month,DSL,62.88,2,Mailed check,0,0,0
+C101685,9,Month-to-month,None,31.62,2,Mailed check,1,0,0
+C101686,3,Month-to-month,None,28.36,2,Bank transfer (auto),0,0,0
+C101687,42,Two year,DSL,52.52,0,Mailed check,1,0,0
+C101688,4,Month-to-month,DSL,75.72,1,Card (auto),1,0,1
+C101689,20,Month-to-month,DSL,68.18,1,Bank transfer (auto),1,0,1
+C101690,21,One year,DSL,53.89,2,Electronic check,1,0,0
+C101691,31,Month-to-month,None,28.09,1,Bank transfer (auto),1,1,0
+C101692,9,Month-to-month,None,30.08,0,Electronic check,0,0,0
+C101693,10,Month-to-month,DSL,74.59,1,Electronic check,0,1,1
+C101694,12,One year,DSL,57.41,0,Mailed check,1,0,0
+C101695,9,Month-to-month,DSL,57.31,0,Mailed check,1,0,0
+C101696,1,Month-to-month,Fiber,87.52,1,Bank transfer (auto),1,1,1
+C101697,15,Month-to-month,None,29.71,1,Electronic check,0,0,0
+C101698,10,Month-to-month,DSL,45.88,1,Electronic check,1,0,1
+C101699,13,Month-to-month,None,18.0,1,Electronic check,0,0,1
+C101700,31,Two year,Fiber,89.49,2,Electronic check,1,0,0
+C101701,53,Two year,Fiber,84.77,0,Bank transfer (auto),0,0,0
+C101702,17,Two year,DSL,57.81,2,Card (auto),1,0,0
+C101703,39,Month-to-month,DSL,52.59,3,Card (auto),0,0,1
+C101704,7,One year,Fiber,71.32,2,Card (auto),1,0,0
+C101705,64,One year,DSL,52.07,2,Mailed check,0,0,0
+C101706,51,One year,None,18.0,3,Mailed check,1,0,0
+C101707,20,Two year,DSL,44.54,3,Electronic check,1,0,1
+C101708,51,Month-to-month,DSL,50.77,3,Mailed check,0,0,0
+C101709,22,Month-to-month,Fiber,86.62,3,Electronic check,1,0,0
+C101710,11,One year,Fiber,72.15,0,Electronic check,0,0,0
+C101711,18,Month-to-month,Fiber,87.18,0,Bank transfer (auto),1,0,0
+C101712,56,Month-to-month,Fiber,90.24,2,Card (auto),0,0,0
+C101713,62,Two year,DSL,56.15,1,Card (auto),0,0,0
+C101714,5,Month-to-month,None,18.6,0,Mailed check,1,0,0
+C101715,10,Two year,None,31.94,2,Bank transfer (auto),1,0,1
+C101716,48,Two year,Fiber,87.34,2,Mailed check,0,0,0
+C101717,5,Month-to-month,Fiber,104.48,1,Card (auto),1,0,1
+C101718,31,One year,DSL,55.19,2,Electronic check,1,0,0
+C101719,12,Month-to-month,None,35.93,2,Mailed check,0,0,1
+C101720,5,Month-to-month,Fiber,94.15,2,Card (auto),1,0,0
+C101721,4,Two year,Fiber,99.55,2,Mailed check,1,1,0
+C101722,38,Two year,DSL,34.66,0,Electronic check,1,0,0
+C101723,10,One year,DSL,60.13,2,Bank transfer (auto),1,1,0
+C101724,4,Month-to-month,DSL,53.1,2,Mailed check,0,0,0
+C101725,24,Two year,Fiber,74.2,4,Electronic check,1,0,0
+C101726,39,One year,DSL,26.18,1,Bank transfer (auto),1,0,0
+C101727,51,Two year,None,18.0,0,Mailed check,0,0,0
+C101728,61,One year,DSL,50.13,1,Card (auto),0,0,0
+C101729,34,Month-to-month,Fiber,87.82,1,Mailed check,0,0,0
+C101730,51,One year,Fiber,69.38,2,Mailed check,1,0,0
+C101731,24,Two year,DSL,60.36,0,Electronic check,1,0,0
+C101732,62,Two year,DSL,39.54,1,Electronic check,0,0,0
+C101733,72,One year,Fiber,79.12,3,Bank transfer (auto),0,0,0
+C101734,3,Month-to-month,Fiber,84.96,3,Card (auto),1,1,0
+C101735,30,Two year,Fiber,71.41,1,Bank transfer (auto),1,0,0
+C101736,4,Month-to-month,DSL,47.78,2,Card (auto),0,0,0
+C101737,1,Month-to-month,None,26.61,0,Electronic check,1,0,0
+C101738,8,Month-to-month,DSL,75.17,0,Electronic check,1,0,0
+C101739,5,Month-to-month,DSL,55.25,2,Electronic check,1,0,1
+C101740,40,Two year,Fiber,65.5,1,Bank transfer (auto),1,0,0
+C101741,11,Month-to-month,Fiber,80.34,1,Bank transfer (auto),0,0,0
+C101742,72,Two year,DSL,65.45,2,Electronic check,1,0,0
+C101743,3,Month-to-month,DSL,73.71,1,Bank transfer (auto),1,0,0
+C101744,23,One year,DSL,59.5,2,Card (auto),1,0,0
+C101745,8,Month-to-month,Fiber,84.25,2,Mailed check,0,1,1
+C101746,25,Month-to-month,None,28.46,0,Card (auto),1,0,1
+C101747,10,Month-to-month,DSL,61.32,1,Card (auto),1,0,0
+C101748,11,Two year,DSL,60.06,4,Card (auto),1,0,0
+C101749,24,Month-to-month,DSL,51.31,1,Mailed check,0,0,0
+C101750,28,Month-to-month,DSL,65.29,0,Electronic check,1,0,1
+C101751,14,One year,DSL,47.23,1,Card (auto),0,0,0
+C101752,5,Month-to-month,Fiber,58.59,2,Electronic check,1,1,1
+C101753,17,Month-to-month,Fiber,72.86,2,Mailed check,1,0,1
+C101754,16,Month-to-month,Fiber,72.24,1,Mailed check,0,0,0
+C101755,38,Two year,DSL,59.4,1,Electronic check,1,0,0
+C101756,8,Month-to-month,DSL,43.39,1,Mailed check,1,1,0
+C101757,14,Month-to-month,Fiber,49.49,0,Bank transfer (auto),1,0,0
+C101758,72,Two year,DSL,39.18,3,Card (auto),1,1,0
+C101759,72,Two year,DSL,49.28,0,Card (auto),0,1,0
+C101760,15,One year,DSL,42.14,1,Bank transfer (auto),1,0,0
+C101761,61,Month-to-month,None,18.0,2,Card (auto),0,0,0
+C101762,68,Two year,DSL,63.8,0,Mailed check,1,0,0
+C101763,11,Month-to-month,DSL,47.26,0,Mailed check,1,0,1
+C101764,10,Month-to-month,None,36.07,0,Mailed check,0,0,0
+C101765,8,Month-to-month,Fiber,87.68,1,Electronic check,1,0,1
+C101766,6,Month-to-month,None,33.37,0,Bank transfer (auto),1,0,0
+C101767,33,Month-to-month,Fiber,78.91,1,Bank transfer (auto),1,0,1
+C101768,12,Two year,DSL,48.47,0,Electronic check,1,1,0
+C101769,3,Month-to-month,Fiber,91.11,7,Card (auto),1,0,1
+C101770,11,Two year,Fiber,73.96,2,Electronic check,1,0,0
+C101771,6,Month-to-month,Fiber,85.04,1,Bank transfer (auto),1,0,1
+C101772,35,One year,DSL,57.02,3,Mailed check,0,0,0
+C101773,23,Month-to-month,Fiber,72.92,2,Card (auto),0,0,0
+C101774,2,Month-to-month,DSL,28.38,1,Bank transfer (auto),1,0,1
+C101775,16,Month-to-month,DSL,55.46,1,Mailed check,1,1,0
+C101776,4,Month-to-month,Fiber,86.34,2,Electronic check,0,0,1
+C101777,14,Month-to-month,Fiber,73.44,0,Electronic check,0,0,1
+C101778,7,One year,None,39.53,1,Electronic check,0,0,0
+C101779,72,Two year,Fiber,76.61,0,Mailed check,0,0,0
+C101780,17,Month-to-month,DSL,47.62,0,Electronic check,1,1,0
+C101781,6,Month-to-month,DSL,63.33,1,Bank transfer (auto),1,0,0
+C101782,12,Month-to-month,None,18.0,1,Card (auto),0,0,0
+C101783,28,Two year,DSL,61.17,0,Bank transfer (auto),1,0,0
+C101784,72,One year,DSL,79.3,1,Mailed check,1,0,0
+C101785,14,One year,Fiber,87.25,3,Card (auto),0,0,0
+C101786,29,One year,None,22.22,2,Mailed check,1,0,0
+C101787,6,Month-to-month,Fiber,89.62,1,Electronic check,0,0,0
+C101788,72,Two year,None,38.23,1,Card (auto),0,0,0
+C101789,72,Two year,DSL,54.82,1,Card (auto),0,1,0
+C101790,28,One year,DSL,58.33,0,Card (auto),0,0,0
+C101791,19,Month-to-month,None,33.24,1,Electronic check,1,0,1
+C101792,7,Month-to-month,DSL,67.85,1,Bank transfer (auto),1,0,0
+C101793,6,Month-to-month,DSL,51.2,2,Electronic check,0,0,0
+C101794,47,Month-to-month,DSL,56.77,1,Electronic check,1,0,1
+C101795,2,Month-to-month,Fiber,95.3,0,Bank transfer (auto),1,0,0
+C101796,2,Two year,Fiber,83.13,1,Electronic check,0,0,0
+C101797,1,Month-to-month,Fiber,78.32,3,Electronic check,1,1,1
+C101798,4,Month-to-month,Fiber,103.2,1,Electronic check,1,0,1
+C101799,9,Month-to-month,Fiber,67.26,1,Card (auto),0,0,0
+C101800,20,Month-to-month,DSL,53.02,1,Bank transfer (auto),1,0,1
+C101801,9,One year,Fiber,89.12,0,Card (auto),1,1,0
+C101802,46,Month-to-month,Fiber,92.53,1,Electronic check,1,0,1
+C101803,72,Two year,Fiber,70.22,3,Mailed check,1,1,0
+C101804,16,One year,None,26.54,1,Bank transfer (auto),0,1,0
+C101805,4,Two year,Fiber,85.43,2,Card (auto),0,0,0
+C101806,12,Two year,Fiber,72.09,2,Bank transfer (auto),0,0,0
+C101807,4,Month-to-month,None,28.33,3,Bank transfer (auto),0,0,0
+C101808,10,Month-to-month,Fiber,79.39,3,Bank transfer (auto),1,1,1
+C101809,28,Month-to-month,DSL,45.65,2,Mailed check,1,0,1
+C101810,72,Month-to-month,Fiber,63.41,3,Mailed check,1,0,0
+C101811,47,One year,Fiber,80.85,2,Electronic check,1,0,0
+C101812,7,Month-to-month,DSL,60.96,2,Electronic check,1,1,1
+C101813,25,One year,DSL,45.49,1,Card (auto),1,1,0
+C101814,3,Month-to-month,Fiber,71.4,1,Electronic check,0,0,1
+C101815,5,Month-to-month,DSL,42.49,0,Electronic check,0,0,1
+C101816,23,One year,Fiber,58.17,0,Mailed check,1,0,0
+C101817,22,Month-to-month,None,22.86,3,Bank transfer (auto),1,0,0
+C101818,1,Month-to-month,Fiber,82.36,1,Bank transfer (auto),1,0,1
+C101819,1,Month-to-month,DSL,65.64,0,Mailed check,1,1,0
+C101820,21,Two year,None,18.0,1,Card (auto),1,0,0
+C101821,3,One year,Fiber,87.3,2,Mailed check,1,0,1
+C101822,12,Month-to-month,DSL,56.88,1,Electronic check,0,0,1
+C101823,29,Month-to-month,DSL,48.94,0,Mailed check,1,0,0
+C101824,9,Month-to-month,None,29.89,0,Mailed check,1,0,0
+C101825,1,Month-to-month,None,20.85,0,Bank transfer (auto),1,0,0
+C101826,15,One year,DSL,69.09,1,Mailed check,1,0,0
+C101827,13,Month-to-month,DSL,51.66,1,Electronic check,0,0,0
+C101828,24,Two year,DSL,62.37,1,Electronic check,1,0,0
+C101829,1,Two year,DSL,82.13,1,Card (auto),1,1,1
+C101830,1,One year,Fiber,82.69,1,Electronic check,1,0,1
+C101831,1,Month-to-month,None,25.97,2,Electronic check,1,0,0
+C101832,2,One year,DSL,61.52,2,Card (auto),0,1,0
+C101833,1,Month-to-month,Fiber,76.82,2,Bank transfer (auto),1,0,0
+C101834,41,One year,Fiber,79.57,0,Electronic check,0,0,0
+C101835,41,Two year,Fiber,90.72,1,Card (auto),0,0,1
+C101836,61,One year,DSL,45.14,0,Card (auto),0,0,0
+C101837,5,Month-to-month,Fiber,93.4,0,Bank transfer (auto),1,0,0
+C101838,2,One year,DSL,48.51,1,Card (auto),0,0,0
+C101839,56,Two year,None,18.0,1,Bank transfer (auto),0,0,0
+C101840,3,Month-to-month,None,45.15,1,Bank transfer (auto),1,0,0
+C101841,72,Two year,Fiber,66.6,1,Bank transfer (auto),0,0,0
+C101842,27,Month-to-month,Fiber,74.77,2,Card (auto),0,0,0
+C101843,4,Month-to-month,Fiber,87.66,1,Bank transfer (auto),1,0,0
+C101844,54,One year,Fiber,80.59,1,Electronic check,0,0,0
+C101845,12,One year,Fiber,95.81,4,Card (auto),1,0,1
+C101846,11,Month-to-month,DSL,56.62,1,Bank transfer (auto),1,1,0
+C101847,28,Month-to-month,Fiber,78.4,4,Bank transfer (auto),0,0,0
+C101848,20,One year,Fiber,80.27,3,Electronic check,0,0,0
+C101849,42,Month-to-month,DSL,54.73,2,Card (auto),1,0,1
+C101850,25,Month-to-month,DSL,64.79,2,Card (auto),1,0,0
+C101851,9,Month-to-month,None,22.85,0,Mailed check,0,0,0
+C101852,36,One year,None,36.81,2,Electronic check,1,0,0
+C101853,26,Month-to-month,DSL,60.04,1,Electronic check,1,0,0
+C101854,39,One year,DSL,52.08,2,Card (auto),1,0,0
+C101855,40,One year,Fiber,90.04,1,Card (auto),1,0,0
+C101856,1,One year,DSL,36.15,0,Card (auto),1,0,0
+C101857,72,Two year,None,30.65,0,Card (auto),1,0,0
+C101858,54,Month-to-month,None,20.74,1,Bank transfer (auto),1,0,0
+C101859,72,One year,None,19.39,0,Card (auto),0,1,0
+C101860,29,Month-to-month,DSL,38.27,0,Mailed check,1,0,1
+C101861,15,Month-to-month,Fiber,85.28,4,Card (auto),1,0,1
+C101862,3,Month-to-month,Fiber,105.4,5,Card (auto),1,1,1
+C101863,2,Month-to-month,Fiber,83.11,0,Card (auto),1,0,0
+C101864,1,Month-to-month,Fiber,82.69,0,Card (auto),1,0,1
+C101865,5,Month-to-month,Fiber,65.95,5,Electronic check,1,0,1
+C101866,72,One year,Fiber,96.53,0,Bank transfer (auto),1,0,0
+C101867,64,Two year,None,31.94,0,Bank transfer (auto),1,0,0
+C101868,23,Month-to-month,DSL,52.83,1,Mailed check,0,0,0
+C101869,2,Month-to-month,DSL,69.16,1,Electronic check,1,0,0
+C101870,6,Month-to-month,Fiber,83.83,2,Card (auto),1,0,1
+C101871,1,Month-to-month,DSL,46.79,1,Card (auto),1,0,0
+C101872,16,Month-to-month,DSL,60.15,0,Mailed check,1,0,0
+C101873,9,One year,None,24.03,3,Mailed check,1,0,0
+C101874,3,Month-to-month,DSL,73.87,0,Card (auto),1,1,1
+C101875,34,Two year,Fiber,75.3,0,Mailed check,1,0,0
+C101876,55,One year,Fiber,86.95,2,Electronic check,1,0,0
+C101877,72,One year,Fiber,77.2,0,Electronic check,0,1,0
+C101878,8,Month-to-month,DSL,57.1,0,Electronic check,1,0,1
+C101879,25,Month-to-month,DSL,47.58,0,Bank transfer (auto),0,0,0
+C101880,30,Two year,Fiber,76.2,2,Mailed check,1,0,1
+C101881,12,One year,None,18.0,2,Card (auto),1,0,0
+C101882,50,Two year,DSL,53.67,1,Mailed check,0,0,0
+C101883,11,Month-to-month,DSL,58.77,0,Card (auto),1,0,1
+C101884,15,Month-to-month,Fiber,86.16,2,Electronic check,1,0,1
+C101885,1,One year,DSL,57.53,3,Bank transfer (auto),1,1,0
+C101886,44,Month-to-month,DSL,66.61,0,Electronic check,1,0,1
+C101887,60,Month-to-month,DSL,45.04,1,Mailed check,1,1,0
+C101888,8,Month-to-month,Fiber,76.22,3,Electronic check,0,0,0
+C101889,35,One year,Fiber,72.37,1,Electronic check,0,0,0
+C101890,19,Month-to-month,Fiber,62.07,4,Electronic check,1,0,1
+C101891,12,One year,Fiber,72.85,2,Bank transfer (auto),0,0,0
+C101892,14,Month-to-month,Fiber,57.19,0,Card (auto),0,0,0
+C101893,12,Month-to-month,Fiber,76.22,1,Card (auto),0,1,0
+C101894,28,Month-to-month,Fiber,86.44,1,Bank transfer (auto),1,0,1
+C101895,9,One year,DSL,59.01,0,Mailed check,1,0,0
+C101896,22,Month-to-month,Fiber,60.46,0,Bank transfer (auto),0,0,0
+C101897,67,One year,DSL,74.67,0,Electronic check,0,0,0
+C101898,15,Month-to-month,Fiber,89.3,2,Bank transfer (auto),1,0,0
+C101899,72,Two year,DSL,45.14,0,Mailed check,0,0,0
+C101900,14,Month-to-month,None,18.0,0,Electronic check,0,0,0
+C101901,4,Month-to-month,DSL,58.31,2,Bank transfer (auto),0,1,1
+C101902,15,Month-to-month,None,26.94,0,Card (auto),0,0,0
+C101903,3,Month-to-month,Fiber,74.17,1,Electronic check,0,0,1
+C101904,55,Month-to-month,Fiber,75.1,1,Card (auto),0,1,0
+C101905,4,One year,Fiber,81.03,1,Electronic check,1,0,1
+C101906,24,One year,DSL,60.52,2,Card (auto),0,1,0
+C101907,1,One year,Fiber,98.04,0,Mailed check,1,0,1
+C101908,3,Month-to-month,DSL,43.68,0,Electronic check,0,0,0
+C101909,38,One year,Fiber,72.96,1,Card (auto),0,0,0
+C101910,9,One year,Fiber,82.62,5,Bank transfer (auto),1,0,1
+C101911,6,Month-to-month,DSL,53.45,0,Electronic check,0,0,0
+C101912,50,Month-to-month,None,18.0,1,Card (auto),1,1,0
+C101913,26,Month-to-month,Fiber,82.84,1,Card (auto),0,0,0
+C101914,5,One year,DSL,74.15,0,Card (auto),1,0,0
+C101915,15,Month-to-month,Fiber,92.29,1,Card (auto),1,0,1
+C101916,72,One year,DSL,73.15,1,Mailed check,1,0,0
+C101917,15,Month-to-month,DSL,58.11,1,Card (auto),0,1,0
+C101918,14,Month-to-month,DSL,63.05,2,Electronic check,1,1,0
+C101919,30,One year,None,18.0,1,Card (auto),1,0,0
+C101920,67,Two year,Fiber,64.84,2,Bank transfer (auto),1,0,0
+C101921,27,One year,None,18.0,0,Mailed check,0,0,0
+C101922,6,One year,Fiber,49.68,1,Card (auto),0,1,1
+C101923,5,Month-to-month,DSL,58.63,2,Card (auto),1,0,1
+C101924,1,Two year,Fiber,73.56,2,Mailed check,1,0,0
+C101925,1,One year,Fiber,82.08,2,Electronic check,1,0,0
+C101926,37,Two year,Fiber,81.66,2,Bank transfer (auto),0,0,0
+C101927,68,Two year,Fiber,85.18,3,Mailed check,0,0,1
+C101928,1,Month-to-month,None,34.58,2,Bank transfer (auto),0,1,1
+C101929,46,Two year,Fiber,73.94,2,Electronic check,1,0,1
+C101930,2,Month-to-month,Fiber,70.13,4,Bank transfer (auto),1,0,1
+C101931,37,One year,DSL,41.37,0,Bank transfer (auto),1,0,0
+C101932,1,Month-to-month,None,26.78,1,Electronic check,1,0,0
+C101933,7,Month-to-month,None,18.0,1,Bank transfer (auto),1,0,0
+C101934,39,One year,DSL,37.08,0,Card (auto),1,0,0
+C101935,1,Month-to-month,Fiber,75.82,4,Bank transfer (auto),0,0,1
+C101936,55,One year,Fiber,82.91,3,Mailed check,1,0,0
+C101937,14,Month-to-month,DSL,60.07,0,Bank transfer (auto),0,0,1
+C101938,19,Month-to-month,Fiber,68.25,3,Electronic check,0,0,1
+C101939,5,Month-to-month,None,18.0,0,Electronic check,0,0,0
+C101940,34,One year,None,23.51,0,Electronic check,0,0,0
+C101941,23,One year,DSL,55.14,0,Bank transfer (auto),1,0,0
+C101942,9,Two year,None,18.0,2,Electronic check,1,0,0
+C101943,28,Month-to-month,DSL,60.06,0,Bank transfer (auto),0,0,0
+C101944,18,Two year,None,18.0,0,Bank transfer (auto),1,0,0
+C101945,66,Month-to-month,Fiber,85.98,1,Card (auto),0,0,0
+C101946,43,Two year,Fiber,94.09,1,Mailed check,1,0,0
+C101947,64,One year,DSL,38.99,1,Card (auto),1,0,0
+C101948,7,Month-to-month,None,32.06,5,Bank transfer (auto),0,0,1
+C101949,72,Two year,Fiber,81.09,2,Electronic check,1,0,0
+C101950,17,Month-to-month,None,18.0,0,Bank transfer (auto),1,0,0
+C101951,11,One year,Fiber,77.57,2,Electronic check,1,0,0
+C101952,4,Month-to-month,None,33.38,0,Mailed check,1,1,1
+C101953,29,One year,None,36.45,1,Electronic check,1,0,0
+C101954,1,Two year,None,20.57,2,Bank transfer (auto),1,0,0
+C101955,10,Month-to-month,DSL,53.31,1,Mailed check,1,1,1
+C101956,28,Month-to-month,Fiber,101.6,1,Mailed check,0,0,1
+C101957,72,Two year,Fiber,85.16,2,Mailed check,0,1,0
+C101958,1,Month-to-month,Fiber,79.56,0,Card (auto),1,0,1
+C101959,16,Month-to-month,DSL,60.21,1,Bank transfer (auto),1,0,0
+C101960,19,Month-to-month,Fiber,88.83,1,Mailed check,1,0,0
+C101961,5,Month-to-month,DSL,50.1,2,Electronic check,1,0,0
+C101962,70,Month-to-month,Fiber,65.38,3,Card (auto),0,0,0
+C101963,7,Month-to-month,DSL,37.22,2,Bank transfer (auto),1,0,1
+C101964,21,One year,Fiber,87.07,0,Bank transfer (auto),0,0,0
+C101965,2,Month-to-month,Fiber,70.15,1,Electronic check,1,0,1
+C101966,3,Month-to-month,None,18.0,3,Bank transfer (auto),0,1,1
+C101967,47,Month-to-month,Fiber,61.01,3,Mailed check,1,0,1
+C101968,27,Month-to-month,DSL,71.36,1,Electronic check,0,1,0
+C101969,28,Month-to-month,DSL,74.68,0,Electronic check,0,0,0
+C101970,16,One year,DSL,55.22,1,Card (auto),1,0,0
+C101971,17,One year,DSL,67.89,1,Card (auto),0,0,0
+C101972,12,One year,Fiber,88.37,1,Card (auto),0,0,1
+C101973,33,Month-to-month,None,18.0,1,Bank transfer (auto),1,0,0
+C101974,27,Month-to-month,None,33.82,0,Card (auto),1,0,0
+C101975,72,One year,DSL,58.08,2,Bank transfer (auto),1,0,0
+C101976,7,One year,DSL,54.95,0,Mailed check,1,0,0
+C101977,58,One year,None,24.59,2,Electronic check,1,0,1
+C101978,63,Month-to-month,None,18.0,1,Mailed check,1,0,0
+C101979,8,Two year,DSL,66.93,1,Bank transfer (auto),0,0,0
+C101980,1,Month-to-month,Fiber,87.59,3,Electronic check,0,0,1
+C101981,9,One year,DSL,49.86,1,Mailed check,1,0,0
+C101982,1,One year,Fiber,76.85,4,Bank transfer (auto),1,0,0
+C101983,17,One year,Fiber,64.17,0,Bank transfer (auto),0,0,0
+C101984,18,Month-to-month,DSL,67.42,0,Bank transfer (auto),1,0,1
+C101985,10,Two year,DSL,57.33,1,Electronic check,1,0,0
+C101986,8,Month-to-month,DSL,60.8,1,Bank transfer (auto),0,0,1
+C101987,4,Month-to-month,DSL,57.07,1,Electronic check,1,1,1
+C101988,4,Month-to-month,Fiber,88.34,2,Card (auto),1,0,1
+C101989,29,One year,Fiber,93.85,4,Card (auto),0,0,0
+C101990,3,Month-to-month,None,42.79,0,Card (auto),0,0,0
+C101991,23,Month-to-month,None,27.67,0,Card (auto),1,0,0
+C101992,51,Two year,Fiber,71.95,1,Electronic check,0,0,0
+C101993,10,Month-to-month,Fiber,66.43,2,Electronic check,1,0,1
+C101994,1,Month-to-month,Fiber,90.59,3,Bank transfer (auto),1,0,1
+C101995,44,Month-to-month,Fiber,84.53,2,Card (auto),1,0,0
+C101996,72,One year,Fiber,104.86,1,Card (auto),1,1,0
+C101997,17,One year,Fiber,86.44,1,Electronic check,0,1,0
+C101998,72,One year,None,18.0,2,Bank transfer (auto),1,0,0
+C101999,1,Month-to-month,Fiber,87.7,1,Card (auto),1,0,1
+C102000,4,Month-to-month,Fiber,76.19,1,Electronic check,1,1,0
+C102001,16,One year,Fiber,88.61,2,Mailed check,0,0,0
+C102002,7,Two year,Fiber,68.88,0,Mailed check,0,0,0
+C102003,72,One year,DSL,56.53,0,Mailed check,1,0,0
+C102004,25,Month-to-month,Fiber,78.31,3,Card (auto),1,0,1
+C102005,12,Month-to-month,DSL,48.32,4,Electronic check,1,0,1
+C102006,8,Month-to-month,DSL,39.68,1,Electronic check,1,0,0
+C102007,23,Month-to-month,DSL,60.1,2,Bank transfer (auto),1,0,1
+C102008,36,Month-to-month,DSL,43.56,1,Card (auto),1,1,0
+C102009,12,One year,DSL,31.33,3,Card (auto),0,0,0
+C102010,6,Month-to-month,Fiber,65.6,1,Electronic check,1,0,1
+C102011,11,Month-to-month,Fiber,75.18,1,Bank transfer (auto),1,0,0
+C102012,14,One year,DSL,54.84,1,Electronic check,1,0,0
+C102013,8,One year,Fiber,75.25,0,Electronic check,1,0,0
+C102014,12,Month-to-month,None,28.07,1,Electronic check,1,0,0
+C102015,16,Month-to-month,None,27.83,3,Electronic check,1,0,1
+C102016,45,Month-to-month,DSL,56.6,0,Bank transfer (auto),1,0,1
+C102017,11,Month-to-month,Fiber,78.81,2,Card (auto),0,1,0
+C102018,23,One year,Fiber,85.16,3,Electronic check,1,0,1
+C102019,52,Month-to-month,DSL,73.06,0,Bank transfer (auto),0,1,0
+C102020,72,One year,DSL,59.13,2,Electronic check,0,0,0
+C102021,54,One year,None,28.1,0,Electronic check,1,1,0
+C102022,9,Month-to-month,Fiber,81.42,3,Electronic check,0,0,1
+C102023,4,Month-to-month,Fiber,90.26,0,Electronic check,0,0,1
+C102024,47,Month-to-month,Fiber,69.51,4,Electronic check,0,0,0
+C102025,6,Month-to-month,None,18.0,0,Electronic check,1,0,1
+C102026,10,Month-to-month,Fiber,82.88,3,Mailed check,1,1,1
+C102027,14,Month-to-month,Fiber,65.72,0,Electronic check,1,0,1
+C102028,12,Month-to-month,Fiber,88.5,3,Electronic check,1,0,1
+C102029,57,One year,DSL,50.49,2,Card (auto),1,0,0
+C102030,22,Month-to-month,DSL,47.23,0,Electronic check,0,0,0
+C102031,10,One year,None,18.0,0,Electronic check,0,0,0
+C102032,33,Month-to-month,DSL,33.4,1,Bank transfer (auto),1,0,1
+C102033,13,Month-to-month,DSL,45.18,0,Electronic check,1,1,1
+C102034,72,Two year,DSL,33.63,2,Mailed check,0,0,0
+C102035,2,Month-to-month,DSL,38.47,1,Mailed check,1,0,0
+C102036,26,Month-to-month,Fiber,64.75,4,Card (auto),0,0,1
+C102037,4,Month-to-month,Fiber,79.32,0,Mailed check,0,0,1
+C102038,9,One year,Fiber,73.68,3,Card (auto),1,0,0
+C102039,29,Month-to-month,Fiber,82.67,1,Electronic check,1,0,0
+C102040,33,One year,Fiber,63.94,1,Mailed check,1,0,0
+C102041,9,Month-to-month,Fiber,76.01,0,Card (auto),1,1,1
+C102042,13,One year,DSL,49.52,2,Electronic check,0,0,0
+C102043,1,Month-to-month,Fiber,81.3,2,Bank transfer (auto),1,0,1
+C102044,33,Month-to-month,Fiber,74.1,0,Card (auto),1,0,0
+C102045,13,Month-to-month,DSL,59.1,0,Mailed check,1,0,0
+C102046,2,Month-to-month,Fiber,71.84,4,Electronic check,1,0,1
+C102047,5,One year,Fiber,87.54,3,Mailed check,1,0,1
+C102048,17,Month-to-month,Fiber,97.44,3,Card (auto),0,0,1
+C102049,22,One year,Fiber,90.33,3,Card (auto),1,0,1
+C102050,40,Two year,DSL,55.13,2,Card (auto),0,0,0
+C102051,35,Month-to-month,DSL,54.76,0,Card (auto),1,0,1
+C102052,11,One year,DSL,61.24,1,Electronic check,1,1,0
+C102053,31,Two year,None,19.31,1,Mailed check,1,0,0
+C102054,6,Month-to-month,None,18.0,1,Mailed check,0,0,0
+C102055,10,Month-to-month,DSL,49.28,1,Card (auto),1,0,0
+C102056,5,Month-to-month,None,19.67,2,Bank transfer (auto),1,0,0
+C102057,9,Month-to-month,DSL,49.77,1,Bank transfer (auto),0,1,0
+C102058,21,One year,None,43.03,1,Mailed check,1,0,0
+C102059,15,One year,DSL,82.97,2,Bank transfer (auto),1,0,0
+C102060,1,Month-to-month,Fiber,82.26,0,Electronic check,1,0,0
+C102061,51,Month-to-month,DSL,38.48,1,Card (auto),0,0,1
+C102062,2,Month-to-month,Fiber,82.07,3,Card (auto),1,0,1
+C102063,9,Month-to-month,Fiber,78.57,2,Electronic check,1,0,1
+C102064,15,Month-to-month,Fiber,64.55,0,Electronic check,1,1,1
+C102065,12,Month-to-month,DSL,60.35,2,Electronic check,1,0,0
+C102066,8,Two year,Fiber,77.92,3,Card (auto),0,0,0
+C102067,22,Month-to-month,Fiber,67.84,1,Mailed check,0,0,1
+C102068,1,Month-to-month,DSL,45.49,1,Mailed check,0,0,0
+C102069,32,One year,None,37.04,1,Card (auto),1,0,0
+C102070,2,Month-to-month,None,18.0,1,Electronic check,1,1,1
+C102071,15,Month-to-month,DSL,54.41,3,Bank transfer (auto),0,0,1
+C102072,3,Month-to-month,DSL,49.26,3,Card (auto),0,0,1
+C102073,1,Month-to-month,DSL,44.19,0,Mailed check,1,0,0
+C102074,17,One year,None,19.22,3,Electronic check,0,0,1
+C102075,72,One year,DSL,66.05,3,Card (auto),0,0,1
+C102076,72,Two year,Fiber,101.2,1,Bank transfer (auto),0,0,0
+C102077,30,Month-to-month,DSL,49.63,1,Bank transfer (auto),1,1,0
+C102078,8,One year,DSL,53.0,1,Mailed check,1,0,1
+C102079,1,Month-to-month,None,23.18,0,Bank transfer (auto),1,0,1
+C102080,4,Month-to-month,DSL,56.11,2,Electronic check,1,0,1
+C102081,8,One year,None,30.35,2,Bank transfer (auto),1,0,0
+C102082,3,Month-to-month,Fiber,88.28,2,Card (auto),0,0,1
+C102083,4,Month-to-month,DSL,53.81,0,Mailed check,1,0,0
+C102084,2,Month-to-month,Fiber,56.48,2,Electronic check,0,0,0
+C102085,56,One year,DSL,72.43,0,Mailed check,0,0,0
+C102086,7,Month-to-month,None,30.94,0,Mailed check,1,0,0
+C102087,38,Month-to-month,None,21.93,1,Electronic check,1,0,0
+C102088,14,Month-to-month,Fiber,82.03,2,Electronic check,1,0,1
+C102089,4,Month-to-month,None,26.48,2,Electronic check,1,0,1
+C102090,15,Month-to-month,Fiber,83.37,4,Bank transfer (auto),0,0,1
+C102091,24,Month-to-month,Fiber,56.9,2,Electronic check,1,0,0
+C102092,42,One year,Fiber,96.32,2,Card (auto),1,0,1
+C102093,5,Two year,None,19.28,1,Electronic check,0,0,0
+C102094,9,Month-to-month,Fiber,91.46,4,Electronic check,0,0,1
+C102095,26,Month-to-month,None,29.93,1,Card (auto),0,1,0
+C102096,21,Month-to-month,DSL,46.72,1,Card (auto),0,0,0
+C102097,3,One year,DSL,55.84,1,Bank transfer (auto),0,0,0
+C102098,30,Month-to-month,Fiber,90.93,1,Electronic check,1,0,1
+C102099,3,Month-to-month,DSL,64.98,1,Bank transfer (auto),1,0,0
+C102100,27,Month-to-month,DSL,60.08,1,Card (auto),1,0,0
+C102101,26,Two year,Fiber,73.72,0,Electronic check,0,0,0
+C102102,52,One year,DSL,61.76,2,Electronic check,0,0,0
+C102103,43,One year,Fiber,95.87,2,Bank transfer (auto),0,0,1
+C102104,72,Month-to-month,Fiber,86.53,2,Card (auto),1,0,0
+C102105,8,Two year,DSL,33.14,1,Bank transfer (auto),1,0,0
+C102106,16,Month-to-month,Fiber,84.65,1,Card (auto),0,0,1
+C102107,1,Month-to-month,None,23.51,0,Card (auto),1,0,0
+C102108,5,Month-to-month,DSL,70.5,4,Mailed check,1,0,1
+C102109,49,Two year,None,18.0,1,Electronic check,0,0,0
+C102110,9,One year,None,18.0,3,Card (auto),1,0,0
+C102111,61,One year,DSL,51.5,2,Bank transfer (auto),1,0,0
+C102112,31,Month-to-month,None,43.27,1,Bank transfer (auto),1,0,1
+C102113,11,One year,Fiber,90.46,3,Bank transfer (auto),1,1,0
+C102114,14,Month-to-month,DSL,60.91,1,Mailed check,0,0,0
+C102115,9,Month-to-month,Fiber,107.37,2,Mailed check,1,0,1
+C102116,1,Month-to-month,DSL,44.61,1,Card (auto),0,0,0
+C102117,62,Two year,None,18.0,0,Electronic check,1,0,0
+C102118,11,Month-to-month,None,18.0,0,Bank transfer (auto),1,1,1
+C102119,29,Two year,DSL,55.77,2,Bank transfer (auto),1,0,0
+C102120,72,Two year,None,18.0,0,Card (auto),1,0,0
+C102121,7,Month-to-month,Fiber,63.18,1,Electronic check,0,0,1
+C102122,10,Month-to-month,Fiber,87.67,2,Mailed check,1,0,1
+C102123,5,Month-to-month,DSL,54.02,1,Card (auto),0,0,0
+C102124,7,Month-to-month,None,40.81,0,Mailed check,0,0,1
+C102125,10,One year,Fiber,94.14,0,Mailed check,0,0,0
+C102126,10,Month-to-month,DSL,45.35,4,Bank transfer (auto),0,1,1
+C102127,28,Two year,Fiber,82.57,0,Electronic check,0,0,0
+C102128,63,Month-to-month,Fiber,74.71,0,Electronic check,1,0,0
+C102129,1,Month-to-month,Fiber,64.53,1,Electronic check,1,0,1
+C102130,16,One year,None,56.17,2,Electronic check,0,0,0
+C102131,72,Two year,None,30.07,3,Mailed check,1,0,0
+C102132,43,Month-to-month,DSL,52.5,1,Mailed check,0,1,0
+C102133,15,Month-to-month,Fiber,97.35,3,Card (auto),1,0,1
+C102134,31,Month-to-month,None,21.8,4,Electronic check,1,0,0
+C102135,15,One year,Fiber,80.94,0,Mailed check,0,0,0
+C102136,15,One year,Fiber,94.46,2,Card (auto),0,0,1
+C102137,25,Two year,DSL,52.07,2,Electronic check,1,0,0
+C102138,42,One year,DSL,61.26,0,Electronic check,1,0,0
+C102139,54,One year,DSL,58.64,1,Mailed check,1,0,0
+C102140,38,One year,Fiber,65.82,1,Electronic check,1,0,0
+C102141,2,Month-to-month,Fiber,88.96,2,Electronic check,0,0,1
+C102142,2,Two year,Fiber,83.03,7,Electronic check,1,0,1
+C102143,29,Month-to-month,DSL,57.99,2,Bank transfer (auto),1,0,0
+C102144,13,Month-to-month,Fiber,92.21,2,Bank transfer (auto),1,0,0
+C102145,54,Month-to-month,DSL,41.33,1,Electronic check,0,1,0
+C102146,1,Month-to-month,None,18.0,0,Mailed check,1,0,1
+C102147,43,Two year,None,18.0,0,Mailed check,1,0,0
+C102148,29,Two year,Fiber,73.53,2,Mailed check,0,0,0
+C102149,14,One year,DSL,60.14,1,Bank transfer (auto),0,0,0
+C102150,61,Two year,Fiber,87.85,4,Card (auto),0,0,0
+C102151,1,Month-to-month,Fiber,78.97,2,Card (auto),0,0,0
+C102152,16,Two year,Fiber,79.69,1,Mailed check,1,0,0
+C102153,59,Two year,DSL,67.36,2,Electronic check,0,0,0
+C102154,8,Month-to-month,Fiber,60.39,3,Bank transfer (auto),1,0,1
+C102155,11,Month-to-month,Fiber,67.03,0,Electronic check,1,0,1
+C102156,38,Month-to-month,None,45.81,1,Mailed check,1,0,0
+C102157,15,Month-to-month,Fiber,67.43,5,Electronic check,0,0,1
+C102158,18,Two year,Fiber,75.66,2,Card (auto),0,0,0
+C102159,3,Month-to-month,DSL,54.43,0,Electronic check,0,0,0
+C102160,38,Two year,Fiber,96.49,3,Card (auto),0,0,0
+C102161,72,One year,Fiber,90.63,1,Bank transfer (auto),0,0,0
+C102162,26,Month-to-month,DSL,48.4,3,Electronic check,1,0,0
+C102163,18,Month-to-month,Fiber,63.57,3,Electronic check,0,0,1
+C102164,23,One year,DSL,65.27,1,Card (auto),0,0,0
+C102165,13,Month-to-month,None,20.96,1,Electronic check,0,0,1
+C102166,39,Month-to-month,Fiber,64.0,0,Bank transfer (auto),1,0,0
+C102167,2,Month-to-month,DSL,66.85,1,Card (auto),1,0,1
+C102168,19,Month-to-month,Fiber,64.94,1,Mailed check,1,0,1
+C102169,22,Two year,Fiber,68.33,2,Electronic check,0,0,0
+C102170,21,Month-to-month,DSL,64.17,2,Electronic check,0,0,1
+C102171,10,Two year,None,18.0,2,Card (auto),1,0,0
+C102172,1,One year,DSL,75.65,1,Electronic check,1,0,0
+C102173,5,Month-to-month,DSL,72.57,0,Card (auto),0,1,0
+C102174,72,Two year,DSL,30.05,0,Card (auto),1,0,0
+C102175,16,Two year,Fiber,77.59,1,Mailed check,0,0,0
+C102176,49,Two year,Fiber,90.72,3,Electronic check,0,0,1
+C102177,12,Month-to-month,DSL,62.35,1,Bank transfer (auto),0,0,1
+C102178,1,Month-to-month,None,34.58,1,Card (auto),0,0,1
+C102179,14,One year,Fiber,62.19,1,Electronic check,1,0,0
+C102180,24,Two year,DSL,73.53,1,Bank transfer (auto),1,0,0
+C102181,17,Month-to-month,DSL,48.46,1,Bank transfer (auto),0,0,0
+C102182,18,Month-to-month,Fiber,74.75,1,Card (auto),1,0,0
+C102183,8,Month-to-month,DSL,50.4,2,Mailed check,0,1,1
+C102184,6,Month-to-month,Fiber,91.35,1,Mailed check,1,0,0
+C102185,72,Two year,Fiber,73.82,2,Mailed check,1,0,0
+C102186,17,Month-to-month,Fiber,77.85,0,Bank transfer (auto),1,0,0
+C102187,10,Month-to-month,DSL,39.01,1,Bank transfer (auto),1,0,0
+C102188,1,One year,Fiber,63.22,3,Electronic check,1,0,1
+C102189,72,Two year,Fiber,84.74,0,Mailed check,1,0,0
+C102190,32,One year,None,18.0,2,Card (auto),1,0,0
+C102191,8,Month-to-month,DSL,40.4,0,Card (auto),1,0,0
+C102192,2,Month-to-month,None,34.04,1,Card (auto),0,1,0
+C102193,10,Month-to-month,None,22.6,0,Card (auto),0,0,0
+C102194,8,Month-to-month,Fiber,81.16,0,Card (auto),1,0,1
+C102195,5,Two year,Fiber,88.84,0,Bank transfer (auto),1,0,0
+C102196,3,Month-to-month,None,29.14,1,Bank transfer (auto),1,1,0
+C102197,17,One year,Fiber,93.03,3,Electronic check,1,0,1
+C102198,57,Two year,None,33.16,1,Electronic check,0,0,0
+C102199,15,One year,None,18.0,1,Mailed check,1,0,0
+C102200,7,Month-to-month,DSL,53.76,0,Electronic check,0,0,0
+C102201,29,Month-to-month,Fiber,77.46,2,Bank transfer (auto),1,0,0
+C102202,2,Month-to-month,DSL,44.84,0,Mailed check,1,0,0
+C102203,72,One year,Fiber,81.51,2,Bank transfer (auto),1,0,0
+C102204,49,Month-to-month,Fiber,70.84,2,Card (auto),0,0,0
+C102205,4,One year,Fiber,82.36,2,Mailed check,1,0,0
+C102206,12,One year,Fiber,80.69,0,Mailed check,1,0,0
+C102207,1,Month-to-month,DSL,46.28,1,Bank transfer (auto),1,0,1
+C102208,14,Two year,Fiber,99.73,0,Card (auto),1,0,0
+C102209,5,Month-to-month,None,43.93,0,Bank transfer (auto),1,0,1
+C102210,2,One year,Fiber,101.4,2,Mailed check,0,1,1
+C102211,27,Month-to-month,Fiber,98.13,2,Card (auto),1,0,1
+C102212,26,Month-to-month,Fiber,99.8,1,Electronic check,1,0,1
+C102213,17,Month-to-month,Fiber,85.59,1,Card (auto),0,1,0
+C102214,8,Month-to-month,DSL,80.95,0,Electronic check,1,0,0
+C102215,5,Month-to-month,DSL,54.19,2,Mailed check,1,0,0
+C102216,2,Month-to-month,DSL,52.48,0,Electronic check,0,0,1
+C102217,62,One year,Fiber,81.33,2,Card (auto),1,0,1
+C102218,13,Month-to-month,DSL,46.51,1,Card (auto),0,0,1
+C102219,1,Month-to-month,Fiber,78.89,2,Electronic check,0,0,1
+C102220,7,One year,DSL,79.1,3,Electronic check,0,0,1
+C102221,4,Month-to-month,None,18.0,0,Card (auto),1,1,0
+C102222,7,Month-to-month,DSL,35.42,1,Bank transfer (auto),0,0,0
+C102223,3,One year,Fiber,81.21,0,Mailed check,1,0,1
+C102224,7,One year,None,43.36,0,Card (auto),0,1,0
+C102225,19,Month-to-month,Fiber,78.81,1,Mailed check,1,0,1
+C102226,26,One year,DSL,68.4,2,Card (auto),1,0,1
+C102227,26,Two year,DSL,50.06,0,Card (auto),1,0,0
+C102228,72,Two year,Fiber,79.11,2,Mailed check,0,0,0
+C102229,46,One year,None,27.89,1,Mailed check,1,1,0
+C102230,72,Two year,None,18.0,1,Electronic check,0,0,0
+C102231,10,Two year,Fiber,66.15,2,Card (auto),0,1,0
+C102232,5,One year,Fiber,72.06,1,Card (auto),0,0,0
+C102233,2,Month-to-month,Fiber,79.58,2,Mailed check,1,0,1
+C102234,6,One year,Fiber,85.93,0,Electronic check,1,0,1
+C102235,16,Month-to-month,None,21.44,3,Electronic check,0,0,0
+C102236,4,One year,Fiber,89.18,0,Mailed check,0,0,1
+C102237,15,Month-to-month,Fiber,68.25,2,Electronic check,1,0,0
+C102238,11,Two year,DSL,63.15,0,Card (auto),1,0,0
+C102239,4,Month-to-month,None,36.84,3,Bank transfer (auto),1,0,0
+C102240,72,Two year,None,26.99,2,Mailed check,0,0,0
+C102241,14,Month-to-month,None,18.0,2,Mailed check,1,0,1
+C102242,12,Month-to-month,Fiber,91.94,2,Card (auto),0,0,1
+C102243,5,One year,Fiber,98.25,3,Electronic check,0,1,1
+C102244,8,Month-to-month,Fiber,84.96,1,Electronic check,1,0,1
+C102245,23,Month-to-month,DSL,48.81,0,Card (auto),1,0,0
+C102246,21,One year,Fiber,85.37,0,Electronic check,1,0,0
+C102247,23,One year,DSL,69.94,1,Electronic check,0,0,0
+C102248,27,Two year,Fiber,72.3,1,Bank transfer (auto),0,1,0
+C102249,32,One year,DSL,33.18,0,Bank transfer (auto),1,0,1
+C102250,72,Two year,Fiber,81.47,4,Bank transfer (auto),0,0,0
+C102251,9,Month-to-month,None,42.37,0,Electronic check,0,0,0
+C102252,4,One year,Fiber,78.12,4,Mailed check,0,0,1
+C102253,15,One year,DSL,55.66,1,Electronic check,1,0,1
+C102254,2,Month-to-month,None,18.0,0,Card (auto),1,0,0
+C102255,72,One year,DSL,38.23,1,Electronic check,1,1,0
+C102256,17,Two year,Fiber,87.84,4,Bank transfer (auto),1,1,0
+C102257,1,One year,None,42.33,0,Mailed check,0,1,0
+C102258,5,Two year,DSL,55.66,1,Bank transfer (auto),0,0,0
+C102259,4,One year,DSL,46.19,1,Electronic check,1,0,0
+C102260,3,Month-to-month,DSL,41.64,2,Electronic check,1,0,1
+C102261,72,Two year,Fiber,98.29,0,Mailed check,0,0,0
+C102262,5,Month-to-month,DSL,44.86,2,Electronic check,0,0,0
+C102263,50,One year,Fiber,76.79,3,Electronic check,0,0,0
+C102264,42,Two year,None,29.38,2,Electronic check,0,0,0
+C102265,36,One year,Fiber,90.1,3,Electronic check,1,0,0
+C102266,30,One year,DSL,52.8,0,Electronic check,0,1,0
+C102267,4,Two year,DSL,38.61,1,Mailed check,0,0,0
+C102268,6,Month-to-month,Fiber,72.59,2,Bank transfer (auto),1,0,1
+C102269,2,Month-to-month,DSL,42.63,3,Electronic check,1,0,1
+C102270,8,Month-to-month,None,24.14,1,Electronic check,1,0,1
+C102271,11,Month-to-month,Fiber,69.45,5,Mailed check,1,0,1
+C102272,72,Two year,DSL,58.61,0,Mailed check,1,0,0
+C102273,21,Month-to-month,DSL,41.47,2,Electronic check,0,0,1
+C102274,6,Two year,None,22.09,1,Electronic check,0,0,0
+C102275,5,Month-to-month,Fiber,87.93,2,Card (auto),1,0,1
+C102276,16,Month-to-month,None,35.86,0,Card (auto),1,0,1
+C102277,10,Month-to-month,DSL,32.32,0,Card (auto),1,0,0
+C102278,56,Two year,Fiber,83.95,1,Electronic check,1,1,0
+C102279,52,Two year,DSL,53.52,1,Card (auto),1,0,0
+C102280,35,Month-to-month,Fiber,78.47,1,Card (auto),0,1,0
+C102281,5,Month-to-month,Fiber,69.27,4,Electronic check,0,0,1
+C102282,43,One year,Fiber,60.94,3,Bank transfer (auto),1,0,0
+C102283,12,Month-to-month,Fiber,80.31,2,Card (auto),0,0,1
+C102284,5,Month-to-month,DSL,68.96,3,Mailed check,0,0,1
+C102285,14,One year,Fiber,58.09,4,Mailed check,0,1,1
+C102286,18,Month-to-month,DSL,51.27,2,Card (auto),0,0,0
+C102287,52,One year,None,31.18,0,Electronic check,1,0,0
+C102288,31,Two year,DSL,65.75,1,Mailed check,0,0,0
+C102289,29,Month-to-month,None,18.0,2,Card (auto),1,0,1
+C102290,16,One year,DSL,56.36,0,Electronic check,0,0,1
+C102291,1,Month-to-month,DSL,31.73,3,Bank transfer (auto),1,0,1
+C102292,16,Month-to-month,None,41.55,2,Mailed check,1,0,0
+C102293,21,Month-to-month,DSL,51.48,0,Card (auto),1,0,0
+C102294,39,Two year,Fiber,85.57,3,Card (auto),0,0,0
+C102295,19,Month-to-month,Fiber,79.48,4,Bank transfer (auto),0,1,1
+C102296,2,Month-to-month,None,18.0,1,Electronic check,1,0,0
+C102297,17,Month-to-month,None,47.99,0,Bank transfer (auto),1,0,0
+C102298,3,Month-to-month,Fiber,84.63,2,Electronic check,0,1,1
+C102299,2,Two year,Fiber,74.54,3,Bank transfer (auto),0,0,0
+C102300,72,Month-to-month,Fiber,54.23,2,Electronic check,1,1,0
+C102301,16,Two year,None,42.01,1,Bank transfer (auto),1,1,1
+C102302,10,Month-to-month,None,18.0,1,Mailed check,1,0,0
+C102303,42,One year,None,24.6,1,Card (auto),0,0,0
+C102304,72,One year,Fiber,91.65,1,Electronic check,0,1,0
+C102305,26,One year,None,38.81,1,Card (auto),1,0,0
+C102306,11,Two year,Fiber,75.89,1,Electronic check,0,1,1
+C102307,3,Two year,Fiber,80.79,2,Electronic check,1,0,0
+C102308,1,Month-to-month,DSL,62.26,2,Bank transfer (auto),1,0,1
+C102309,6,Month-to-month,Fiber,82.92,1,Bank transfer (auto),0,0,0
+C102310,67,Month-to-month,DSL,26.06,1,Electronic check,0,0,0
+C102311,7,Month-to-month,Fiber,81.89,4,Electronic check,1,0,1
+C102312,52,One year,Fiber,72.58,2,Mailed check,0,0,0
+C102313,38,Two year,DSL,60.76,1,Electronic check,1,0,0
+C102314,9,Month-to-month,DSL,39.36,1,Mailed check,0,0,0
+C102315,28,Month-to-month,DSL,52.0,1,Electronic check,0,0,0
+C102316,8,Month-to-month,DSL,53.12,0,Electronic check,1,0,1
+C102317,18,Month-to-month,Fiber,78.59,1,Card (auto),1,1,1
+C102318,55,One year,DSL,39.6,2,Electronic check,0,1,1
+C102319,25,Two year,Fiber,70.88,2,Mailed check,1,1,1
+C102320,30,One year,Fiber,82.99,0,Card (auto),0,0,0
+C102321,37,Month-to-month,Fiber,112.32,2,Mailed check,0,0,1
+C102322,32,Two year,DSL,52.67,2,Electronic check,1,0,0
+C102323,21,Month-to-month,None,35.16,2,Card (auto),1,0,0
+C102324,23,One year,DSL,59.36,0,Card (auto),1,0,1
+C102325,3,Month-to-month,None,40.28,1,Electronic check,1,0,0
+C102326,11,Month-to-month,None,18.0,1,Card (auto),0,0,0
+C102327,8,Month-to-month,None,18.0,0,Card (auto),0,0,0
+C102328,9,Month-to-month,None,23.07,2,Bank transfer (auto),0,0,1
+C102329,12,Month-to-month,Fiber,73.54,3,Mailed check,1,0,1
+C102330,50,One year,Fiber,70.98,1,Bank transfer (auto),1,0,0
+C102331,9,Month-to-month,Fiber,74.93,0,Mailed check,1,0,0
+C102332,61,One year,None,31.98,0,Card (auto),1,0,1
+C102333,2,Month-to-month,DSL,80.51,1,Bank transfer (auto),0,0,1
+C102334,2,Month-to-month,None,18.0,0,Mailed check,0,1,0
+C102335,64,Two year,DSL,43.76,0,Bank transfer (auto),1,0,0
+C102336,33,One year,Fiber,82.69,3,Mailed check,1,0,0
+C102337,5,Month-to-month,Fiber,63.14,3,Electronic check,1,0,1
+C102338,13,Month-to-month,Fiber,75.79,1,Electronic check,1,0,0
+C102339,8,Month-to-month,Fiber,71.37,0,Mailed check,0,0,1
+C102340,18,One year,DSL,44.29,0,Electronic check,0,0,1
+C102341,72,Month-to-month,Fiber,78.85,3,Card (auto),1,0,0
+C102342,17,Month-to-month,Fiber,70.28,2,Electronic check,0,0,1
+C102343,12,Month-to-month,Fiber,82.57,2,Mailed check,1,0,1
+C102344,10,Month-to-month,Fiber,99.27,2,Bank transfer (auto),1,1,1
+C102345,68,One year,DSL,43.81,1,Card (auto),1,1,0
+C102346,46,Month-to-month,DSL,58.72,1,Mailed check,1,0,0
+C102347,17,Two year,None,19.23,1,Electronic check,1,0,0
+C102348,72,One year,Fiber,69.19,3,Electronic check,1,0,0
+C102349,3,Month-to-month,Fiber,85.95,4,Electronic check,0,0,1
+C102350,4,Month-to-month,Fiber,84.9,2,Card (auto),0,0,0
+C102351,5,Month-to-month,Fiber,76.28,0,Mailed check,1,0,0
+C102352,8,Two year,Fiber,87.19,1,Card (auto),1,0,0
+C102353,11,Month-to-month,Fiber,61.13,1,Mailed check,1,0,1
+C102354,15,Month-to-month,Fiber,77.72,1,Electronic check,1,0,1
+C102355,18,Month-to-month,Fiber,80.13,3,Bank transfer (auto),0,0,1
+C102356,72,One year,Fiber,55.01,2,Card (auto),0,0,0
+C102357,17,Two year,Fiber,100.9,1,Mailed check,1,0,0
+C102358,26,One year,None,19.08,1,Mailed check,0,0,0
+C102359,14,Month-to-month,DSL,49.07,3,Card (auto),0,0,1
+C102360,62,Two year,DSL,64.26,1,Mailed check,1,0,0
+C102361,10,One year,DSL,64.99,0,Card (auto),0,1,0
+C102362,21,Two year,DSL,58.03,2,Mailed check,1,0,0
+C102363,5,Month-to-month,None,28.71,0,Electronic check,0,1,1
+C102364,2,Month-to-month,Fiber,73.48,0,Electronic check,1,1,1
+C102365,1,Month-to-month,DSL,34.99,1,Electronic check,1,0,1
+C102366,9,Month-to-month,Fiber,61.03,5,Mailed check,1,1,1
+C102367,2,Month-to-month,Fiber,76.76,4,Bank transfer (auto),1,0,1
+C102368,36,One year,Fiber,95.53,5,Mailed check,1,0,1
+C102369,21,Month-to-month,None,18.0,2,Mailed check,0,0,0
+C102370,5,Month-to-month,DSL,65.35,1,Bank transfer (auto),0,0,1
+C102371,22,Two year,DSL,41.47,1,Electronic check,1,0,0
+C102372,13,One year,DSL,54.75,3,Electronic check,1,0,0
+C102373,72,One year,Fiber,96.19,1,Electronic check,1,0,0
+C102374,15,Two year,DSL,49.18,3,Electronic check,0,0,0
+C102375,23,One year,Fiber,52.11,2,Card (auto),1,1,0
+C102376,22,Month-to-month,DSL,73.17,3,Mailed check,1,1,1
+C102377,7,Two year,Fiber,67.32,2,Electronic check,1,1,0
+C102378,42,Month-to-month,Fiber,102.26,1,Card (auto),1,0,0
+C102379,11,Month-to-month,Fiber,97.27,1,Electronic check,1,0,0
+C102380,20,One year,DSL,76.33,2,Card (auto),1,0,1
+C102381,9,One year,Fiber,81.31,0,Bank transfer (auto),0,0,0
+C102382,1,Month-to-month,Fiber,100.69,3,Electronic check,0,1,1
+C102383,10,One year,Fiber,75.67,2,Card (auto),1,0,0
+C102384,26,Month-to-month,None,39.57,0,Electronic check,0,0,0
+C102385,7,Month-to-month,DSL,51.21,0,Bank transfer (auto),1,0,1
+C102386,5,Two year,DSL,62.08,0,Card (auto),1,0,0
+C102387,72,Two year,DSL,66.03,0,Card (auto),1,0,0
+C102388,10,One year,Fiber,74.2,2,Mailed check,0,0,0
+C102389,21,One year,Fiber,62.97,1,Bank transfer (auto),1,0,1
+C102390,72,One year,Fiber,84.47,5,Bank transfer (auto),1,1,0
+C102391,11,Month-to-month,DSL,57.54,2,Electronic check,1,0,0
+C102392,72,Two year,Fiber,81.36,1,Card (auto),0,1,0
+C102393,3,One year,None,34.8,0,Mailed check,1,1,0
+C102394,72,One year,Fiber,71.67,4,Electronic check,1,0,0
+C102395,72,Two year,None,18.0,3,Card (auto),1,0,0
+C102396,6,One year,None,18.0,0,Electronic check,0,0,0
+C102397,7,Month-to-month,DSL,47.88,0,Mailed check,0,0,0
+C102398,19,Month-to-month,Fiber,60.36,0,Electronic check,0,0,0
+C102399,32,One year,Fiber,77.77,1,Card (auto),1,0,0
+C102400,13,Two year,Fiber,79.04,2,Bank transfer (auto),1,0,0
+C102401,24,Two year,DSL,35.46,2,Card (auto),1,0,0
+C102402,5,Month-to-month,DSL,60.53,0,Card (auto),1,0,0
+C102403,1,Month-to-month,None,18.0,0,Electronic check,1,0,0
+C102404,1,Month-to-month,None,18.0,0,Electronic check,0,0,1
+C102405,25,One year,Fiber,87.19,0,Card (auto),0,0,0
+C102406,42,Two year,None,20.42,3,Bank transfer (auto),0,0,0
+C102407,4,Month-to-month,DSL,60.43,2,Electronic check,0,0,1
+C102408,21,One year,Fiber,89.69,1,Card (auto),1,0,0
+C102409,6,Month-to-month,Fiber,62.63,3,Electronic check,1,0,0
+C102410,11,Two year,Fiber,82.1,0,Card (auto),0,0,0
+C102411,65,One year,Fiber,105.03,2,Card (auto),1,1,0
+C102412,7,Two year,Fiber,96.75,1,Electronic check,0,0,0
+C102413,35,Month-to-month,None,22.45,0,Bank transfer (auto),0,1,0
+C102414,2,Month-to-month,Fiber,86.45,3,Electronic check,0,1,1
+C102415,1,One year,DSL,63.71,0,Electronic check,1,0,0
+C102416,9,Month-to-month,Fiber,89.42,2,Mailed check,1,0,1
+C102417,30,Two year,Fiber,71.39,2,Card (auto),1,0,0
+C102418,17,Month-to-month,Fiber,81.66,1,Electronic check,1,0,0
+C102419,1,Month-to-month,DSL,35.58,1,Card (auto),1,0,1
+C102420,18,Month-to-month,Fiber,92.58,0,Electronic check,1,1,1
+C102421,27,One year,Fiber,75.63,2,Bank transfer (auto),0,1,0
+C102422,46,Month-to-month,None,26.87,3,Electronic check,0,0,1
+C102423,14,Month-to-month,DSL,73.63,1,Mailed check,0,0,0
+C102424,3,Month-to-month,Fiber,84.1,1,Electronic check,0,0,1
+C102425,48,One year,Fiber,69.56,1,Card (auto),1,0,0
+C102426,13,Month-to-month,Fiber,80.35,1,Bank transfer (auto),0,0,0
+C102427,14,Month-to-month,None,32.7,1,Mailed check,0,1,1
+C102428,16,One year,Fiber,68.62,2,Bank transfer (auto),1,1,1
+C102429,5,Month-to-month,None,41.84,1,Electronic check,1,0,1
+C102430,24,Month-to-month,DSL,65.5,0,Bank transfer (auto),0,0,0
+C102431,5,Two year,DSL,65.02,0,Electronic check,1,0,0
+C102432,1,Month-to-month,DSL,45.43,3,Electronic check,1,0,1
+C102433,1,Month-to-month,DSL,43.4,2,Electronic check,0,0,0
+C102434,19,One year,Fiber,96.46,1,Mailed check,1,0,1
+C102435,18,Month-to-month,Fiber,81.1,1,Card (auto),0,0,0
+C102436,32,Two year,DSL,51.87,0,Mailed check,1,1,0
+C102437,6,Month-to-month,None,26.39,2,Card (auto),1,0,0
+C102438,1,Month-to-month,Fiber,84.0,2,Electronic check,1,1,1
+C102439,10,Month-to-month,DSL,70.96,0,Mailed check,0,0,0
+C102440,46,Two year,Fiber,79.56,2,Electronic check,0,0,0
+C102441,17,Month-to-month,DSL,62.12,1,Card (auto),0,1,0
+C102442,12,One year,DSL,41.76,0,Mailed check,1,0,0
+C102443,1,One year,Fiber,101.76,0,Bank transfer (auto),1,0,1
+C102444,7,One year,DSL,60.15,3,Card (auto),0,1,0
+C102445,2,Month-to-month,None,25.76,0,Mailed check,1,0,1
+C102446,27,Month-to-month,None,20.47,2,Bank transfer (auto),1,0,0
+C102447,72,One year,None,21.82,1,Card (auto),1,0,0
+C102448,40,Two year,Fiber,87.77,1,Mailed check,1,0,0
+C102449,4,Month-to-month,Fiber,60.57,1,Electronic check,1,0,1
+C102450,7,Month-to-month,Fiber,103.71,3,Card (auto),0,0,1
+C102451,29,Two year,None,24.48,0,Card (auto),0,0,0
+C102452,12,Month-to-month,DSL,75.71,0,Mailed check,0,0,0
+C102453,19,One year,DSL,43.03,0,Mailed check,1,0,0
+C102454,25,Month-to-month,Fiber,60.19,2,Mailed check,1,0,1
+C102455,72,One year,Fiber,66.14,1,Mailed check,0,0,0
+C102456,49,Month-to-month,DSL,55.64,1,Card (auto),0,0,0
+C102457,1,Two year,None,30.68,1,Mailed check,0,0,0
+C102458,25,Month-to-month,DSL,59.81,0,Bank transfer (auto),1,0,0
+C102459,11,Month-to-month,Fiber,104.71,1,Bank transfer (auto),1,0,1
+C102460,66,Month-to-month,Fiber,75.36,1,Card (auto),0,0,0
+C102461,22,One year,Fiber,62.66,2,Bank transfer (auto),1,0,1
+C102462,5,One year,DSL,48.46,0,Card (auto),1,0,0
+C102463,22,Two year,Fiber,66.69,0,Mailed check,0,1,0
+C102464,1,Month-to-month,DSL,55.3,1,Card (auto),0,0,0
+C102465,1,One year,Fiber,78.36,2,Mailed check,1,0,0
+C102466,7,Month-to-month,DSL,48.37,1,Card (auto),0,0,0
+C102467,7,Month-to-month,DSL,52.74,1,Card (auto),1,0,0
+C102468,12,Month-to-month,Fiber,83.8,1,Card (auto),1,0,1
+C102469,7,One year,None,18.0,0,Mailed check,0,0,0
+C102470,32,Two year,DSL,67.56,1,Card (auto),0,0,0
+C102471,2,One year,Fiber,66.97,1,Electronic check,0,1,1
+C102472,50,One year,DSL,60.16,3,Electronic check,1,0,0
+C102473,72,Two year,None,18.0,1,Electronic check,1,0,0
+C102474,23,Month-to-month,DSL,57.3,0,Card (auto),0,0,0
+C102475,72,One year,DSL,60.03,2,Mailed check,0,0,0
+C102476,32,Two year,Fiber,92.09,0,Bank transfer (auto),0,0,0
+C102477,7,Month-to-month,Fiber,66.93,2,Mailed check,0,0,0
+C102478,10,One year,Fiber,76.28,2,Card (auto),1,0,0
+C102479,9,Month-to-month,DSL,46.21,1,Card (auto),1,1,0
+C102480,8,Month-to-month,Fiber,94.09,0,Card (auto),1,1,1
+C102481,9,Month-to-month,None,20.13,1,Card (auto),0,0,1
+C102482,5,Month-to-month,Fiber,79.08,1,Mailed check,0,0,1
+C102483,4,Month-to-month,DSL,51.46,1,Bank transfer (auto),1,1,1
+C102484,3,Month-to-month,Fiber,70.92,2,Card (auto),1,0,1
+C102485,51,Month-to-month,None,38.29,3,Electronic check,0,0,0
+C102486,30,Month-to-month,DSL,53.88,4,Electronic check,1,0,1
+C102487,18,One year,DSL,49.05,1,Card (auto),1,0,0
+C102488,2,Month-to-month,DSL,67.89,3,Electronic check,0,0,1
+C102489,66,One year,Fiber,74.18,1,Bank transfer (auto),1,0,0
+C102490,3,Month-to-month,DSL,55.76,1,Card (auto),1,0,0
+C102491,4,Month-to-month,DSL,34.79,2,Bank transfer (auto),1,1,1
+C102492,34,Month-to-month,DSL,45.46,1,Bank transfer (auto),1,0,0
+C102493,72,Two year,DSL,69.23,4,Bank transfer (auto),1,0,0
+C102494,22,Month-to-month,Fiber,84.78,2,Card (auto),0,0,1
+C102495,14,Month-to-month,Fiber,79.19,2,Electronic check,1,0,1
+C102496,2,Month-to-month,None,18.0,0,Mailed check,1,0,0
+C102497,6,One year,Fiber,80.89,6,Card (auto),1,0,1
+C102498,25,Month-to-month,None,26.04,0,Mailed check,1,1,0
+C102499,10,Month-to-month,Fiber,82.75,4,Card (auto),1,0,1
+C102500,17,One year,DSL,53.56,1,Electronic check,0,0,1
+C102501,17,One year,Fiber,73.98,0,Card (auto),1,0,0
+C102502,24,Month-to-month,DSL,66.84,2,Electronic check,0,0,0
+C102503,12,Month-to-month,None,21.44,0,Bank transfer (auto),0,0,0
+C102504,41,Two year,Fiber,80.7,0,Electronic check,1,0,0
+C102505,10,Month-to-month,Fiber,45.09,1,Mailed check,1,0,0
+C102506,42,Month-to-month,Fiber,81.56,1,Bank transfer (auto),1,0,0
+C102507,65,One year,Fiber,79.5,2,Mailed check,1,0,0
+C102508,35,Two year,Fiber,76.12,1,Card (auto),1,0,0
+C102509,4,Month-to-month,None,40.59,0,Bank transfer (auto),1,0,1
+C102510,4,Month-to-month,Fiber,78.17,2,Card (auto),1,0,0
+C102511,6,One year,DSL,67.5,0,Bank transfer (auto),1,0,0
+C102512,59,One year,DSL,63.58,0,Mailed check,0,0,0
+C102513,31,Month-to-month,DSL,62.64,0,Card (auto),1,0,0
+C102514,3,Month-to-month,Fiber,73.57,2,Electronic check,0,0,1
+C102515,52,One year,DSL,63.32,3,Card (auto),1,0,0
+C102516,5,Month-to-month,None,41.04,1,Electronic check,0,0,0
+C102517,6,Month-to-month,DSL,63.96,1,Card (auto),1,0,1
+C102518,14,Month-to-month,None,45.95,1,Electronic check,1,0,0
+C102519,14,One year,None,18.0,2,Electronic check,1,0,0
+C102520,47,Month-to-month,DSL,37.74,1,Mailed check,1,0,0
+C102521,7,Month-to-month,DSL,60.19,2,Card (auto),0,0,1
+C102522,29,One year,None,34.84,0,Electronic check,1,0,0
+C102523,55,One year,DSL,52.46,2,Electronic check,0,0,1
+C102524,4,Month-to-month,None,29.44,1,Card (auto),1,0,0
+C102525,58,One year,Fiber,72.04,0,Electronic check,1,0,0
+C102526,5,One year,DSL,53.55,0,Mailed check,0,0,0
+C102527,7,Month-to-month,Fiber,83.75,1,Mailed check,0,1,1
+C102528,39,One year,Fiber,80.08,1,Bank transfer (auto),1,0,0
+C102529,1,Month-to-month,DSL,72.99,1,Electronic check,0,0,0
+C102530,15,One year,DSL,63.93,0,Bank transfer (auto),1,0,0
+C102531,40,Two year,DSL,50.59,2,Electronic check,0,0,0
+C102532,6,Month-to-month,Fiber,67.46,2,Electronic check,0,0,1
+C102533,29,Month-to-month,Fiber,95.41,3,Card (auto),0,0,0
+C102534,9,Month-to-month,Fiber,59.73,0,Electronic check,1,0,0
+C102535,1,One year,DSL,45.97,1,Mailed check,0,1,0
+C102536,3,Month-to-month,Fiber,82.43,2,Electronic check,0,1,1
+C102537,4,Month-to-month,None,18.0,0,Mailed check,1,0,0
+C102538,30,Month-to-month,DSL,53.46,0,Bank transfer (auto),1,1,0
+C102539,4,Two year,Fiber,98.21,2,Card (auto),1,0,0
+C102540,3,One year,DSL,67.1,2,Electronic check,0,0,0
+C102541,72,Month-to-month,Fiber,76.18,0,Electronic check,1,0,1
+C102542,6,Month-to-month,DSL,59.77,0,Electronic check,0,0,1
+C102543,19,Month-to-month,Fiber,85.18,1,Mailed check,1,0,0
+C102544,1,Month-to-month,DSL,73.14,0,Card (auto),1,0,0
+C102545,8,Two year,Fiber,73.67,3,Electronic check,0,0,0
+C102546,6,Month-to-month,DSL,44.76,0,Card (auto),0,0,1
+C102547,72,One year,DSL,56.68,1,Mailed check,1,0,0
+C102548,1,Month-to-month,Fiber,82.67,1,Card (auto),1,0,1
+C102549,9,Month-to-month,Fiber,50.72,0,Card (auto),1,0,1
+C102550,14,Month-to-month,Fiber,50.87,1,Mailed check,1,0,0
+C102551,72,One year,None,18.0,1,Electronic check,1,1,0
+C102552,4,One year,None,18.0,1,Electronic check,0,0,0
+C102553,11,Month-to-month,DSL,45.51,1,Mailed check,0,0,1
+C102554,20,Month-to-month,Fiber,83.47,2,Electronic check,0,0,1
+C102555,18,Month-to-month,DSL,28.62,0,Mailed check,1,0,0
+C102556,53,Month-to-month,Fiber,70.59,2,Mailed check,1,0,0
+C102557,8,Month-to-month,Fiber,72.08,0,Mailed check,1,0,1
+C102558,33,One year,DSL,36.72,3,Card (auto),1,0,0
+C102559,47,Two year,None,34.91,0,Card (auto),0,0,0
+C102560,22,Month-to-month,DSL,54.38,0,Mailed check,0,0,0
+C102561,72,Two year,DSL,30.97,1,Bank transfer (auto),1,0,0
+C102562,7,Month-to-month,None,29.26,0,Mailed check,1,0,0
+C102563,7,Two year,Fiber,75.23,2,Mailed check,0,0,0
+C102564,13,Two year,None,36.02,1,Electronic check,1,0,0
+C102565,10,Month-to-month,None,21.03,0,Bank transfer (auto),1,0,1
+C102566,2,One year,None,35.13,0,Electronic check,0,0,1
+C102567,13,Month-to-month,DSL,72.34,1,Electronic check,1,0,1
+C102568,1,One year,None,18.0,2,Electronic check,1,0,0
+C102569,28,Two year,DSL,53.04,0,Card (auto),0,0,0
+C102570,42,Month-to-month,Fiber,76.77,1,Bank transfer (auto),0,0,1
+C102571,72,One year,DSL,48.07,2,Electronic check,1,0,0
+C102572,72,One year,Fiber,81.26,2,Electronic check,1,0,0
+C102573,23,Month-to-month,Fiber,87.19,0,Bank transfer (auto),1,0,0
+C102574,2,Month-to-month,DSL,55.17,2,Bank transfer (auto),0,1,0
+C102575,26,Month-to-month,DSL,58.15,1,Card (auto),0,0,1
+C102576,22,Month-to-month,Fiber,76.89,2,Mailed check,0,0,0
+C102577,22,One year,DSL,57.61,0,Mailed check,1,0,0
+C102578,2,Month-to-month,Fiber,82.64,3,Bank transfer (auto),1,0,1
+C102579,13,One year,Fiber,82.3,0,Bank transfer (auto),1,0,0
+C102580,6,Month-to-month,DSL,61.97,0,Card (auto),0,0,1
+C102581,4,Month-to-month,DSL,66.07,0,Electronic check,0,0,1
+C102582,27,Two year,DSL,72.08,0,Electronic check,0,0,0
+C102583,18,Month-to-month,None,28.62,0,Bank transfer (auto),1,1,0
+C102584,67,One year,DSL,47.81,2,Electronic check,0,1,0
+C102585,5,Month-to-month,DSL,42.72,1,Mailed check,0,1,1
+C102586,4,Month-to-month,None,23.92,0,Card (auto),0,0,0
+C102587,6,Month-to-month,Fiber,80.98,1,Card (auto),1,0,1
+C102588,13,Two year,DSL,89.81,1,Electronic check,0,0,0
+C102589,41,One year,DSL,52.6,0,Bank transfer (auto),1,0,0
+C102590,25,Month-to-month,Fiber,58.93,1,Mailed check,1,0,1
+C102591,30,Month-to-month,Fiber,78.09,1,Card (auto),1,0,0
+C102592,1,Month-to-month,None,18.0,1,Bank transfer (auto),0,0,1
+C102593,72,Two year,Fiber,75.0,1,Card (auto),0,1,1
+C102594,61,Two year,None,18.0,1,Mailed check,1,0,0
+C102595,20,Two year,Fiber,80.35,0,Mailed check,1,0,0
+C102596,19,One year,Fiber,94.38,0,Electronic check,1,0,1
+C102597,29,Month-to-month,Fiber,91.42,0,Mailed check,0,0,0
+C102598,45,Month-to-month,Fiber,81.02,0,Electronic check,0,0,0
+C102599,65,One year,DSL,73.5,2,Card (auto),1,0,1
+C102600,6,Month-to-month,Fiber,84.4,1,Bank transfer (auto),0,0,1
+C102601,6,Month-to-month,DSL,60.84,3,Mailed check,1,0,1
+C102602,3,Month-to-month,Fiber,36.78,4,Bank transfer (auto),1,0,0
+C102603,26,Month-to-month,DSL,42.08,2,Bank transfer (auto),1,0,0
+C102604,4,Month-to-month,DSL,48.46,1,Electronic check,0,0,1
+C102605,52,Two year,DSL,47.98,0,Mailed check,0,0,0
+C102606,32,One year,DSL,45.68,1,Mailed check,1,1,0
+C102607,9,One year,Fiber,71.03,1,Electronic check,1,0,0
+C102608,72,One year,DSL,43.16,1,Card (auto),1,0,0
+C102609,3,One year,None,32.38,1,Card (auto),1,0,0
+C102610,4,Month-to-month,Fiber,65.18,6,Mailed check,0,1,1
+C102611,3,One year,Fiber,69.07,2,Bank transfer (auto),0,0,1
+C102612,2,Month-to-month,DSL,59.2,0,Electronic check,1,0,1
+C102613,21,Month-to-month,Fiber,102.29,1,Card (auto),0,0,0
+C102614,2,Month-to-month,Fiber,92.63,3,Bank transfer (auto),1,0,1
+C102615,23,Month-to-month,DSL,42.0,0,Electronic check,1,0,1
+C102616,23,One year,DSL,59.66,1,Electronic check,0,0,0
+C102617,11,Month-to-month,Fiber,82.5,3,Electronic check,0,0,1
+C102618,2,Month-to-month,DSL,71.32,1,Electronic check,0,0,1
+C102619,6,One year,DSL,34.12,0,Electronic check,1,0,0
+C102620,19,Two year,DSL,59.46,0,Mailed check,1,0,0
+C102621,61,One year,None,18.0,0,Electronic check,1,1,0
+C102622,56,Two year,Fiber,52.02,1,Bank transfer (auto),0,1,0
+C102623,40,One year,Fiber,96.64,2,Electronic check,1,0,0
+C102624,27,Two year,Fiber,89.2,1,Bank transfer (auto),1,0,1
+C102625,49,One year,DSL,58.59,0,Bank transfer (auto),0,0,0
+C102626,46,One year,None,18.0,1,Electronic check,1,0,1
+C102627,46,One year,DSL,67.34,2,Electronic check,1,0,0
+C102628,10,Month-to-month,Fiber,84.75,1,Card (auto),1,0,0
+C102629,11,Month-to-month,DSL,53.51,1,Mailed check,0,0,1
+C102630,8,One year,Fiber,76.51,4,Card (auto),1,1,0
+C102631,1,Month-to-month,Fiber,74.17,3,Electronic check,0,0,1
+C102632,10,Two year,Fiber,90.13,3,Bank transfer (auto),1,0,0
+C102633,5,Month-to-month,None,38.29,3,Electronic check,0,0,1
+C102634,1,Month-to-month,DSL,44.68,2,Electronic check,1,0,1
+C102635,8,Month-to-month,None,23.72,0,Bank transfer (auto),1,0,0
+C102636,12,Month-to-month,DSL,42.01,1,Electronic check,0,0,1
+C102637,44,Two year,Fiber,80.55,0,Mailed check,1,0,0
+C102638,36,Month-to-month,Fiber,69.91,1,Electronic check,0,1,1
+C102639,35,Two year,Fiber,93.57,2,Card (auto),1,1,0
+C102640,20,Two year,Fiber,68.93,2,Electronic check,1,0,0
+C102641,7,Month-to-month,DSL,61.45,2,Mailed check,1,0,1
+C102642,72,Two year,DSL,53.34,0,Bank transfer (auto),0,0,0
+C102643,24,One year,None,18.0,0,Card (auto),1,0,0
+C102644,1,Month-to-month,Fiber,67.68,2,Bank transfer (auto),0,0,1
+C102645,39,Two year,Fiber,103.21,3,Bank transfer (auto),1,0,1
+C102646,17,Month-to-month,None,18.0,1,Electronic check,1,1,0
+C102647,2,Month-to-month,Fiber,81.7,1,Card (auto),1,0,1
+C102648,27,Month-to-month,Fiber,62.83,1,Mailed check,1,0,0
+C102649,9,Month-to-month,Fiber,71.66,1,Mailed check,1,0,1
+C102650,1,Month-to-month,DSL,28.47,0,Card (auto),1,1,0
+C102651,14,Month-to-month,None,33.07,1,Mailed check,1,1,0
+C102652,8,One year,Fiber,86.43,2,Card (auto),1,1,1
+C102653,7,Month-to-month,DSL,54.57,3,Card (auto),1,0,1
+C102654,30,Month-to-month,Fiber,91.9,2,Mailed check,0,0,0
+C102655,57,Two year,DSL,71.49,2,Card (auto),0,0,0
+C102656,29,Two year,Fiber,65.13,1,Electronic check,0,0,0
+C102657,38,Month-to-month,Fiber,95.34,3,Bank transfer (auto),0,0,1
+C102658,7,One year,DSL,49.46,3,Bank transfer (auto),0,1,1
+C102659,15,One year,DSL,49.72,3,Bank transfer (auto),1,0,0
+C102660,23,Two year,DSL,56.31,0,Card (auto),1,0,0
+C102661,11,Month-to-month,Fiber,84.78,0,Card (auto),0,0,0
+C102662,6,Two year,Fiber,71.93,2,Bank transfer (auto),1,0,0
+C102663,5,One year,Fiber,68.68,2,Bank transfer (auto),0,0,1
+C102664,3,Month-to-month,Fiber,76.25,0,Card (auto),0,0,0
+C102665,19,Month-to-month,None,18.39,0,Card (auto),0,0,0
+C102666,45,Month-to-month,None,26.91,0,Card (auto),1,0,0
+C102667,16,One year,None,18.0,1,Electronic check,0,0,0
+C102668,13,Month-to-month,Fiber,89.44,2,Mailed check,0,1,0
+C102669,27,Two year,Fiber,103.12,2,Mailed check,1,0,1
+C102670,1,Month-to-month,Fiber,72.52,1,Card (auto),1,0,0
+C102671,3,Month-to-month,DSL,39.47,2,Bank transfer (auto),0,0,0
+C102672,13,Month-to-month,None,18.0,2,Mailed check,1,0,1
+C102673,35,Month-to-month,DSL,47.64,2,Card (auto),0,1,0
+C102674,11,Month-to-month,Fiber,94.83,1,Mailed check,1,0,1
+C102675,10,Two year,DSL,70.02,1,Card (auto),0,0,0
+C102676,8,One year,DSL,67.58,1,Bank transfer (auto),0,0,0
+C102677,5,Month-to-month,Fiber,73.11,0,Bank transfer (auto),0,0,1
+C102678,5,Month-to-month,DSL,46.0,0,Electronic check,0,0,0
+C102679,3,Month-to-month,Fiber,66.15,3,Mailed check,0,0,1
+C102680,23,One year,Fiber,75.38,0,Electronic check,1,1,0
+C102681,26,One year,DSL,58.23,2,Mailed check,0,0,0
+C102682,4,One year,Fiber,76.52,1,Mailed check,1,1,1
+C102683,3,Month-to-month,Fiber,68.71,3,Electronic check,1,0,1
+C102684,31,One year,Fiber,90.38,3,Bank transfer (auto),1,0,0
+C102685,12,Month-to-month,None,46.1,0,Card (auto),1,0,0
+C102686,4,Month-to-month,DSL,52.94,3,Electronic check,1,0,0
+C102687,19,One year,None,23.5,0,Card (auto),1,0,0
+C102688,17,One year,DSL,68.08,0,Electronic check,1,0,0
+C102689,16,Two year,Fiber,81.66,3,Electronic check,0,0,0
+C102690,72,One year,Fiber,70.3,2,Card (auto),1,0,0
+C102691,2,Month-to-month,Fiber,72.01,3,Electronic check,0,1,1
+C102692,3,Month-to-month,Fiber,92.18,1,Mailed check,1,1,1
+C102693,13,Month-to-month,Fiber,91.26,2,Electronic check,1,0,1
+C102694,15,Month-to-month,Fiber,76.1,0,Mailed check,1,0,1
+C102695,3,Month-to-month,None,24.46,4,Electronic check,0,0,1
+C102696,1,Month-to-month,Fiber,78.26,2,Bank transfer (auto),0,0,1
+C102697,18,Month-to-month,Fiber,86.07,1,Bank transfer (auto),1,0,1
+C102698,9,Month-to-month,DSL,69.56,3,Electronic check,1,0,1
+C102699,2,Month-to-month,DSL,58.61,1,Bank transfer (auto),1,1,0
+C102700,23,One year,Fiber,50.56,2,Mailed check,1,0,0
+C102701,1,Month-to-month,Fiber,87.27,6,Mailed check,1,0,1
+C102702,15,Month-to-month,Fiber,90.31,2,Card (auto),1,0,1
+C102703,4,Month-to-month,DSL,49.17,2,Card (auto),0,0,1
+C102704,46,One year,Fiber,64.74,0,Electronic check,1,0,0
+C102705,42,One year,DSL,37.31,2,Electronic check,1,0,0
+C102706,15,Month-to-month,Fiber,89.26,3,Mailed check,1,0,1
+C102707,2,Month-to-month,None,22.23,0,Bank transfer (auto),1,0,0
+C102708,72,Two year,DSL,66.87,0,Mailed check,1,0,0
+C102709,72,Two year,Fiber,97.6,1,Bank transfer (auto),1,0,0
+C102710,16,Month-to-month,Fiber,67.26,1,Electronic check,1,0,1
+C102711,21,Month-to-month,Fiber,77.43,3,Electronic check,0,0,1
+C102712,6,Month-to-month,DSL,43.19,1,Electronic check,1,0,0
+C102713,4,Month-to-month,Fiber,67.65,1,Electronic check,1,0,0
+C102714,28,Month-to-month,Fiber,95.7,2,Electronic check,1,0,1
+C102715,23,Month-to-month,Fiber,67.64,1,Mailed check,0,0,1
+C102716,10,Month-to-month,DSL,54.79,0,Bank transfer (auto),1,0,0
+C102717,9,Two year,DSL,72.29,1,Bank transfer (auto),1,1,0
+C102718,25,Month-to-month,Fiber,86.28,3,Card (auto),0,0,0
+C102719,56,Month-to-month,DSL,49.53,1,Card (auto),1,0,1
+C102720,72,One year,DSL,64.18,2,Electronic check,0,0,0
+C102721,40,Two year,DSL,61.34,3,Electronic check,1,0,0
+C102722,32,Month-to-month,Fiber,106.73,4,Card (auto),1,0,1
+C102723,11,Month-to-month,Fiber,67.86,0,Bank transfer (auto),1,0,1
+C102724,8,Month-to-month,Fiber,82.64,3,Electronic check,1,0,1
+C102725,43,One year,Fiber,88.26,1,Bank transfer (auto),1,0,0
+C102726,31,Month-to-month,None,30.19,3,Bank transfer (auto),1,0,1
+C102727,9,Month-to-month,DSL,53.57,0,Bank transfer (auto),1,0,0
+C102728,72,Two year,Fiber,91.41,2,Bank transfer (auto),1,0,0
+C102729,45,Two year,None,25.52,2,Card (auto),0,0,0
+C102730,34,One year,DSL,58.44,0,Bank transfer (auto),1,1,0
+C102731,12,One year,Fiber,102.49,3,Electronic check,0,1,1
+C102732,72,Two year,Fiber,107.51,1,Electronic check,1,0,0
+C102733,12,Month-to-month,Fiber,88.42,2,Mailed check,0,0,1
+C102734,15,Month-to-month,None,32.75,0,Electronic check,0,0,0
+C102735,35,One year,DSL,53.54,0,Mailed check,1,0,0
+C102736,3,Month-to-month,Fiber,62.9,1,Mailed check,0,0,0
+C102737,17,Two year,None,18.0,1,Mailed check,0,1,0
+C102738,70,One year,Fiber,94.63,1,Electronic check,0,0,0
+C102739,8,One year,None,37.71,1,Mailed check,0,1,0
+C102740,63,Two year,DSL,61.73,2,Electronic check,1,0,0
+C102741,5,One year,Fiber,73.12,2,Bank transfer (auto),1,1,1
+C102742,44,Two year,Fiber,92.04,2,Bank transfer (auto),1,0,0
+C102743,4,Month-to-month,DSL,79.37,1,Bank transfer (auto),0,0,0
+C102744,53,Two year,Fiber,87.46,2,Electronic check,1,0,0
+C102745,3,Month-to-month,DSL,39.52,0,Electronic check,0,0,0
+C102746,53,One year,Fiber,60.36,2,Bank transfer (auto),1,0,0
+C102747,13,Month-to-month,Fiber,76.03,1,Card (auto),1,0,0
+C102748,1,Month-to-month,Fiber,74.61,2,Bank transfer (auto),0,0,0
+C102749,58,One year,DSL,62.91,2,Bank transfer (auto),1,1,0
+C102750,17,Month-to-month,Fiber,55.95,0,Bank transfer (auto),1,0,1
+C102751,21,Two year,None,34.75,0,Mailed check,0,0,0
+C102752,13,Month-to-month,DSL,51.53,0,Mailed check,1,0,1
+C102753,72,Two year,Fiber,97.66,2,Card (auto),1,0,0
+C102754,15,Month-to-month,Fiber,78.66,2,Bank transfer (auto),1,0,1
+C102755,7,Month-to-month,DSL,61.47,2,Bank transfer (auto),0,1,1
+C102756,17,Month-to-month,DSL,49.41,0,Mailed check,0,0,0
+C102757,24,Month-to-month,None,18.0,1,Mailed check,0,0,0
+C102758,1,One year,Fiber,101.13,0,Electronic check,1,0,0
+C102759,3,Month-to-month,Fiber,72.02,5,Card (auto),0,0,1
+C102760,23,One year,DSL,38.08,3,Card (auto),1,0,0
+C102761,23,Two year,DSL,53.01,2,Electronic check,1,0,0
+C102762,15,Two year,None,26.27,1,Electronic check,0,0,0
+C102763,16,Month-to-month,Fiber,74.12,2,Card (auto),0,0,1
+C102764,6,Month-to-month,Fiber,72.81,1,Electronic check,0,0,0
+C102765,14,Month-to-month,Fiber,75.3,1,Card (auto),1,0,1
+C102766,4,Month-to-month,None,30.19,1,Electronic check,0,1,1
+C102767,23,One year,Fiber,91.2,1,Card (auto),1,0,0
+C102768,9,Month-to-month,Fiber,82.93,1,Electronic check,0,1,1
+C102769,2,Month-to-month,Fiber,82.35,1,Electronic check,0,0,1
+C102770,34,Month-to-month,DSL,64.23,1,Card (auto),1,0,1
+C102771,22,Month-to-month,Fiber,66.37,0,Card (auto),1,0,0
+C102772,51,Two year,DSL,57.1,1,Electronic check,1,0,0
+C102773,72,One year,DSL,71.29,2,Card (auto),0,0,0
+C102774,31,Month-to-month,Fiber,72.04,1,Bank transfer (auto),1,0,0
+C102775,35,Two year,DSL,69.48,0,Electronic check,0,0,0
+C102776,19,Month-to-month,Fiber,81.28,0,Mailed check,0,0,0
+C102777,10,Month-to-month,DSL,67.44,0,Bank transfer (auto),1,0,1
+C102778,2,Month-to-month,Fiber,66.31,2,Card (auto),1,1,1
+C102779,4,One year,Fiber,67.19,1,Card (auto),0,1,0
+C102780,46,Two year,Fiber,93.48,1,Card (auto),1,0,0
+C102781,5,Month-to-month,Fiber,73.41,0,Card (auto),1,0,1
+C102782,47,Two year,Fiber,70.4,1,Mailed check,1,0,0
+C102783,30,Two year,DSL,54.74,2,Mailed check,1,0,0
+C102784,10,Month-to-month,DSL,18.0,0,Electronic check,1,0,0
+C102785,72,Two year,Fiber,87.4,1,Mailed check,0,0,0
+C102786,3,Month-to-month,Fiber,97.9,0,Mailed check,1,0,1
+C102787,31,One year,Fiber,77.72,2,Card (auto),0,0,0
+C102788,27,Month-to-month,Fiber,51.99,3,Card (auto),0,0,0
+C102789,2,Month-to-month,DSL,23.31,0,Mailed check,0,0,0
+C102790,72,One year,Fiber,78.56,4,Bank transfer (auto),1,0,0
+C102791,17,Month-to-month,Fiber,102.34,0,Bank transfer (auto),0,1,1
+C102792,14,Month-to-month,DSL,54.14,5,Bank transfer (auto),0,0,1
+C102793,5,Month-to-month,Fiber,80.65,1,Bank transfer (auto),1,0,0
+C102794,4,One year,Fiber,89.8,3,Bank transfer (auto),0,0,1
+C102795,20,One year,DSL,46.42,0,Card (auto),1,1,1
+C102796,28,Two year,Fiber,89.93,0,Electronic check,1,0,0
+C102797,1,Two year,DSL,32.62,0,Electronic check,0,0,0
+C102798,15,Two year,DSL,50.7,0,Bank transfer (auto),1,0,0
+C102799,12,Month-to-month,Fiber,73.82,1,Electronic check,0,0,1
+C102800,5,Month-to-month,Fiber,74.52,0,Bank transfer (auto),1,0,0
+C102801,5,One year,Fiber,49.58,4,Mailed check,1,0,0
+C102802,24,Month-to-month,Fiber,74.73,2,Card (auto),1,0,1
+C102803,13,Two year,Fiber,88.78,4,Card (auto),1,0,0
+C102804,27,Month-to-month,Fiber,71.64,1,Mailed check,1,0,0
+C102805,36,Month-to-month,Fiber,99.02,0,Bank transfer (auto),0,0,1
+C102806,1,Month-to-month,None,21.9,1,Bank transfer (auto),1,1,1
+C102807,12,Two year,Fiber,80.43,2,Bank transfer (auto),1,0,0
+C102808,3,Two year,DSL,31.07,0,Electronic check,0,0,0
+C102809,3,Month-to-month,Fiber,89.02,1,Electronic check,1,1,1
+C102810,55,One year,None,28.34,0,Mailed check,1,0,0
+C102811,5,Month-to-month,DSL,69.39,3,Card (auto),0,0,1
+C102812,34,One year,DSL,43.13,1,Mailed check,0,0,0
+C102813,19,Month-to-month,Fiber,80.47,3,Card (auto),1,0,1
+C102814,1,One year,None,40.03,0,Mailed check,1,0,0
+C102815,26,Month-to-month,None,23.71,1,Mailed check,1,0,0
+C102816,27,One year,None,22.65,1,Mailed check,1,0,0
+C102817,1,One year,Fiber,61.71,1,Bank transfer (auto),0,0,0
+C102818,20,Two year,Fiber,97.75,2,Bank transfer (auto),0,1,0
+C102819,7,Month-to-month,DSL,67.98,2,Bank transfer (auto),1,0,0
+C102820,10,Month-to-month,Fiber,66.34,3,Bank transfer (auto),1,0,0
+C102821,16,Month-to-month,Fiber,93.2,1,Electronic check,1,0,0
+C102822,50,One year,Fiber,97.51,0,Electronic check,0,0,0
+C102823,53,One year,Fiber,91.46,3,Mailed check,1,1,0
+C102824,18,Month-to-month,None,25.05,0,Bank transfer (auto),1,0,1
+C102825,17,One year,None,26.25,1,Card (auto),0,0,1
+C102826,30,One year,DSL,32.17,0,Card (auto),1,0,0
+C102827,72,One year,DSL,50.77,0,Mailed check,0,1,0
+C102828,12,One year,None,20.17,1,Electronic check,0,0,0
+C102829,13,Month-to-month,DSL,37.94,0,Mailed check,1,1,0
+C102830,8,Month-to-month,DSL,64.41,1,Card (auto),1,1,0
+C102831,23,Month-to-month,Fiber,76.44,2,Bank transfer (auto),0,0,1
+C102832,10,One year,Fiber,88.25,2,Electronic check,0,0,1
+C102833,13,Two year,Fiber,72.83,4,Electronic check,1,0,0
+C102834,10,Month-to-month,Fiber,59.29,1,Electronic check,1,1,1
+C102835,32,One year,None,25.51,0,Mailed check,1,0,0
+C102836,4,One year,DSL,50.91,1,Card (auto),0,0,0
+C102837,36,Two year,Fiber,87.98,3,Card (auto),1,0,0
+C102838,15,Month-to-month,Fiber,79.29,3,Mailed check,1,1,0
+C102839,1,One year,DSL,72.14,2,Bank transfer (auto),0,0,0
+C102840,72,Two year,Fiber,72.56,2,Electronic check,1,0,0
+C102841,40,Two year,DSL,78.03,2,Mailed check,0,0,0
+C102842,1,Month-to-month,DSL,60.02,0,Card (auto),0,0,0
+C102843,19,Month-to-month,DSL,68.06,1,Bank transfer (auto),0,0,1
+C102844,72,Two year,DSL,37.81,0,Mailed check,1,0,0
+C102845,71,Two year,None,34.1,1,Bank transfer (auto),1,0,0
+C102846,19,Month-to-month,Fiber,81.39,2,Mailed check,0,0,0
+C102847,63,Two year,None,40.49,1,Electronic check,1,0,0
+C102848,17,Month-to-month,DSL,47.05,0,Electronic check,0,0,0
+C102849,18,Month-to-month,DSL,55.9,0,Card (auto),1,1,0
+C102850,4,Month-to-month,None,18.0,2,Card (auto),0,0,1
+C102851,17,Month-to-month,Fiber,88.46,2,Electronic check,1,0,1
+C102852,1,Month-to-month,Fiber,92.78,3,Electronic check,0,0,1
+C102853,1,Month-to-month,DSL,66.16,2,Bank transfer (auto),1,0,1
+C102854,1,Month-to-month,DSL,53.91,0,Electronic check,1,0,0
+C102855,9,Two year,Fiber,90.67,1,Mailed check,1,1,0
+C102856,72,Two year,DSL,59.86,1,Card (auto),1,0,0
+C102857,32,Month-to-month,None,18.0,0,Bank transfer (auto),1,0,0
+C102858,14,Month-to-month,None,26.37,3,Mailed check,1,0,0
+C102859,27,One year,None,24.36,1,Card (auto),0,0,0
+C102860,34,One year,Fiber,88.76,5,Bank transfer (auto),0,0,1
+C102861,7,Month-to-month,Fiber,88.74,2,Electronic check,1,0,1
+C102862,22,Month-to-month,Fiber,88.73,3,Mailed check,0,0,1
+C102863,49,One year,DSL,70.94,0,Electronic check,1,1,1
+C102864,24,Month-to-month,None,18.0,1,Card (auto),1,0,0
+C102865,36,One year,DSL,75.49,1,Bank transfer (auto),1,0,0
+C102866,6,Month-to-month,Fiber,102.43,0,Card (auto),1,0,0
+C102867,5,Month-to-month,DSL,64.59,1,Card (auto),0,0,0
+C102868,6,Month-to-month,DSL,67.67,2,Bank transfer (auto),1,0,1
+C102869,33,One year,DSL,70.29,1,Bank transfer (auto),0,0,0
+C102870,72,One year,None,23.61,1,Electronic check,0,0,0
+C102871,20,Two year,None,24.75,3,Electronic check,1,0,0
+C102872,58,Two year,DSL,63.55,0,Bank transfer (auto),0,1,0
+C102873,11,Two year,None,40.88,1,Electronic check,0,1,0
+C102874,1,Month-to-month,Fiber,74.22,0,Bank transfer (auto),0,0,0
+C102875,1,Month-to-month,DSL,50.06,1,Bank transfer (auto),0,0,0
+C102876,11,Two year,Fiber,76.91,2,Electronic check,1,0,1
+C102877,39,Two year,Fiber,97.39,1,Card (auto),0,0,0
+C102878,21,Month-to-month,DSL,53.28,0,Card (auto),1,0,1
+C102879,4,Month-to-month,DSL,49.8,1,Card (auto),1,0,0
+C102880,16,Month-to-month,None,26.55,4,Bank transfer (auto),1,0,1
+C102881,19,Month-to-month,None,18.0,2,Electronic check,1,1,1
+C102882,21,One year,Fiber,70.84,2,Mailed check,1,0,0
+C102883,35,Month-to-month,Fiber,88.56,2,Mailed check,1,0,0
+C102884,12,One year,DSL,63.58,1,Card (auto),0,1,0
+C102885,72,Two year,Fiber,71.61,1,Electronic check,1,0,0
+C102886,11,Month-to-month,None,27.03,1,Card (auto),1,0,0
+C102887,1,Month-to-month,Fiber,88.4,3,Electronic check,1,0,1
+C102888,66,Two year,Fiber,60.84,2,Mailed check,0,1,0
+C102889,4,Month-to-month,Fiber,57.83,2,Electronic check,0,1,1
+C102890,22,Month-to-month,Fiber,84.91,1,Electronic check,1,0,1
+C102891,24,One year,None,18.0,1,Electronic check,1,1,0
+C102892,11,Month-to-month,None,28.8,0,Card (auto),0,0,0
+C102893,1,One year,Fiber,86.59,2,Bank transfer (auto),1,0,0
+C102894,28,Two year,Fiber,78.35,1,Bank transfer (auto),1,0,0
+C102895,18,One year,Fiber,72.43,0,Electronic check,1,0,1
+C102896,43,One year,None,36.18,1,Electronic check,1,1,0
+C102897,46,One year,Fiber,96.96,2,Electronic check,1,0,1
+C102898,3,Month-to-month,DSL,40.26,2,Bank transfer (auto),1,0,1
+C102899,28,One year,Fiber,84.47,2,Bank transfer (auto),1,0,0
+C102900,4,Month-to-month,Fiber,93.05,4,Electronic check,1,0,1
+C102901,3,Month-to-month,None,32.19,1,Card (auto),1,0,0
+C102902,2,Month-to-month,Fiber,72.49,3,Card (auto),1,0,1
+C102903,25,Month-to-month,None,18.0,1,Electronic check,1,0,1
+C102904,72,Two year,Fiber,58.27,3,Bank transfer (auto),1,0,0
+C102905,9,Month-to-month,None,26.15,1,Bank transfer (auto),0,0,1
+C102906,4,One year,DSL,42.84,2,Bank transfer (auto),1,0,1
+C102907,37,Month-to-month,None,30.88,2,Mailed check,1,0,0
+C102908,13,Month-to-month,DSL,60.93,1,Electronic check,1,0,1
+C102909,23,Two year,None,24.16,1,Card (auto),1,0,0
+C102910,20,One year,DSL,57.92,0,Card (auto),0,0,0
+C102911,22,Month-to-month,Fiber,94.6,0,Bank transfer (auto),1,1,1
+C102912,38,Two year,Fiber,77.09,4,Card (auto),1,0,0
+C102913,3,Month-to-month,Fiber,103.6,3,Bank transfer (auto),1,0,1
+C102914,25,Two year,None,32.37,1,Electronic check,1,0,0
+C102915,5,Month-to-month,None,18.0,3,Card (auto),1,0,1
+C102916,7,Two year,Fiber,66.77,3,Bank transfer (auto),0,0,1
+C102917,29,One year,Fiber,91.02,1,Electronic check,1,0,1
+C102918,72,One year,Fiber,84.77,3,Bank transfer (auto),0,0,0
+C102919,11,Month-to-month,Fiber,57.4,1,Electronic check,0,1,0
+C102920,9,Two year,Fiber,83.85,2,Bank transfer (auto),0,1,0
+C102921,59,Two year,None,46.85,0,Bank transfer (auto),0,0,0
+C102922,2,Month-to-month,None,28.93,4,Bank transfer (auto),1,0,1
+C102923,7,Month-to-month,None,18.0,1,Mailed check,1,0,0
+C102924,22,Month-to-month,Fiber,90.03,2,Mailed check,0,0,1
+C102925,19,Month-to-month,None,36.76,2,Electronic check,1,0,0
+C102926,6,Month-to-month,None,18.0,0,Electronic check,1,0,1
+C102927,17,Month-to-month,DSL,61.16,0,Electronic check,1,1,0
+C102928,24,One year,Fiber,61.2,3,Electronic check,0,0,0
+C102929,34,One year,Fiber,102.7,4,Bank transfer (auto),1,0,1
+C102930,2,Two year,DSL,58.5,2,Electronic check,0,0,0
+C102931,5,Month-to-month,None,18.0,0,Electronic check,1,0,0
+C102932,4,Month-to-month,DSL,48.24,0,Mailed check,1,0,1
+C102933,15,Month-to-month,Fiber,72.26,2,Bank transfer (auto),0,0,0
+C102934,1,One year,Fiber,65.28,1,Mailed check,1,1,1
+C102935,18,Month-to-month,Fiber,94.56,0,Electronic check,0,0,1
+C102936,14,Month-to-month,Fiber,88.34,2,Card (auto),1,0,0
+C102937,9,Month-to-month,DSL,59.41,0,Bank transfer (auto),1,0,1
+C102938,65,One year,DSL,66.9,0,Mailed check,1,0,0
+C102939,28,Two year,Fiber,69.97,2,Card (auto),0,0,1
+C102940,2,Month-to-month,Fiber,73.29,2,Electronic check,1,0,1
+C102941,10,Month-to-month,DSL,66.51,1,Mailed check,1,0,1
+C102942,15,One year,Fiber,88.06,4,Electronic check,1,1,1
+C102943,65,Two year,DSL,57.97,0,Electronic check,1,0,0
+C102944,6,Month-to-month,DSL,52.12,1,Mailed check,0,0,1
+C102945,16,Month-to-month,None,28.05,0,Card (auto),0,0,0
+C102946,51,One year,Fiber,70.93,3,Bank transfer (auto),0,1,0
+C102947,43,One year,None,18.0,0,Mailed check,0,0,0
+C102948,72,Month-to-month,None,18.0,2,Mailed check,1,0,1
+C102949,15,Two year,DSL,61.43,1,Card (auto),0,0,0
+C102950,72,One year,Fiber,96.18,0,Bank transfer (auto),1,0,0
+C102951,5,One year,Fiber,75.14,2,Electronic check,1,0,0
+C102952,4,One year,DSL,66.41,0,Card (auto),1,0,1
+C102953,4,Month-to-month,Fiber,80.91,0,Card (auto),0,1,1
+C102954,30,Two year,Fiber,70.5,3,Card (auto),1,0,0
+C102955,61,Two year,Fiber,91.27,1,Card (auto),1,0,0
+C102956,5,Month-to-month,DSL,50.88,0,Card (auto),0,0,1
+C102957,28,One year,DSL,50.13,2,Bank transfer (auto),1,0,0
+C102958,71,One year,DSL,54.74,0,Mailed check,1,0,0
+C102959,10,Month-to-month,None,20.2,0,Card (auto),0,0,1
+C102960,14,One year,DSL,37.53,0,Electronic check,1,0,0
+C102961,11,Month-to-month,Fiber,70.37,2,Electronic check,0,0,0
+C102962,22,Month-to-month,Fiber,69.08,1,Mailed check,0,0,1
+C102963,5,Month-to-month,DSL,57.37,1,Card (auto),0,0,1
+C102964,6,One year,Fiber,87.94,1,Electronic check,1,0,0
+C102965,16,Month-to-month,Fiber,97.61,2,Card (auto),0,0,0
+C102966,32,Month-to-month,Fiber,84.94,4,Card (auto),1,1,1
+C102967,6,Month-to-month,Fiber,62.78,2,Electronic check,1,0,0
+C102968,28,Month-to-month,DSL,39.76,0,Mailed check,1,0,1
+C102969,14,Month-to-month,None,23.61,1,Mailed check,0,1,0
+C102970,8,One year,DSL,71.18,3,Mailed check,1,0,1
+C102971,6,Two year,DSL,46.99,0,Bank transfer (auto),0,0,0
+C102972,12,Two year,Fiber,81.64,1,Electronic check,1,0,0
+C102973,31,Two year,Fiber,72.8,0,Mailed check,1,0,0
+C102974,13,Month-to-month,None,29.1,3,Electronic check,1,0,0
+C102975,14,One year,None,20.29,3,Card (auto),0,0,0
+C102976,36,One year,Fiber,88.19,1,Card (auto),1,0,0
+C102977,12,Month-to-month,None,24.28,0,Electronic check,1,1,1
+C102978,9,Month-to-month,Fiber,89.69,2,Bank transfer (auto),1,0,1
+C102979,26,Month-to-month,None,18.0,0,Mailed check,1,0,0
+C102980,72,One year,Fiber,87.06,1,Electronic check,1,0,0
+C102981,9,One year,DSL,57.87,0,Electronic check,0,1,0
+C102982,6,Month-to-month,None,30.78,1,Bank transfer (auto),1,0,0
+C102983,10,Month-to-month,Fiber,77.01,2,Electronic check,1,0,1
+C102984,72,One year,Fiber,88.19,2,Electronic check,1,0,0
+C102985,71,Two year,DSL,60.0,2,Bank transfer (auto),1,0,0
+C102986,18,Month-to-month,Fiber,79.23,2,Bank transfer (auto),1,0,1
+C102987,44,One year,None,35.78,1,Electronic check,0,0,0
+C102988,26,Month-to-month,Fiber,73.15,4,Electronic check,0,0,1
+C102989,3,Month-to-month,Fiber,100.12,3,Card (auto),1,0,0
+C102990,55,Month-to-month,None,18.0,2,Card (auto),0,0,0
+C102991,2,Month-to-month,DSL,56.88,1,Card (auto),0,1,1
+C102992,8,One year,DSL,64.74,1,Bank transfer (auto),0,0,0
+C102993,24,Month-to-month,DSL,52.86,1,Mailed check,0,0,0
+C102994,10,Month-to-month,None,32.42,1,Mailed check,0,0,1
+C102995,36,One year,Fiber,75.46,3,Bank transfer (auto),0,0,1
+C102996,17,Two year,Fiber,89.79,3,Mailed check,0,0,1
+C102997,11,One year,None,36.12,0,Card (auto),0,0,0
+C102998,3,Month-to-month,DSL,39.13,1,Bank transfer (auto),1,0,0
+C102999,7,Two year,Fiber,59.77,4,Mailed check,0,0,1

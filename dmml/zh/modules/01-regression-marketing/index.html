@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模块 1：线性回归与营销决策</title>
+<link rel="stylesheet" href="../../../assets/css/style.css">
+</head>
+<body data-root="../../../" data-lang="zh">
+<div class="module-head wrap">
+  <div class="eyebrow muted">模块 1 · 监督学习：回归 · 约 3 小时</div>
+  <h1>线性回归与营销决策</h1>
+  <p class="muted">学完本模块，你将能够拟合线性回归模型，用商业语言解释系数的含义，在新数据上检验模型，并用模型比较不同的预算方案。</p>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#learn">1 · 学习</a><a href="#case">2 · 案例</a><a href="#data">3 · 数据</a><a href="#lab-section">4 · 实验</a><a href="#practice">5 · 练习</a><a href="#materials">6 · 资料</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="learn">
+  <h2>1 · 学习：什么是线性回归？</h2>
+  <p>回归是一种<strong>监督学习</strong>方法：我们向计算机展示过去的样本，其中输入（这里是广告投入、价格和促销）和结果（销售额）都是已知的，计算机从中学习一条由输入预测结果的规则。当结果是数值时，这类任务称为<em>回归</em>。</p>
+  <p>线性回归假设结果是各个输入的加权和：</p>
+  <div class="formula">销售额 = b<sub>0</sub> + b<sub>1</sub>·电视 + b<sub>2</sub>·社交 + b<sub>3</sub>·搜索 + … + 误差</div>
+  <p>模型选择使预测销售额与实际销售额之间误差平方和最小的权重 b（即<strong>系数</strong>），这就是“普通最小二乘法”。每个系数表示：在其他输入保持不变时，该输入增加一个单位，结果会变化多少。</p>
+
+  <h3>动手试试：手动拟合一条直线</h3>
+  <p>每个点代表北部地区的一周。拖动滑块，画出一条用搜索广告投入预测销售额的最佳直线，目标是让平均误差最小。然后点击<em>最佳拟合</em>，看看最小二乘法会选择哪条线。</p>
+  <div class="two-col">
+    <canvas id="fit-canvas" width="520" height="340" style="width:100%;border:1px solid var(--line);border-radius:8px;background:#fff" aria-label="销售额与搜索广告投入的散点图及可调直线"></canvas>
+    <div>
+      <label>截距 b<sub>0</sub>：<strong id="b0-val"></strong><br><input id="b0" type="range" min="300" max="700" step="1" style="width:100%"></label>
+      <label>斜率 b<sub>1</sub>（每千美元搜索投入带来的销售额）：<strong id="b1-val"></strong><br><input id="b1" type="range" min="-5" max="15" step="0.1" style="width:100%"></label>
+      <p>平均绝对误差：<strong id="mae-val"></strong> 千美元/周</p>
+      <button class="btn" id="best-fit">最佳拟合</button>
+      <div class="callout small">只用一个输入时，直线忽略了其他所有因素（电视、促销、节假日），所以误差仍然较大。在实验中，多元回归会同时使用所有输入。</div>
+    </div>
+  </div>
+  <h3>核心概念</h3>
+  <div class="grid">
+    <div class="card"><h3>训练集 / 测试集</h3><p>用过去的数据拟合模型，再用模型从未见过的数据检验。只在训练数据上拟合得好，可能意味着<em>过拟合</em>。</p></div>
+    <div class="card"><h3>R² 与 MAE</h3><p>R² 是模型解释的销售额变异比例（1 表示完美）。MAE 是平均误差，以美元计。</p></div>
+    <div class="card"><h3>相关 ≠ 因果</h3><p>系数反映的是历史数据中的关联。基于系数做预算决策，前提是过去的规律依然成立。</p></div>
+  </div>
+</section>
+
+<section class="block" id="case">
+  <h2>2 · 案例：BrightMart 的营销预算</h2>
+  <div class="two-col">
+    <div>
+      <p>BrightMart 是一家中型家居零售商，在四个地区设有门店。营销团队每周在三个渠道上投入约 <strong>9 万美元</strong>：电视、社交媒体和付费搜索。首席财务官已经冻结了下季度的总预算，所以任何提升都只能来自<strong>在渠道之间调配资金</strong>。</p>
+      <p>CMO 向分析团队提出：<em>“每个渠道每多投入 1 千美元，每周销售额能增加多少？如果每周从电视转移 1 万美元到搜索广告，会怎样？”</em></p>
+    </div>
+    <div>
+      <h3>利益相关方</h3>
+      <ul>
+        <li><strong>CMO：</strong>需要清晰的预算建议。</li>
+        <li><strong>电视广告代理商：</strong>会反对削减预算，需要证据。</li>
+        <li><strong>区域经理：</strong>各地区销售不同，一个方案能适用所有地区吗？</li>
+      </ul>
+      <h3>思考问题</h3>
+      <ul>
+        <li>必须控制哪些其他因素（价格、促销、节假日）？</li>
+        <li>预测超出历史投入范围的情况时，我们应有多大把握？</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data">
+  <h2>3 · 数据：<code>marketing_spend.csv</code></h2>
+  <p>156 周 × 4 个地区 = 624 行，时间为 2023 年 1 月至 2025 年 12 月。模拟数据，按真实营销组合数据的特点生成。</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>列名</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>week_start</td><td>日期</td><td>该周的星期一</td></tr>
+      <tr><td>region</td><td>类别</td><td>North（北）、South（南）、East（东）或 West（西）</td></tr>
+      <tr><td>tv_spend_k</td><td>数值</td><td>当周电视广告投入，千美元</td></tr>
+      <tr><td>social_spend_k</td><td>数值</td><td>社交媒体广告投入，千美元</td></tr>
+      <tr><td>search_spend_k</td><td>数值</td><td>付费搜索广告投入，千美元</td></tr>
+      <tr><td>price_index</td><td>数值</td><td>相对正常水平的平均售价（1.00 = 正常，0.95 = 九五折）</td></tr>
+      <tr><td>promo_week</td><td>0/1</td><td>当周有店内促销则为 1</td></tr>
+      <tr><td>holiday_week</td><td>0/1</td><td>11 月下旬和 12 月节假日季为 1</td></tr>
+      <tr><td>sales_k</td><td>数值</td><td><strong>目标变量：</strong>每周销售收入，千美元</td></tr>
+    </tbody>
+  </table></div>
+  <h3>数据预览</h3>
+  <div class="data-preview" data-file="marketing_spend.csv" data-rows="8"></div>
+</section>
+
+<section class="block" id="lab-section">
+  <h2>4 · 实验：运行分析</h2>
+  <p>下面的代码使用真正的 Python <strong>在你的浏览器中运行</strong>，无需安装。修改任意代码单元后再次运行，看看结果有什么变化。图表中的文字保持英文，因为浏览器版 Python 没有中文字体。</p>
+  <div class="lab-toolbar">
+    <button class="btn" id="run-all">▶ 运行全部代码</button>
+    <button class="btn ghost" id="restart">重启 Python</button>
+    <span id="py-status" data-state="idle">运行第一个代码单元时启动 Python</span>
+  </div>
+  <div id="lab"></div>
+</section>
+
+<section class="block" id="practice">
+  <h2>5 · 练习</h2>
+  <ol>
+    <li><strong>去掉一个变量。</strong>从 <code>features</code> 中删除 <code>price_index</code>。测试集 R² 和各渠道系数如何变化？为什么遗漏价格会使结果产生偏差？</li>
+    <li><strong>加入趋势。</strong>销售额随时间缓慢增长，但模型中没有时间变量。用 <code>df["week_number"] = df.groupby("region").cumcount()</code> 添加周序号，把它加入 <code>features</code>，比较测试集 MAE。</li>
+    <li><strong>分地区方案。</strong>只用西部地区数据单独拟合一个模型。最佳渠道还是同一个吗？</li>
+    <li><strong>给 CMO 写建议。</strong>用不超过五句话，提出下季度每周 9 万美元的分配方案，并指出本分析的一个局限。</li>
+  </ol>
+  <div class="callout"><strong>讨论：</strong>模型显示搜索广告每千美元的回报最高。你会把全部预算都投到搜索上吗？对于超出数据范围的投入水平，模型有什么是不知道的？</div>
+</section>
+
+<section class="block" id="materials">
+  <h2>6 · 离线练习资料</h2>
+  <ul class="dl-list">
+    <li><span class="ext zip">ZIP</span><a href="../../../downloads/zh/01-regression-marketing.zip" download>模块 1 全部资料</a><span class="muted small">笔记本 + 数据 + 课件</span></li>
+    <li><span class="ext ipynb">IPYNB</span><a href="../../../downloads/zh/01-regression-marketing/01-regression-marketing.ipynb" download>实验笔记本（中文）</a></li>
+    <li><span class="ext csv">CSV</span><a href="../../../downloads/zh/01-regression-marketing/marketing_spend.csv" download>marketing_spend.csv</a></li>
+    <li><span class="ext pptx">PPTX</span><a href="../../../downloads/zh/01-regression-marketing/01-regression-marketing-slides.pptx" download>课件（中文）</a></li>
+  </ul>
+  <p class="small muted">第一次使用 Jupyter？请看<a href="../../setup.html">离线练习指南</a>。<a href="../02-classification-churn/index.html">模块 2 · 分类模型与客户流失 →</a></p>
+</section>
+</main>
+<script src="../../../assets/js/data/marketing_spend.js"></script>
+<script src="../../../modules/01-regression-marketing/cells.zh.js"></script>
+<script src="../../../assets/js/site.js"></script>
+<script src="../../../assets/js/runner.js"></script>
+<script>
+// "Fit a line by hand" widget: North region, sales vs search spend.
+(function () {
+  const rows = window.COURSE_DATA["marketing_spend.csv"].trim().split("\n").slice(1).map((r) => r.split(","))
+    .filter((r) => r[1] === "North").map((r) => ({ x: +r[4], y: +r[8] }));
+  const n = rows.length, mx = rows.reduce((s, p) => s + p.x, 0) / n, my = rows.reduce((s, p) => s + p.y, 0) / n;
+  const slope = rows.reduce((s, p) => s + (p.x - mx) * (p.y - my), 0) / rows.reduce((s, p) => s + (p.x - mx) ** 2, 0);
+  const best = { b0: my - slope * mx, b1: slope };
+  const cv = document.getElementById("fit-canvas"), ctx = cv.getContext("2d");
+  const b0 = document.getElementById("b0"), b1 = document.getElementById("b1");
+  const X0 = 0, X1 = 36, Y0 = Math.min(...rows.map((p) => p.y)) - 20, Y1 = Math.max(...rows.map((p) => p.y)) + 20;
+  const pad = 44, W = cv.width, H = cv.height;
+  const px = (x) => pad + (x - X0) / (X1 - X0) * (W - pad - 12), py = (y) => H - pad - (y - Y0) / (Y1 - Y0) * (H - pad - 12);
+  function draw() {
+    const a = +b0.value, b = +b1.value;
+    ctx.clearRect(0, 0, W, H);
+    ctx.strokeStyle = "#c9ced8"; ctx.fillStyle = "#5b6475"; ctx.font = "12px Segoe UI, sans-serif";
+    ctx.beginPath(); ctx.moveTo(pad, 12); ctx.lineTo(pad, H - pad); ctx.lineTo(W - 12, H - pad); ctx.stroke();
+    ctx.fillText("搜索广告投入（千美元/周）", W / 2 - 60, H - 10);
+    ctx.save(); ctx.translate(14, H / 2 + 40); ctx.rotate(-Math.PI / 2); ctx.fillText("销售额（千美元/周）", 0, 0); ctx.restore();
+    for (let t = 0; t <= X1; t += 5) ctx.fillText(t, px(t) - 6, H - pad + 16);
+    for (let t = Math.ceil(Y0 / 100) * 100; t <= Y1; t += 100) ctx.fillText(t, 8, py(t) + 4);
+    let err = 0;
+    ctx.fillStyle = "rgba(31,58,95,0.55)";
+    for (const p of rows) { err += Math.abs(p.y - (a + b * p.x)); ctx.beginPath(); ctx.arc(px(p.x), py(p.y), 3, 0, 7); ctx.fill(); }
+    ctx.strokeStyle = "#0f766e"; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(px(X0), py(a + b * X0)); ctx.lineTo(px(X1), py(a + b * X1)); ctx.stroke(); ctx.lineWidth = 1;
+    document.getElementById("b0-val").textContent = a.toFixed(0);
+    document.getElementById("b1-val").textContent = b.toFixed(1);
+    document.getElementById("mae-val").textContent = (err / n).toFixed(1);
+  }
+  b0.value = 600; b1.value = 0;
+  b0.addEventListener("input", draw); b1.addEventListener("input", draw);
+  document.getElementById("best-fit").addEventListener("click", () => { b0.value = best.b0.toFixed(0); b1.value = best.b1.toFixed(1); draw(); });
+  draw();
+})();
+</script>
+</body>
+</html>

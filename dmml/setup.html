@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline setup · Data Mining and Machine Learning</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="">
+<main class="wrap">
+  <h1>Practice offline</h1>
+  <p class="muted">The website runs code in your browser, but for assignments and longer projects you should work in Jupyter on your own computer, where your work is saved.</p>
+
+  <section class="block">
+    <h2>Option A: Anaconda (recommended for beginners)</h2>
+    <ol class="steps">
+      <li>Download and install <a href="https://www.anaconda.com/download" target="_blank" rel="noopener">Anaconda Distribution</a> (free). It includes Python, Jupyter, pandas, scikit-learn and matplotlib.</li>
+      <li>Download a module bundle from <a href="downloads.html">Downloads</a> and unzip it. Keep the <code>.ipynb</code> notebook and the <code>.csv</code> file in the same folder.</li>
+      <li>Open <strong>Anaconda Navigator</strong> and launch <strong>JupyterLab</strong>, then browse to the unzipped folder and open the notebook.</li>
+      <li>Run each cell with <code>Shift+Enter</code>, from top to bottom.</li>
+    </ol>
+  </section>
+
+  <section class="block">
+    <h2>Option B: Python + pip</h2>
+    <p>If you already have Python 3.10 or newer, unzip <a href="downloads/course-materials.zip">course-materials.zip</a> and run in a terminal:</p>
+    <pre class="formula">cd course-materials
+python -m pip install -r requirements.txt
+jupyter lab</pre>
+  </section>
+
+  <section class="block">
+    <h2>Option C: Google Colab (no install)</h2>
+    <ol class="steps">
+      <li>Go to <a href="https://colab.research.google.com" target="_blank" rel="noopener">colab.research.google.com</a> and choose <em>File → Upload notebook</em>.</li>
+      <li>Click the folder icon on the left and upload the module's <code>.csv</code> file.</li>
+      <li>Run the cells. Note that uploaded files are deleted when the Colab session ends.</li>
+    </ol>
+  </section>
+
+  <section class="block">
+    <h2>Troubleshooting</h2>
+    <ul>
+      <li><strong><code>FileNotFoundError</code> for a .csv file:</strong> the data file is not in the same folder as the notebook.</li>
+      <li><strong><code>ModuleNotFoundError</code>:</strong> install the missing package, e.g. <code>pip install scikit-learn</code>.</li>
+      <li><strong>Website says "Python failed to start":</strong> you need internet access the first time; try another browser or disable strict content blockers.</li>
+    </ul>
+  </section>
+</main>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

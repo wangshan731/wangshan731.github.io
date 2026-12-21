@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Final Group Project: Requirements and Grading Rubric</title><style>body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 64px;line-height:1.6;color:#1d2433;background:#fff}
+h1{color:#1f3a5f;font-size:1.7rem} h2{color:#1f3a5f;border-bottom:1px solid #dfe3ea;padding-bottom:4px;margin-top:2em} h3{color:#1f3a5f}
+table{border-collapse:collapse;width:100%;margin:10px 0 16px;font-size:.95rem} th,td{border:1px solid #dfe3ea;padding:7px 10px;text-align:left;vertical-align:top} th{background:#f3f6fa}
+pre{background:#f3f5f8;padding:14px;border-radius:8px;overflow-x:auto} code{font-family:Consolas,Menlo,monospace}
+@media print{body{max-width:none;padding:0}}</style></head><body><h1>Data Mining and Machine Learning: Final Group Project Requirements and Grading Rubric</h1>
+<h2>1. Project Goals</h2>
+<p>Working in groups, students take a meaningful machine learning problem through the complete process: framing the question, understanding the data, building, training and evaluating models, interpreting the results and writing the project report.</p>
+<p>The project should demonstrate the core skills of this course: defining the problem clearly, choosing suitable machine learning methods, carrying out the analysis in Python, and explaining and communicating the results effectively.</p>
+<h2>2. Forming Teams</h2>
+<ul>
+<li>Each group normally has 4–5 students and submits one set of project materials. Instructors may adjust group sizes to fit their class, but no group may have more than 5 members.</li>
+<li>The first page of the report must list the project title, group number, and the names and student IDs of all members.</li>
+<li>A separate "contribution statement" file must be submitted, listing each member's specific work and share of the contribution. The shares must add up to 100%.</li>
+<li>Without a contribution statement the submission is normally considered incomplete; if contributions cannot be verified otherwise, all members are assumed to have contributed equally.</li>
+</ul>
+<h2>3. Choosing the Question and Data</h2>
+<ul>
+<li>Based on its data, each group should pose 1–3 clear, specific and answerable research questions.</li>
+<li>The questions should be clearly connected to the data, the machine learning methods and a real business, management or social context.</li>
+<li>Groups may use data provided by the course or data they obtain themselves.</li>
+<li>If you obtain your own data, you must describe its source, how it was obtained, the time span, main fields and sample size, and make sure its use is legal, compliant and ethical.</li>
+<li>If the data involves personal information, sensitive information, trade secrets or non-public data, anonymise it as needed and explain how in the report.</li>
+<li>Projects that merely copy an online tutorial, only rename variables or lack an independent research question will not be accepted.</li>
+</ul>
+<h2>4. Technical Requirements</h2>
+<ul>
+<li>Each group must build at least one machine learning model. A single model, several models or a combined model are all acceptable.</li>
+<li>The project should include the necessary data preprocessing, feature engineering, model training, model evaluation and interpretation of results.</li>
+<li>Explain the evaluation design. For supervised learning, explain how the data is split into training, validation and test sets, or the alternative used, such as cross-validation. For unsupervised learning, explain how clustering or dimensionality-reduction results are evaluated and on what basis they are interpreted.</li>
+<li>Choose metrics that fit the task. For example, RMSE, MAE, R² or another suitable metric for regression; accuracy, precision, recall, F1, ROC/AUC or another suitable metric for classification; silhouette score, within-cluster variation and business interpretation for clustering.</li>
+<li>Provide at least one baseline or comparison, such as a simple model, a model with only the main variables, different parameter settings, a comparison of algorithms, or a sensible business or common-sense baseline.</li>
+<li>If you tune hyperparameters, state the search range, the selection criterion and the final values.</li>
+<li>Code should be clearly structured, include the necessary comments and support the main results in the report.</li>
+<li>Using a complex model does not automatically earn a high mark. Grading values how well the research question, data, methods and interpretation fit together.</li>
+</ul>
+<h2>5. Project Report Requirements</h2>
+<p>The report should be complete and clearly written. We suggest the following sections:</p>
+<ol>
+<li><strong>Title and group information:</strong> project title, group number, member names and student IDs.</li>
+<li><strong>Abstract:</strong> a brief summary of the research question, data, methods and main findings.</li>
+<li><strong>Problem description:</strong> the research question, why it was chosen, its real-world context and expected value.</li>
+<li><strong>Dataset description:</strong> data source, sample size, meaning of the fields, data structure, and missing values and outliers.</li>
+<li><strong>Data source and ethics statement:</strong> whether the data is legal and compliant, whether it involves privacy or sensitive information, and how this was handled.</li>
+<li><strong>Data preprocessing and feature engineering:</strong> cleaning, transformation, encoding, standardisation, feature construction and other steps.</li>
+<li><strong>Model choice and methods:</strong> why these models were chosen; if several models are used, the logic of comparing or combining them.</li>
+<li><strong>Model training and evaluation:</strong> data split, training process, tuning process, evaluation metrics and main results.</li>
+<li><strong>Interpretation and discussion:</strong> explain the model results in light of the research question, with key findings, charts or insights.</li>
+<li><strong>Limitations and future improvements:</strong> shortcomings in the data, methods, evaluation or interpretation.</li>
+<li><strong>Contribution statement:</strong> each member's specific contribution and share.</li>
+<li><strong>AI tool statement:</strong> if you used DeepSeek, Qwen, Copilot, Tongyi Lingma or any other AI tool to help with writing, code, translation, figures, debugging or other work, give the tool's name, purpose and scope of use in <code>appendix/</code> (the AI tool statement; see the folder structure below), and write "see appendix" at the end of the report. This project does not forbid AI tools, but the group is responsible for the correctness, originality and completeness of everything it submits.</li>
+<li><strong>References:</strong> cite any literature, data sources, web material, code libraries or open-source projects properly.</li>
+</ol>
+<h2>6. What to Submit</h2>
+<p>Package all materials into one <code>.zip</code> file named:</p>
+<p><code>GroupNumber_ProjectShortName.zip</code></p>
+<p>Use the following structure inside the archive (it must open correctly after unzipping):</p>
+<pre><code>GroupName_ProjectShortName/
+  report/
+    project_report.pdf
+  code/
+    main.ipynb or main.py
+    other code files
+  data/
+    data files (if they can be submitted)
+  data_access/
+    data_access (instructions, if the data is too large to submit)
+    data_dictionary.csv or data_dictionary.md
+  outputs/
+    main result tables, figures, screenshots of runs or logs
+  environment/
+    requirements.txt or environment.yml
+    commands_to_build_env (commands to set up the environment)
+  contribution_statement
+  slides/
+    presentation slides, converted to PDF (to avoid software version problems,
+    do not submit only the PPTX source file)
+  appendix/
+    AI tool statement
+    other supplementary material (optional)
+</code></pre>
+<h2>7. Presentation, Consultation and Deadlines</h2>
+<ul>
+<li>By 21 June 2026, each group must meet the instructor at least once, online or in person, to discuss progress and questions.</li>
+<li>Class presentations take place in week 17. Every member should normally take part in the presentation or the Q&amp;A.</li>
+<li>The presentation should cover the research question, data source, approach, current results, main findings and next steps.</li>
+<li>The final deadline is Sunday of week 19, 12 July 2026, at 23:59.</li>
+<li>Follow the submission method announced by the instructor and teaching assistants. The electronic materials must be submitted in full.</li>
+</ul>
+<h2>8. Non-compliant or Missing Materials</h2>
+<ul>
+<li>Without a project report, the report-quality score will suffer severely, and other criteria may receive no marks for lack of evidence.</li>
+<li>Without code or a data description, the method-quality score is normally capped at half of its points, unless the report explains this fully and the instructor accepts it.</li>
+<li>Missing environment or run instructions lose marks under method quality or report quality.</li>
+<li>A missing data source, ethics statement or contribution statement loses marks under report quality; in serious cases the statement must be resubmitted.</li>
+<li>Confusing file names, an unidentifiable final version, empty files or irrelevant files lose marks under the relevant criterion.</li>
+<li>Code whose data paths don't match, code that doesn't run, or results that can't be reproduced lose marks under method quality.</li>
+<li>Late submissions are normally not accepted. If you need an extension for special reasons, contact the instructor before the deadline and get confirmation. Plagiarism, fabricated data or results, and failure to disclose significant outside help are handled under the university's regulations.</li>
+</ul>
+<h2>9. Grading Rubric</h2>
+<p>Grading uses the five categories below, for a total of 100 points, based on verifiable evidence in the presentation and the final submission. Complex models do not automatically score highly; the focus is on how well the research question, data, methods, interpretation of results and the report fit together.</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Points</th>
+<th>What is assessed</th>
+<th>Main evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Presentation</td>
+<td>10</td>
+<td>Logic of the presentation, clarity of content, communication of results, team participation, Q&amp;A</td>
+<td>Class presentation, presentation PDF, live Q&amp;A</td>
+</tr>
+<tr>
+<td>Innovation / quality of the research question</td>
+<td>20</td>
+<td>Clarity, relevance, non-triviality, fit with the data, practical value</td>
+<td>Problem description, background, data description and abstract in the report</td>
+</tr>
+<tr>
+<td>Method quality</td>
+<td>40</td>
+<td>Data processing, model choice, training and evaluation, reproducible code, interpretation of results</td>
+<td>Report, code, data description, environment files, output logs</td>
+</tr>
+<tr>
+<td>Report quality</td>
+<td>25</td>
+<td>Complete structure, clear writing, sufficient evidence, well-formatted figures and tables, limitations and ethics</td>
+<td>Project report, appendix, references</td>
+</tr>
+<tr>
+<td>Additional contribution</td>
+<td>5</td>
+<td>Meaningful methodological extensions, management insight, extra robustness analysis, contributions of tools or data</td>
+<td>Report, code, appendix, result files</td>
+</tr>
+</tbody>
+</table>
+<h3>9.1 Presentation: 10 points</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Points</th>
+<th>Basis for grading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Research question and motivation clearly stated</td>
+<td>2</td>
+<td>Clearly explains what problem is being solved and why it matters</td>
+</tr>
+<tr>
+<td>Data, methods and results clearly explained</td>
+<td>3</td>
+<td>Explains the data source, main methods, evaluation metrics and key results</td>
+</tr>
+<tr>
+<td>Interpretation and business or management implications</td>
+<td>2</td>
+<td>Goes beyond reporting metrics to explain what the results mean</td>
+</tr>
+<tr>
+<td>Organisation, timing and visual communication</td>
+<td>1.5</td>
+<td>Clear structure, readable charts, sensible timing</td>
+</tr>
+<tr>
+<td>Team participation and Q&amp;A</td>
+<td>1.5</td>
+<td>Members take part in the presentation or Q&amp;A and can answer basic questions</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Common deductions:</strong> no clear question at the start; unclear explanation of data and methods; reporting metrics without interpreting them; slides with too much or too little content; charts without titles or hard to understand; poor timing; members clearly unfamiliar with the project; members not taking part in the presentation or Q&amp;A.</p>
+<h3>9.2 Innovation / Quality of the Research Question: 20 points</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Points</th>
+<th>Basis for grading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Question is clear, specific and answerable</td>
+<td>5</td>
+<td>The report states an explicit question, not a vague topic</td>
+</tr>
+<tr>
+<td>Question fits the data</td>
+<td>5</td>
+<td>The fields, sample and label or target variable can support the question</td>
+</tr>
+<tr>
+<td>Question is relevant to the course and a real context</td>
+<td>5</td>
+<td>Clearly connected to a machine learning task and a business, management or social setting</td>
+</tr>
+<tr>
+<td>Non-triviality and value</td>
+<td>5</td>
+<td>Not a copy of a tutorial; offers analytical, comparative or explanatory value</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Common deductions:</strong> many questions with no main thread; saying "prediction/classification/clustering" without naming the real problem; data that cannot support the question; questions that are too simple or too vague; "innovation" that consists only of naming complex models rather than appearing in the question, data, methods or interpretation.</p>
+<h3>9.3 Method Quality: 40 points</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Points</th>
+<th>Basis for grading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data processing and feature engineering</td>
+<td>7</td>
+<td>Explains the handling of missing values, outliers, encoding, standardisation, feature construction and so on</td>
+</tr>
+<tr>
+<td>Model choice and rationale</td>
+<td>7</td>
+<td>Explains why the model was chosen and that it matches the type of problem</td>
+</tr>
+<tr>
+<td>Training, validation and evaluation design</td>
+<td>10</td>
+<td>For supervised tasks, a sound data split or cross-validation with suitable metrics; for unsupervised tasks, a sound basis for evaluating and interpreting results; the necessary baseline or comparison</td>
+</tr>
+<tr>
+<td>Code quality and reproducibility</td>
+<td>8</td>
+<td>Main script or notebook, necessary comments, environment description and run steps; the code supports the main results in the report</td>
+</tr>
+<tr>
+<td>Interpretation, robustness and limitations</td>
+<td>8</td>
+<td>Goes beyond scores to explain the results, errors, limitations and possible improvements</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Common deductions:</strong></p>
+<ul>
+<li>Reporting only training-set performance, with no validation, test or cross-validation.</li>
+<li>No baseline model, comparison or sensible benchmark.</li>
+<li>Reporting only accuracy for a classification task with clearly imbalanced classes.</li>
+<li>Reporting only R² for a regression task without explaining the size or practical meaning of the errors.</li>
+<li>Giving cluster assignments without explaining how the number of clusters was chosen or how the clustering was evaluated.</li>
+<li>Obvious data leakage, for example standardising, selecting features or tuning on the full dataset before splitting into training and test sets.</li>
+<li>Results in the report that don't match the code output.</li>
+<li>Using complex models without a sound explanation, tuning or comparison of results.</li>
+<li>Code without a main entry point, with messy data paths or missing dependency information, so the main results are hard to reproduce.</li>
+</ul>
+<h3>9.4 Report Quality: 25 points</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Points</th>
+<th>Basis for grading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All required sections present</td>
+<td>6</td>
+<td>The report covers the question, data, methods, evaluation, results, limitations, contributions and so on</td>
+</tr>
+<tr>
+<td>Clear structure and writing</td>
+<td>6</td>
+<td>Logical order; readers can follow the main thread of the project</td>
+</tr>
+<tr>
+<td>Results backed by evidence</td>
+<td>6</td>
+<td>Tables, charts, metrics and text match each other</td>
+</tr>
+<tr>
+<td>Data ethics, limitations and discussion</td>
+<td>5</td>
+<td>States the data source, usage rights, privacy and ethics issues, limitations of the study and directions for improvement</td>
+</tr>
+<tr>
+<td>Formatting, citations and language</td>
+<td>2</td>
+<td>Numbered figures and tables, proper citations, clean layout, no serious formatting problems</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Common deductions:</strong> missing data source; no explanation of evaluation metrics; pasting code output without interpretation; figures and tables without titles, numbers or explanations; conclusions that clearly go beyond the evidence from the data and models; no discussion of limitations; scanned PDFs that cannot be read properly; references, data sources or external code not acknowledged.</p>
+<h3>9.5 Additional Contribution: 5 points</h3>
+<p>Additional contribution is not required, but it rewards effort beyond the basic requirements.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Points</th>
+<th>Basis for grading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Meaningful methodological extension or model innovation</td>
+<td>0–2</td>
+<td>Uses methods beyond the basic course requirements that suit the problem, and explains what they add</td>
+</tr>
+<tr>
+<td>In-depth management, business or theoretical interpretation</td>
+<td>0–2</td>
+<td>Results lead to clear management lessons, business insight or practical recommendations</td>
+</tr>
+<tr>
+<td>Extra visualisation, robustness checks or data contribution</td>
+<td>0–1</td>
+<td>Additional data preparation, robustness analysis, excellent visualisation, reusable tools and so on</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Common deductions:</strong> calling basic course models "innovation"; complex models that bring no better explanation or more sensible results; management implications that stay at the level of slogans; additional contributions with no report, code, charts or result files as evidence.</p></body></html>

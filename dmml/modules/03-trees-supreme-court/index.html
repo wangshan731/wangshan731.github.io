@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 3: Decision Trees and Ensembles for Legal Analytics</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../">
+<div class="module-head wrap">
+  <div class="eyebrow muted">Module 3 · Supervised learning: tree-based models · about 3 hours</div>
+  <h1>Decision Trees and Ensembles for Legal Analytics</h1>
+  <p class="muted">By the end you can grow and read a classification tree, tune it with cross-validation, and judge when a random forest or boosting model is worth the loss of interpretability.</p>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#learn">1 · Learn</a><a href="#case">2 · Case</a><a href="#data">3 · Data</a><a href="#lab-section">4 · Lab</a><a href="#practice">5 · Practice</a><a href="#materials">6 · Materials</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="learn">
+  <h2>1 · Learn: classification trees, forests and boosting</h2>
+  <p>A <strong>classification tree</strong> (CART) predicts by asking a short sequence of yes/no questions, for example <em>"Was the lower court's decision liberal?"</em> then <em>"Is the respondent a business?"</em> Each question splits the cases into groups that are more uniform in the outcome. The final groups, called <strong>leaves</strong>, give the prediction, and the share of each outcome in the leaf gives a probability.</p>
+  <p>Trees are popular in business because they read like a <strong>set of rules</strong> a manager can check. Their weakness is that a large tree memorizes the training data. We control size with settings such as <code>max_depth</code>, <code>min_samples_leaf</code> or <code>min_impurity_decrease</code>, and choose them by <strong>cross-validation</strong>.</p>
+  <p><strong>Ensembles</strong> combine many trees. A <strong>random forest</strong> trains hundreds of trees on random samples of cases and features and lets them vote. <strong>Boosting</strong> trains trees one after another, each correcting the previous ones' mistakes. Both usually predict better than a single tree, but you can no longer read the model as a few rules.</p>
+  <h3>Key ideas</h3>
+  <div class="grid">
+    <div class="card"><h3>Impurity</h3><p>A split is good if the groups it creates are purer, measured by Gini impurity. The tree picks the best split at each step.</p></div>
+    <div class="card"><h3>Cross-validation</h3><p>Split the training data into k folds, train on k−1, validate on the rest, and rotate. It picks settings without touching the test set.</p></div>
+    <div class="card"><h3>Interpretability</h3><p>One small tree can be audited by a client or regulator. A forest of 200 trees usually can't, but feature importances help.</p></div>
+  </div>
+</section>
+
+<section class="block" id="case">
+  <h2>2 · Case: forecasting Justice Stevens' votes</h2>
+  <div class="two-col">
+    <div>
+      <p>Law firms, corporate legal departments and litigation funders all want to know how a court will rule before they decide whether to appeal, settle or invest. A famous study pitted a simple tree model against a panel of legal experts in forecasting U.S. Supreme Court decisions, and the model did surprisingly well.</p>
+      <p>You work for a legal-analytics start-up. The client wants a model of Justice John Paul Stevens' votes for 1994 to 2001: given the facts of a case known before the hearing, will he vote to <strong>reverse</strong> or <strong>affirm</strong> the lower court?</p>
+    </div>
+    <div>
+      <h3>Stakeholders</h3>
+      <ul>
+        <li><strong>Litigation partners:</strong> want a forecast and the reasons behind it.</li>
+        <li><strong>Clients:</strong> decide whether to appeal based on the odds.</li>
+        <li><strong>Compliance:</strong> needs to be able to audit how predictions are made.</li>
+      </ul>
+      <h3>Questions to keep in mind</h3>
+      <ul>
+        <li>Is 66% accuracy useful when the baseline is 55%?</li>
+        <li>Would you rather have a slightly more accurate black box, or a rule you can explain?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data">
+  <h2>3 · Data: <code>stevens.csv</code></h2>
+  <p>566 Supreme Court cases decided between the 1994 and 2001 terms, one row per case, with Justice Stevens' vote.</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>Column</th><th>Type</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>Docket</td><td>text</td><td>Case ID (not used as a feature)</td></tr>
+      <tr><td>Term</td><td>year</td><td>Court term in which the case was decided, 1994 to 2001</td></tr>
+      <tr><td>Circuit</td><td>category</td><td>Federal circuit court the case came from (1st to 11th, DC, FED)</td></tr>
+      <tr><td>Issue</td><td>category</td><td>Area of law, e.g. CivilRights, EconomicActivity, CriminalProcedure</td></tr>
+      <tr><td>Petitioner</td><td>category</td><td>Type of party appealing, e.g. BUSINESS, STATE, US, EMPLOYEE</td></tr>
+      <tr><td>Respondent</td><td>category</td><td>Type of party responding (same categories as Petitioner)</td></tr>
+      <tr><td>LowerCourt</td><td>category</td><td>Ideological direction of the lower court's ruling: liberal or conser(vative)</td></tr>
+      <tr><td>Unconst</td><td>0/1</td><td>1 if the petitioner argued that a law or practice is unconstitutional</td></tr>
+      <tr><td>Reverse</td><td>0/1</td><td><strong>Target:</strong> 1 if Justice Stevens voted to reverse the lower court</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted"><strong>Source:</strong> MIT OpenCourseWare, <em>15.071 The Analytics Edge</em> (Bertsimas et al.), licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Derived from the Supreme Court Database.</p>
+  <h3>Preview</h3>
+  <div class="data-preview" data-file="stevens.csv" data-rows="8"></div>
+</section>
+
+<section class="block" id="lab-section">
+  <h2>4 · Lab: trees, forests and boosting</h2>
+  <p>The code below runs <strong>in your browser</strong> using real Python. Edit any cell and run it again to see what changes.</p>
+  <div class="lab-toolbar">
+    <button class="btn" id="run-all">▶ Run all cells</button>
+    <button class="btn ghost" id="restart">Restart Python</button>
+    <span id="py-status" data-state="idle">Python starts when you run your first cell</span>
+  </div>
+  <div id="lab"></div>
+</section>
+
+<section class="block" id="practice">
+  <h2>5 · Practice</h2>
+  <ol>
+    <li><strong>Another tuning knob.</strong> Tune <code>max_depth</code> from 1 to 10 instead of <code>min_impurity_decrease</code>. Do you get the same best tree?</li>
+    <li><strong>How stable is the result?</strong> Re-run the split with <code>random_state</code> 1, 2 and 3. How much does each model's test accuracy move? What does that say about evaluating models on 170 cases?</li>
+    <li><strong>Read the forest.</strong> Which features does the random forest rely on most? Do they agree with the tuned tree?</li>
+    <li><strong>Advise the client.</strong> In five sentences, recommend which model to deploy and explain the trade-off you made.</li>
+  </ol>
+  <div class="callout"><strong>Discussion:</strong> The tuned tree uses a single question. Is that a weakness of the model, or a useful finding about how Justice Stevens votes?</div>
+</section>
+
+<section class="block" id="materials">
+  <h2>6 · Materials for offline practice</h2>
+  <ul class="dl-list">
+    <li><span class="ext zip">ZIP</span><a href="../../downloads/03-trees-supreme-court.zip" download>Everything for Module 3</a><span class="muted small">notebook + data + slides</span></li>
+    <li><span class="ext ipynb">IPYNB</span><a href="../../downloads/03-trees-supreme-court/03-trees-supreme-court.ipynb" download>Lab notebook</a></li>
+    <li><span class="ext csv">CSV</span><a href="../../downloads/03-trees-supreme-court/stevens.csv" download>stevens.csv</a></li>
+    <li><span class="ext pptx">PPTX</span><a href="../../downloads/03-trees-supreme-court/03-trees-supreme-court-slides.pptx" download>Lecture slides</a></li>
+  </ul>
+  <p class="small muted">New to Jupyter? See <a href="../../setup.html">Offline setup</a>. <a href="../02-classification-churn/index.html">← Module 2 · Classification for Customer Churn</a> · <a href="../04-svm-quality-of-care/index.html">Module 4 · Support Vector Machines for Healthcare Quality →</a></p>
+</section>
+</main>
+<script src="../../assets/js/data/stevens.js"></script>
+<script src="cells.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="../../assets/js/runner.js"></script>
+</body>
+</html>

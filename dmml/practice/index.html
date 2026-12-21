@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice of Applied AI in Business · Data Mining and Machine Learning</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../">
+<script src="../practice/config.js"></script><!-- Instructor: set the data link in practice/config.js -->
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Chapter 6 · Company projects</div>
+    <h1>Practice of Applied AI in Business</h1>
+    <p>In the final part of the course, each team chooses one of five real company projects. The data was released by JD.com, NetEase Cloud Music, Intel, Amazon and RRS Logistics for public research challenges such as the M&amp;SOM Data-Driven Research Challenge. Each project asks you to turn a management decision into a machine learning problem, carry out a reproducible analysis and make recommendations a business could act on.</p>
+  </div>
+</div>
+<main class="wrap">
+  <h2>How the projects work</h2>
+  <ol class="pr-steps" style="margin-bottom:28px"><li><strong>Choose a project</strong>Read the five introductions and project guides below, and pick one per team.</li><li><strong>Get the data</strong>Download the project data from the link below. It is for use in this course only.</li><li><strong>Three checkpoints</strong>Sessions 10, 12 and 14 check your data understanding and baseline, improved experiments and draft recommendations.</li><li><strong>Submit and defend</strong>In session 16, submit your reproducible notebook and report and give a 15-minute oral defence.</li></ol>
+
+  <h2>The five projects</h2>
+  <div class="pr-grid">
+    <article class="pr-card">
+      <span><span class="tag">Project 1</span><span class="tag grey">JD.com</span></span>
+      <h3>Promotions and Fulfilment: Demand Response from Click to Order</h3>
+      <p class="muted">Using one month of JD.com transaction data, estimate how much incremental profit each type of promotion really brings, and link SKU-level demand forecasts to how much stock each warehouse should hold.</p>
+      <dl>
+        <dt>Data</dt><dd>March 2018 · 2.5M users · 486,928 orders · 31,868 SKUs</dd>
+        <dt>Methods</dt><dd>Conversion models, panel fixed effects, difference-in-differences or propensity scores, LightGBM forecasting</dd>
+        <dt>Deliver</dt><dd>Elasticity interval table, promotion and replenishment plan, one-page decision memo</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../downloads/ai_ba_practice/project1_en.pdf" download>Project guide (PDF)</a><a class="btn ghost" href="../downloads/zh/ai_ba_practice/project1.pdf" download lang="zh">中文版</a></div>
+    </article>
+    <article class="pr-card">
+      <span><span class="tag">Project 2</span><span class="tag grey">NetEase Cloud Music</span></span>
+      <h3>Two-Sided Optimisation of Exposure and Feedback</h3>
+      <p class="muted">Every one of 57.75 million impressions is logged with its slot position. Separate a good position from good content, then design a traffic policy that balances clicks today with creator supply tomorrow.</p>
+      <dl>
+        <dt>Data</dt><dd>November 2019 · 2.09M users · 252,955 content cards · 90,534 creators</dd>
+        <dt>Methods</dt><dd>Logistic regression and GBDT ranking, NDCG, inverse propensity weighting, uplift and survival models</dd>
+        <dt>Deliver</dt><dd>Position-bias report, strategy comparison table, cold-start quota recommendation</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../downloads/ai_ba_practice/project2_en.pdf" download>Project guide (PDF)</a><a class="btn ghost" href="../downloads/zh/ai_ba_practice/project2.pdf" download lang="zh">中文版</a></div>
+    </article>
+    <article class="pr-card">
+      <span><span class="tag">Project 3</span><span class="tag grey">Intel</span></span>
+      <h3>Diagnosing Forecast Bias and Planning the Generation Mix</h3>
+      <p class="muted">Weekly forecasts for 86 microprocessor SKUs across five distribution centres overshoot demand by more than 200% on average. Find where the bias comes from, correct and reconcile the forecasts, and propose allocation rules.</p>
+      <dl>
+        <dt>Data</dt><dd>187 weeks · 5 distribution centres · 86 SKUs · 26,114 weekly records</dd>
+        <dt>Methods</dt><dd>MPE and WMAPE, bias correction, hierarchical reconciliation, ARIMAX, anomaly detection</dd>
+        <dt>Deliver</dt><dd>Bias decomposition table, cost comparison with sensitivity analysis, policy recommendations</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../downloads/ai_ba_practice/project3_en.pdf" download>Project guide (PDF)</a><a class="btn ghost" href="../downloads/zh/ai_ba_practice/project3.pdf" download lang="zh">中文版</a></div>
+    </article>
+    <article class="pr-card">
+      <span><span class="tag">Project 4</span><span class="tag grey">Amazon</span></span>
+      <h3>Learning from Experienced Drivers: Last-Mile Stop Sequencing</h3>
+      <p class="muted">From 9,184 real delivery routes graded by quality, learn the stop order that experienced drivers choose, keep it feasible under time windows and load limits, and compare it with operations-research heuristics.</p>
+      <dl>
+        <dt>Data</dt><dd>2018 · 5 metro areas · 9,184 routes · about 148 stops per route</dd>
+        <dt>Methods</dt><dd>Routing heuristics, sequence-to-sequence models or learning to rank, adaptive large neighbourhood search</dd>
+        <dt>Deliver</dt><dd>Baseline comparison on held-out cities, feasibility-check module, 600-word argument essay</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../downloads/ai_ba_practice/project4_en.pdf" download>Project guide (PDF)</a><a class="btn ghost" href="../downloads/zh/ai_ba_practice/project4.pdf" download lang="zh">中文版</a></div>
+    </article>
+    <article class="pr-card">
+      <span><span class="tag">Project 5</span><span class="tag grey">RRS Logistics</span></span>
+      <h3>Delivery-and-Installation Time Promises</h3>
+      <p class="muted">72% of appliance orders arrive later than the system estimate, yet only 0.52% miss the appointment agreed with the customer. Rebuild each order's milestones, forecast delivery times by quantile, and set regional promise tiers within service-point capacity.</p>
+      <dl>
+        <dt>Data</dt><dd>Oct 2018 – Sep 2019 · 14.7M orders · 103 warehouses · 6,000+ service points</dd>
+        <dt>Methods</dt><dd>Quantile regression, imbalanced classification (PR-AUC), survival analysis, mixed-integer programming</dd>
+        <dt>Deliver</dt><dd>Promise-tier table by region, service-point bottleneck list, three-way trade-off report</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../downloads/ai_ba_practice/project5_en.pdf" download>Project guide (PDF)</a><a class="btn ghost" href="../downloads/zh/ai_ba_practice/project5.pdf" download lang="zh">中文版</a></div>
+    </article>
+  </div>
+
+  <section class="block" id="data">
+    <h2>Project data</h2>
+    <div class="pr-data" id="pr-data"><span class="placeholder">The data download link will be announced.</span></div>
+    <p class="muted small" style="margin-bottom:0">The data is a teaching subset of public corporate competition data. Use it only for this course; do not share it or upload it to other platforms.</p>
+  </section>
+
+  <section class="block" id="rubric">
+    <h2>Grading rubric</h2>
+    <p>Requirements, submission structure and detailed grading criteria for the final group project.</p>
+    <p style="margin-bottom:0"><a class="btn" href="../downloads/ai_ba_practice/coursework_en.html">View the grading rubric</a> <a class="btn ghost" href="../downloads/zh/ai_ba_practice/coursework.html">中文版</a></p>
+  </section>
+</main>
+<script>
+  (function () {
+    var c = window.PRACTICE || {}, box = document.getElementById("pr-data");
+    var url = String(c.dataUrl || "").trim();
+    if (!/^https?:\/\//i.test(url)) return;
+    box.textContent = "";
+    var a = document.createElement("a");
+    a.className = "btn"; a.href = url; a.target = "_blank"; a.rel = "noopener";
+    a.textContent = "Download the project data ↗";
+    box.appendChild(a);
+    var note = String(c.dataNote || "").trim();
+    if (note) { var s = document.createElement("span"); s.className = "muted"; s.textContent = note; box.appendChild(s); }
+  })();
+</script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>课程反馈 · 数据挖掘与机器学习</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/feedback.css">
+</head>
+<body data-root="../../" data-lang="zh">
+<main class="wrap">
+  <h1>课程反馈</h1>
+  <p class="muted">告诉我们哪些内容对你有帮助、哪些地方可以改进。反馈会直接发给任课教师，可以匿名提交。</p>
+  <section class="block">
+    <!-- Instructor: set the Formspree form ID in feedback/config.js (shared by the English and Chinese pages). -->
+    <form id="feedback-form" class="fb-form" method="POST" action="https://formspree.io/f/">
+      <fieldset>
+        <div>
+          <label for="fb-about">反馈对象</label>
+          <select id="fb-about" name="about"></select>
+        </div>
+        <div role="radiogroup" aria-labelledby="fb-rating-label">
+          <span class="fb-legend" id="fb-rating-label">总体评价 <span class="hint">（可选）</span></span>
+          <div class="fb-rating">
+          <input type="radio" id="fb-r1" name="rating" value="1"><label for="fb-r1"><b>1</b>很差</label>
+          <input type="radio" id="fb-r2" name="rating" value="2"><label for="fb-r2"><b>2</b>较差</label>
+          <input type="radio" id="fb-r3" name="rating" value="3"><label for="fb-r3"><b>3</b>一般</label>
+          <input type="radio" id="fb-r4" name="rating" value="4"><label for="fb-r4"><b>4</b>较好</label>
+          <input type="radio" id="fb-r5" name="rating" value="5"><label for="fb-r5"><b>5</b>很好</label>
+          </div>
+        </div>
+        <div>
+          <label for="fb-helpful">哪些内容对你最有帮助？</label>
+          <textarea id="fb-helpful" name="helpful" maxlength="3000"></textarea>
+        </div>
+        <div>
+          <label for="fb-improve">哪些地方让你困惑，或者可以改进？</label>
+          <div class="hint" style="margin:-2px 0 6px">例如：讲解不清楚的概念、运行出错的代码单元、太难或太简单的练习。</div>
+          <textarea id="fb-improve" name="improve" maxlength="3000"></textarea>
+        </div>
+        <div class="fb-two">
+          <div><label for="fb-name">姓名 <span class="hint">（可选，留空即匿名）</span></label><input type="text" id="fb-name" name="name" maxlength="100" autocomplete="name"></div>
+          <div><label for="fb-email">邮箱 <span class="hint">（可选，留空即匿名）</span></label><input type="email" id="fb-email" name="email" maxlength="200" autocomplete="email"><div class="hint" style="margin-top:4px">如果希望老师回复你，请填写邮箱。</div></div>
+        </div>
+        <div class="fb-hp" aria-hidden="true"><label for="fb-gotcha">Leave empty</label><input type="text" id="fb-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="language" value="zh">
+        <input type="hidden" name="page" value="">
+      </fieldset>
+      <div class="fb-status" id="fb-status" role="status" aria-live="polite" hidden></div>
+      <button type="submit" class="btn">提交反馈</button>
+      <noscript><p class="muted small">提示：浏览器未启用 JavaScript，提交后会跳转到 Formspree 的确认页面。</p></noscript>
+    </form>
+  </section>
+  <p class="muted small">提交的内容会通过第三方表单服务 Formspree 发送给任课教师。请不要填写密码或其他敏感个人信息。</p>
+</main>
+<script src="../../assets/js/site.js"></script>
+<script src="../../feedback/config.js"></script>
+<script src="../../assets/js/feedback.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>课程竞赛 · 数据挖掘与机器学习</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../" data-lang="zh">
+<script src="../../competition/config.js"></script><!-- 竞赛设置（邀请链接、日期）请编辑 competition/config.js，中英文页面共用 -->
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Kaggle课程竞赛</div>
+    <h1>HotelStay 订单取消预测挑战赛</h1>
+    <p>预测哪些酒店订单会被取消。提交你的预测结果，在实时公开排行榜上攀升名次，并由隐藏的私有排行榜决定最终成绩。</p>
+    <p id="cta"></p>
+  </div>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#overview">概览</a><a href="#join">如何参加</a><a href="#data">数据</a><a href="#evaluation">评估方式</a><a href="#rules">规则</a><a href="#grading">评分</a><a href="#faq">常见问题</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="overview">
+  <h2>业务问题</h2>
+  <div class="two-col">
+    <div>
+      <p>HotelStay 经营一家城市酒店和一家海滨度假酒店。大约<strong>四成订单会被取消</strong>，而且常常是在最后一刻，导致本可卖出的房间空置。收益经理希望在预订时就知道每笔订单被取消的可能性，以便谨慎超售、要求支付订金或发送提醒优惠。</p>
+      <p>你的任务：建立一个模型，为测试集中的每笔订单给出<strong>取消概率</strong>。</p>
+    </div>
+    <div>
+      <h3>重要日期</h3>
+      <table class="dict">
+        <tbody>
+          <tr><td>竞赛开始</td><td data-c="opens"></td></tr>
+          <tr><td>最终提交截止</td><td data-c="closes"></td></tr>
+          <tr><td>简短报告截止</td><td data-c="reportDue"></td></tr>
+          <tr><td>占课程总成绩</td><td data-c="weight"></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="join">
+  <h2>如何参加</h2>
+  <ol class="steps">
+    <li>在 <a href="https://www.kaggle.com" target="_blank" rel="noopener">kaggle.com</a> 注册免费账号（或登录）。Kaggle 要求验证手机号后才能提交结果。</li>
+    <li>打开<strong>班级邀请链接</strong>：<span id="kaggle-link"></span>。点击 <em>Join Competition</em> 并接受规则。</li>
+    <li>告诉我们你的 Kaggle 用户名，以便把排行榜与班级名单对应：<span id="register-link"></span>。</li>
+    <li>在竞赛的 <em>Data</em> 页面下载 <code>train.csv</code>、<code>test.csv</code> 和 <code>sample_submission.csv</code>。</li>
+    <li>从<a href="../../competition/starter-notebook.ipynb" download>入门笔记本</a>开始。它会建立一个简单的基准模型并生成 <code>submission.csv</code>。在 <em>Submit Prediction</em> 上传后，几秒钟内就能看到你的公开得分。</li>
+  </ol>
+</section>
+
+<section class="block" id="data">
+  <h2>数据</h2>
+  <p><code>train.csv</code> 包含 10,000 笔历史订单及答案（<code>is_canceled</code>）。<code>test.csv</code> 包含 5,000 笔没有答案的订单，就是你要预测的。和真实数据一样，部分取值缺失。</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>列名</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>booking_id</td><td>订单编号（提交时使用）</td></tr>
+      <tr><td>hotel</td><td>City（城市酒店）或 Resort（度假酒店）</td></tr>
+      <tr><td>arrival_month</td><td>入住月份，1 到 12</td></tr>
+      <tr><td>lead_time_days</td><td>预订日到入住日之间的天数</td></tr>
+      <tr><td>weekend_nights, week_nights</td><td>预订的周末 / 工作日晚数</td></tr>
+      <tr><td>adults, children</td><td>成人 / 儿童人数</td></tr>
+      <tr><td>market_segment</td><td>Online TA、Offline TA/TO、Direct、Corporate、Groups（TA = 旅行代理，TO = 旅游运营商）</td></tr>
+      <tr><td>customer_type</td><td>Transient、Transient-Party、Contract、Group</td></tr>
+      <tr><td>guest_region</td><td>Domestic（本国）、Europe、North America、Asia、Other</td></tr>
+      <tr><td>deposit_type</td><td>No Deposit（无订金）、Non Refund（不可退）、Refundable（可退）</td></tr>
+      <tr><td>avg_daily_rate</td><td>平均每晚价格，美元</td></tr>
+      <tr><td>is_repeated_guest</td><td>回头客则为 1</td></tr>
+      <tr><td>previous_cancellations</td><td>该客人以往取消过的订单数</td></tr>
+      <tr><td>booking_changes</td><td>订单修改次数</td></tr>
+      <tr><td>special_requests</td><td>特殊要求数量（高楼层、加床等）</td></tr>
+      <tr><td>parking_requested</td><td>申请停车位则为 1</td></tr>
+      <tr><td>days_on_waiting_list</td><td>订单确认前等待的天数</td></tr>
+      <tr><td>is_canceled</td><td><strong>目标变量</strong>（仅训练集）：订单被取消则为 1</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="block" id="evaluation">
+  <h2>评估方式与排行榜</h2>
+  <p>提交结果用 <strong>ROC AUC</strong>（ROC 曲线下面积，见模块 2）评分：0.5 相当于随机猜测，1.0 为完美。AUC 衡量的是你对订单<em>排序</em>的好坏，所以请提交概率，而不是 0/1 标签。</p>
+  <div class="two-col">
+    <div class="card"><h3>公开排行榜（实时）</h3><p>基于测试集中<strong>约 30%</strong> 的数据评分，提交后立即更新。可以把它当作反馈，但不要一味追逐它。</p></div>
+    <div class="card"><h3>私有排行榜（最终）</h3><p>基于<strong>另外 70%</strong> 的数据评分，竞赛结束前保持隐藏。<strong>你的成绩以它为准。</strong>只针对公开排行榜调出来的模型，在这里通常会下滑。</p></div>
+  </div>
+  <h3>提交格式</h3>
+  <p>一个带表头的 CSV 文件，正好 5,000 行，每行对应一笔测试订单：</p>
+  <pre class="formula">booking_id,is_canceled
+110003,0.82
+110007,0.15
+…</pre>
+  <p>截止前，请在 Kaggle 的 <em>My Submissions</em> 页面<strong>选择最多 2 个提交</strong>用于最终评分。如果没有选择，Kaggle 会使用你公开得分最高的提交。</p>
+</section>
+
+<section class="block" id="rules">
+  <h2>规则</h2>
+  <ul>
+    <li><strong>独立完成。</strong>每位学生一个 Kaggle 账号，不组队。不得与其他同学分享代码或预测结果。</li>
+    <li><strong>提交次数限制：</strong>每天 5 次。这可以防止有人靠反复试错来拟合公开排行榜。</li>
+    <li><strong>数据：</strong>只能使用竞赛提供的数据，不得使用外部数据，不得人工标注。</li>
+    <li><strong>工具：</strong>可以使用任何 Python 库。AI 助手只能按课程政策允许的方式使用，并须在报告中说明。</li>
+    <li><strong>可复现：</strong>你的笔记本必须能从原始文件重现你所选的提交结果。</li>
+  </ul>
+</section>
+
+<section class="block" id="grading">
+  <h2>评分</h2>
+  <p>本竞赛占课程总成绩的 <strong data-c="weight"></strong>：</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>组成部分</th><th>权重</th><th>评估方式</th></tr></thead>
+    <tbody>
+      <tr><td>私有排行榜得分</td><td>60%</td><td>在入门基准模型（及格线）与全班最高分之间按比例换算。至少要超过基准模型。</td></tr>
+      <tr><td>笔记本</td><td>20%</td><td>整洁、有注释、可复现。展示数据清洗、特征工程和模型验证过程。</td></tr>
+      <tr><td>两页商业报告</td><td>20%</td><td>向 HotelStay 的收益经理解释你的模型：订单取消的主要驱动因素和一条建议措施。</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="block" id="faq">
+  <h2>常见问题</h2>
+  <p><strong>为什么私有排行榜公布后我的名次下降了？</strong>公开排行榜只是一个小样本。如果你是因为模型在公开榜上得分高才选它，可能已经对公开榜过拟合了。请相信你自己的交叉验证结果。</p>
+  <p><strong>从哪里开始？</strong>先运行入门笔记本，再复习模块 2：对类别变量编码（订金类型是很强的线索）、处理缺失值、尝试树模型。</p>
+  <p><strong>提交失败了。</strong>检查文件是否有 5,000 行、列名是否为 <code>booking_id,is_canceled</code>、是否没有缺失值。</p>
+</section>
+</main>
+<script src="../../assets/js/site.js"></script>
+<script>
+(function () {
+  const C = window.COMPETITION;
+  const zh = (v) => (v === "TBA" ? "待定" : v);
+  document.querySelectorAll("[data-c]").forEach((el) => (el.textContent = zh(C[el.dataset.c])));
+  const soon = '<em class="muted">竞赛开始时公布在这里</em>';
+  document.getElementById("kaggle-link").innerHTML = C.kaggleUrl ? `<a href="${C.kaggleUrl}" target="_blank" rel="noopener">在 Kaggle 上参加</a>` : soon;
+  document.getElementById("register-link").innerHTML = C.registerUrl ? `<a href="${C.registerUrl}" target="_blank" rel="noopener">登记表</a>` : "老师会发布登记表";
+  document.getElementById("cta").innerHTML = (C.kaggleUrl ? `<a class="btn" href="${C.kaggleUrl}" target="_blank" rel="noopener">参加竞赛 →</a> ` : "") +
+    `<a class="btn ghost" style="color:#fff;border-color:#fff" href="../../competition/starter-notebook.ipynb" download>入门笔记本</a>`;
+})();
+</script>
+</body>
+</html>

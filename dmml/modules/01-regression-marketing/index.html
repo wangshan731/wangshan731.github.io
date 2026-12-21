@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 1: Linear Regression for Marketing Decisions</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../">
+<div class="module-head wrap">
+  <div class="eyebrow muted">Module 1 · Supervised learning: regression · about 3 hours</div>
+  <h1>Linear Regression for Marketing Decisions</h1>
+  <p class="muted">By the end you can fit a linear regression, explain what its coefficients mean in business terms, check it on unseen data, and use it to compare budget scenarios.</p>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#learn">1 · Learn</a><a href="#case">2 · Case</a><a href="#data">3 · Data</a><a href="#lab-section">4 · Lab</a><a href="#practice">5 · Practice</a><a href="#materials">6 · Materials</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="learn">
+  <h2>1 · Learn: what is linear regression?</h2>
+  <p>Regression is a <strong>supervised learning</strong> method: we show the computer past examples where we know both the inputs (here, ad spend, price and promotions) and the outcome (sales), and it learns a rule that predicts the outcome from the inputs. When the outcome is a number, the task is called <em>regression</em>.</p>
+  <p>Linear regression assumes the outcome is a weighted sum of the inputs:</p>
+  <div class="formula">sales = b<sub>0</sub> + b<sub>1</sub>·TV + b<sub>2</sub>·Social + b<sub>3</sub>·Search + … + error</div>
+  <p>The model chooses the weights b (the <strong>coefficients</strong>) that make the total squared error between predicted and actual sales as small as possible ("ordinary least squares"). Each coefficient tells you how much the outcome changes when that input goes up by one unit, holding the other inputs fixed.</p>
+
+  <h3>Try it: fit a line by hand</h3>
+  <p>Each dot is one week in the North region. Move the sliders to draw the line that best predicts sales from search spend. The goal is the smallest average error. Then click <em>Best fit</em> to see what least squares picks.</p>
+  <div class="two-col">
+    <canvas id="fit-canvas" width="520" height="340" style="width:100%;border:1px solid var(--line);border-radius:8px;background:#fff" aria-label="Scatter plot of sales vs search spend with adjustable line"></canvas>
+    <div>
+      <label>Intercept b<sub>0</sub>: <strong id="b0-val"></strong><br><input id="b0" type="range" min="300" max="700" step="1" style="width:100%"></label>
+      <label>Slope b<sub>1</sub> (sales per $1k search): <strong id="b1-val"></strong><br><input id="b1" type="range" min="-5" max="15" step="0.1" style="width:100%"></label>
+      <p>Mean absolute error: <strong id="mae-val"></strong> $k per week</p>
+      <button class="btn" id="best-fit">Best fit</button>
+      <div class="callout small">With one input the line ignores everything else (TV, promotions, holidays), so the error stays large. In the lab, multiple regression uses all inputs at once.</div>
+    </div>
+  </div>
+
+  <h3>Key ideas</h3>
+  <div class="grid">
+    <div class="card"><h3>Train / test split</h3><p>Fit the model on past data and check it on data it has never seen. Good training fit alone can mean <em>overfitting</em>.</p></div>
+    <div class="card"><h3>R² and MAE</h3><p>R² is the share of variation in sales the model explains (1 = perfect). MAE is the average miss, in dollars.</p></div>
+    <div class="card"><h3>Correlation ≠ causation</h3><p>Coefficients show association in historical data. Budget decisions based on them assume the past pattern still holds.</p></div>
+  </div>
+</section>
+
+<section class="block" id="case">
+  <h2>2 · Case: BrightMart's marketing budget</h2>
+  <div class="two-col">
+    <div>
+      <p>BrightMart is a mid-sized home-goods retailer with stores in four regions. Each week the marketing team spends roughly <strong>$90k</strong> on three channels: TV, social media and paid search. The CFO has frozen the total budget for next quarter, so any gain has to come from <strong>moving money between channels</strong>.</p>
+      <p>The CMO asks the analytics team: <em>"For every extra $1k we put into each channel, how much extra weekly sales do we get? And what happens if we move $10k a week from TV to search?"</em></p>
+    </div>
+    <div>
+      <h3>Stakeholders</h3>
+      <ul>
+        <li><strong>CMO:</strong> wants a clear budget recommendation.</li>
+        <li><strong>TV agency:</strong> will push back on cuts; needs evidence.</li>
+        <li><strong>Regional managers:</strong> sales differ by region; does one plan fit all?</li>
+      </ul>
+      <h3>Questions to keep in mind</h3>
+      <ul>
+        <li>Which other factors (price, promotions, holidays) must we control for?</li>
+        <li>How confident should we be when predicting outside past spending ranges?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data">
+  <h2>3 · Data: <code>marketing_spend.csv</code></h2>
+  <p>156 weeks × 4 regions = 624 rows, January 2023 to December 2025. Synthetic data built to behave like a real marketing-mix dataset.</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>Column</th><th>Type</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>week_start</td><td>date</td><td>Monday of the week</td></tr>
+      <tr><td>region</td><td>category</td><td>North, South, East or West</td></tr>
+      <tr><td>tv_spend_k</td><td>number</td><td>TV advertising spend that week, $ thousands</td></tr>
+      <tr><td>social_spend_k</td><td>number</td><td>Social media advertising spend, $ thousands</td></tr>
+      <tr><td>search_spend_k</td><td>number</td><td>Paid search advertising spend, $ thousands</td></tr>
+      <tr><td>price_index</td><td>number</td><td>Average shelf price relative to normal (1.00 = normal, 0.95 = 5% discount)</td></tr>
+      <tr><td>promo_week</td><td>0/1</td><td>1 if an in-store promotion ran that week</td></tr>
+      <tr><td>holiday_week</td><td>0/1</td><td>1 during the late-November and December holiday season</td></tr>
+      <tr><td>sales_k</td><td>number</td><td><strong>Target:</strong> weekly sales revenue, $ thousands</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Preview</h3>
+  <div class="data-preview" data-file="marketing_spend.csv" data-rows="8"></div>
+</section>
+
+<section class="block" id="lab-section">
+  <h2>4 · Lab: run the analysis</h2>
+  <p>The code below runs <strong>in your browser</strong> using real Python (no installation). Edit any cell and run it again to see what changes.</p>
+  <div class="lab-toolbar">
+    <button class="btn" id="run-all">▶ Run all cells</button>
+    <button class="btn ghost" id="restart">Restart Python</button>
+    <span id="py-status" data-state="idle">Python starts when you run your first cell</span>
+  </div>
+  <div id="lab"></div>
+</section>
+
+<section class="block" id="practice">
+  <h2>5 · Practice</h2>
+  <ol>
+    <li><strong>Drop a variable.</strong> Remove <code>price_index</code> from <code>features</code>. How do the test R² and the channel coefficients change? Why might leaving out price bias the results?</li>
+    <li><strong>Add the trend.</strong> Sales grow slowly over time, but the model has no time variable. Add a week counter with <code>df["week_number"] = df.groupby("region").cumcount()</code>, include it in <code>features</code>, and compare the test MAE.</li>
+    <li><strong>Region-specific plans.</strong> Fit a separate model for the West region only. Is the best channel the same?</li>
+    <li><strong>Write to the CMO.</strong> In at most five sentences, recommend next quarter's split of $90k/week and state one limitation of this analysis.</li>
+  </ol>
+  <div class="callout"><strong>Discussion:</strong> The model says search returns the most per $1k. Would you move the whole budget to search? What does the model not know about spending outside the ranges in the data?</div>
+</section>
+
+<section class="block" id="materials">
+  <h2>6 · Materials for offline practice</h2>
+  <ul class="dl-list">
+    <li><span class="ext zip">ZIP</span><a href="../../downloads/01-regression-marketing.zip" download>Everything for Module 1</a><span class="muted small">notebook + data + slides</span></li>
+    <li><span class="ext ipynb">IPYNB</span><a href="../../downloads/01-regression-marketing/01-regression-marketing.ipynb" download>Lab notebook</a></li>
+    <li><span class="ext csv">CSV</span><a href="../../downloads/01-regression-marketing/marketing_spend.csv" download>marketing_spend.csv</a></li>
+    <li><span class="ext pptx">PPTX</span><a href="../../downloads/01-regression-marketing/01-regression-marketing-slides.pptx" download>Lecture slides</a></li>
+  </ul>
+  <p class="small muted">New to Jupyter? See <a href="../../setup.html">Offline setup</a>. Next: <a href="../02-classification-churn/index.html">Module 2 · Classification for Customer Churn →</a></p>
+</section>
+</main>
+<script src="../../assets/js/data/marketing_spend.js"></script>
+<script src="cells.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="../../assets/js/runner.js"></script>
+<script>
+// "Fit a line by hand" widget: North region, sales vs search spend.
+(function () {
+  const rows = window.COURSE_DATA["marketing_spend.csv"].trim().split("\n").slice(1).map((r) => r.split(","))
+    .filter((r) => r[1] === "North").map((r) => ({ x: +r[4], y: +r[8] }));
+  const n = rows.length, mx = rows.reduce((s, p) => s + p.x, 0) / n, my = rows.reduce((s, p) => s + p.y, 0) / n;
+  const slope = rows.reduce((s, p) => s + (p.x - mx) * (p.y - my), 0) / rows.reduce((s, p) => s + (p.x - mx) ** 2, 0);
+  const best = { b0: my - slope * mx, b1: slope };
+  const cv = document.getElementById("fit-canvas"), ctx = cv.getContext("2d");
+  const b0 = document.getElementById("b0"), b1 = document.getElementById("b1");
+  const X0 = 0, X1 = 36, Y0 = Math.min(...rows.map((p) => p.y)) - 20, Y1 = Math.max(...rows.map((p) => p.y)) + 20;
+  const pad = 44, W = cv.width, H = cv.height;
+  const px = (x) => pad + (x - X0) / (X1 - X0) * (W - pad - 12), py = (y) => H - pad - (y - Y0) / (Y1 - Y0) * (H - pad - 12);
+  function draw() {
+    const a = +b0.value, b = +b1.value;
+    ctx.clearRect(0, 0, W, H);
+    ctx.strokeStyle = "#c9ced8"; ctx.fillStyle = "#5b6475"; ctx.font = "12px Segoe UI, sans-serif";
+    ctx.beginPath(); ctx.moveTo(pad, 12); ctx.lineTo(pad, H - pad); ctx.lineTo(W - 12, H - pad); ctx.stroke();
+    ctx.fillText("Search spend ($k/week)", W / 2 - 60, H - 10);
+    ctx.save(); ctx.translate(14, H / 2 + 40); ctx.rotate(-Math.PI / 2); ctx.fillText("Sales ($k/week)", 0, 0); ctx.restore();
+    for (let t = 0; t <= X1; t += 5) ctx.fillText(t, px(t) - 6, H - pad + 16);
+    for (let t = Math.ceil(Y0 / 100) * 100; t <= Y1; t += 100) ctx.fillText(t, 8, py(t) + 4);
+    let err = 0;
+    ctx.fillStyle = "rgba(31,58,95,0.55)";
+    for (const p of rows) { err += Math.abs(p.y - (a + b * p.x)); ctx.beginPath(); ctx.arc(px(p.x), py(p.y), 3, 0, 7); ctx.fill(); }
+    ctx.strokeStyle = "#0f766e"; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(px(X0), py(a + b * X0)); ctx.lineTo(px(X1), py(a + b * X1)); ctx.stroke(); ctx.lineWidth = 1;
+    document.getElementById("b0-val").textContent = a.toFixed(0);
+    document.getElementById("b1-val").textContent = b.toFixed(1);
+    document.getElementById("mae-val").textContent = (err / n).toFixed(1);
+  }
+  b0.value = 600; b1.value = 0;
+  b0.addEventListener("input", draw); b1.addEventListener("input", draw);
+  document.getElementById("best-fit").addEventListener("click", () => { b0.value = best.b0.toFixed(0); b1.value = best.b1.toFixed(1); draw(); });
+  draw();
+})();
+</script>
+</body>
+</html>

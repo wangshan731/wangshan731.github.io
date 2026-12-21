@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模块 6：神经网络与二手车定价</title>
+<link rel="stylesheet" href="../../../assets/css/style.css">
+</head>
+<body data-root="../../../" data-lang="zh">
+<div class="module-head wrap">
+  <div class="eyebrow muted">模块 6 · 监督学习：神经网络 · 约 3 小时</div>
+  <h1>神经网络与二手车定价</h1>
+  <p class="muted">学完本模块，你将能够为神经网络准备数据，训练和调整多层感知机，解读学习曲线，并判断它相对简单基准模型的提升是否值得增加的复杂度。</p>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#learn">1 · 学习</a><a href="#case">2 · 案例</a><a href="#data">3 · 数据</a><a href="#lab-section">4 · 实验</a><a href="#practice">5 · 练习</a><a href="#materials">6 · 资料</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="learn">
+  <h2>1 · 学习：神经网络</h2>
+  <p><strong>神经网络</strong>由称为神经元的简单单元构成。每个神经元对其输入求加权和，再经过 tanh 或 ReLU 等<strong>激活函数</strong>。神经元按<strong>层</strong>排列：输入层（特征）、一个或多个<strong>隐藏层</strong>，以及输出层（这里是预测的价格）。</p>
+  <div class="formula">神经元输出 = 激活函数( w<sub>1</sub>·x<sub>1</sub> + w<sub>2</sub>·x<sub>2</sub> + … + b )</div>
+  <p>有了隐藏层，网络就能学习线性回归捕捉不到的曲线关系和交互作用，例如对车龄更长的车来说里程的影响更大。网络通过<strong>梯度下降</strong>学习权重：预测、衡量误差、把每个权重朝减小误差的方向微调，并在许多个 <strong>epoch</strong> 中重复这一过程。</p>
+  <p>这种灵活性是有代价的：网络需要归一化的输入，有很多参数要调，在小数据集上容易过拟合，而且难以解释。深度学习就是在这些思想的基础上，用很多层网络处理图像、文本或序列数据。</p>
+  <h3>核心概念</h3>
+  <div class="grid">
+    <div class="card"><h3>学习曲线</h3><p>按 epoch 画出训练损失。如果还在下降，就继续训练；如果验证损失上升，就说明过拟合了。</p></div>
+    <div class="card"><h3>正则化</h3><p>对大权重的惩罚（alpha）和提前停止可以防止网络记住训练数据。</p></div>
+    <div class="card"><h3>基准模型</h3><p>一定要与线性回归比较。复杂模型必须用明显更好的结果证明自己的价值。</p></div>
+  </div>
+</section>
+
+<section class="block" id="case">
+  <h2>2 · 案例：为丰田经销商的置换车定价</h2>
+  <div class="two-col">
+    <div>
+      <p>荷兰的一家丰田经销商从客户手中收购二手卡罗拉并转售。定价由经验丰富的销售人员完成，但不同的人报价不同，新员工要花几个月才能掌握。</p>
+      <p>老板有 2004 年售出的 1,436 辆卡罗拉的记录，包括每辆车的车龄、里程、发动机、配置和最终售价。问题是：<em>模型能否为任何进店的车给出合理的建议价格？神经网络在这方面是否比简单回归更好？</em></p>
+    </div>
+    <div>
+      <h3>利益相关方</h3>
+      <ul>
+        <li><strong>老板：</strong>希望价格一致、利润更高。</li>
+        <li><strong>销售人员：</strong>需要一个能向客户说明理由的价格。</li>
+        <li><strong>客户：</strong>希望自己的置换车得到公平的报价。</li>
+      </ul>
+      <h3>思考问题</h3>
+      <ul>
+        <li>平均误差减少 50 欧元，值得换来一个没人能解释的模型吗？</li>
+        <li>用 2004 年销售数据训练的模型，今天还能用吗？</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data">
+  <h2>3 · 数据：<code>toyota_corolla.csv</code></h2>
+  <p>荷兰一家经销商在 2004 年售出的 1,436 辆二手丰田卡罗拉，共 39 列。实验使用下列 15 个特征，其余列可供你自行探索。</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>列名</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>Price</td><td>数值</td><td><strong>目标变量：</strong>售价，欧元</td></tr>
+      <tr><td>Age_08_04</td><td>月</td><td>截至 2004 年 8 月的车龄</td></tr>
+      <tr><td>KM</td><td>数值</td><td>行驶公里数</td></tr>
+      <tr><td>Fuel_Type</td><td>类别</td><td>Petrol（汽油）、Diesel（柴油）或 CNG（天然气）</td></tr>
+      <tr><td>HP</td><td>数值</td><td>马力</td></tr>
+      <tr><td>Automatic</td><td>0/1</td><td>自动挡则为 1</td></tr>
+      <tr><td>Doors</td><td>计数</td><td>车门数</td></tr>
+      <tr><td>Quarterly_Tax</td><td>数值</td><td>每季度道路税，欧元</td></tr>
+      <tr><td>Mfr_Guarantee</td><td>0/1</td><td>厂家保修仍有效则为 1</td></tr>
+      <tr><td>Guarantee_Period</td><td>月</td><td>经销商保修期</td></tr>
+      <tr><td>Airco, Automatic_airco</td><td>0/1</td><td>空调、自动空调</td></tr>
+      <tr><td>CD_Player, Powered_Windows</td><td>0/1</td><td>所装配置</td></tr>
+      <tr><td>Sport_Model, Tow_Bar</td><td>0/1</td><td>运动版、装有拖车杆</td></tr>
+      <tr><td>Model, Color, Weight, …</td><td>多种</td><td>实验中未使用的其他列</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted"><strong>数据来源：</strong>Shmueli、Bruce、Gedeck 和 Patel 所著 <em>Data Mining for Business Analytics</em>（Wiley）的配套数据。已删除车型名称中的非 ASCII 空格。</p>
+  <h3>数据预览</h3>
+  <div class="data-preview" data-file="toyota_corolla.csv" data-rows="8"></div>
+</section>
+
+<section class="block" id="lab-section">
+  <h2>4 · 实验：训练并调整神经网络</h2>
+  <p>下面的代码使用真正的 Python <strong>在你的浏览器中运行</strong>，无需安装。修改任意代码单元后再次运行，看看结果有什么变化。图表中的文字保持英文，因为浏览器版 Python 没有中文字体。</p>
+  <div class="lab-toolbar">
+    <button class="btn" id="run-all">▶ 运行全部代码</button>
+    <button class="btn ghost" id="restart">重启 Python</button>
+    <span id="py-status" data-state="idle">运行第一个代码单元时启动 Python</span>
+  </div>
+  <div id="lab"></div>
+</section>
+
+<section class="block" id="practice">
+  <h2>5 · 练习</h2>
+  <ol>
+    <li><strong>网络规模。</strong>试试 <code>hidden_layer_sizes</code> 为 <code>(2,)</code>、<code>(16, 8)</code> 和 <code>(64, 32, 16)</code>。画出测试集 MAE 与网络规模的关系。网络越大越好吗？</li>
+    <li><strong>不做对数变换。</strong>直接预测 <code>cars["Price"]</code> 并重新训练。高价车的误差会怎样？</li>
+    <li><strong>更多特征。</strong>加入 <code>Weight</code> 和 <code>CC</code>。线性回归和神经网络哪个受益更多？</li>
+    <li><strong>解释价格。</strong>经销商问模型为什么给某辆车定这个价。你能解释哪个模型？准确度的提升值得使用神经网络吗？</li>
+  </ol>
+  <div class="callout"><strong>讨论：</strong>在置换车的例子中，两个模型的估价相差超过 1,500 欧元。你会怎么跟销售人员说？你会如何调查这个差距？</div>
+</section>
+
+<section class="block" id="materials">
+  <h2>6 · 离线练习资料</h2>
+  <ul class="dl-list">
+    <li><span class="ext zip">ZIP</span><a href="../../../downloads/zh/06-neural-networks-car-prices.zip" download>模块 6 全部资料</a><span class="muted small">笔记本 + 数据 + 课件</span></li>
+    <li><span class="ext ipynb">IPYNB</span><a href="../../../downloads/zh/06-neural-networks-car-prices/06-neural-networks-car-prices.ipynb" download>实验笔记本（中文）</a></li>
+    <li><span class="ext csv">CSV</span><a href="../../../downloads/zh/06-neural-networks-car-prices/toyota_corolla.csv" download>toyota_corolla.csv</a></li>
+    <li><span class="ext pptx">PPTX</span><a href="../../../downloads/zh/06-neural-networks-car-prices/06-neural-networks-car-prices-slides.pptx" download>课件（中文）</a></li>
+  </ul>
+  <p class="small muted">第一次使用 Jupyter？请看<a href="../../setup.html">离线练习指南</a>。<a href="../05-clustering-movies/index.html">← 模块 5 · 聚类分析与电影推荐</a></p>
+</section>
+</main>
+<script src="../../../assets/js/data/toyota_corolla.js"></script>
+<script src="../../../modules/06-neural-networks-car-prices/cells.zh.js"></script>
+<script src="../../../assets/js/site.js"></script>
+<script src="../../../assets/js/runner.js"></script>
+</body>
+</html>

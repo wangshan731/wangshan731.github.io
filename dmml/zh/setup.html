@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>离线练习 · 数据挖掘与机器学习</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../" data-lang="zh">
+<main class="wrap">
+  <h1>离线练习</h1>
+  <p class="muted">网站可以在浏览器中运行代码，但做作业和较长的项目时，建议在自己电脑上的 Jupyter 中完成，这样你的工作会被保存。</p>
+
+  <section class="block">
+    <h2>环境配置指导</h2>
+    <ol class="steps">
+      <li>下载并参考<a href="../downloads/zh/assets/python_env_windows.html">环境配置指导(Windows)</a>\<a href="../downloads/zh/assets/Python_env_macOS.html">环境配置指导(MacOS)</a>。</li>
+      <li>下载并参考<a href="../downloads/zh/assets/VSCode_Lingma.html">VS Code+通义灵码使用指南</a>。</li>
+    </ol>
+  </section>
+
+  <section class="block">
+    <h2>方式 A：Anaconda（推荐初学者使用）</h2>
+    <ol class="steps">
+      <li>下载并安装免费的 <a href="https://www.anaconda.com/download" target="_blank" rel="noopener">Anaconda Distribution</a>。它包含 Python、Jupyter、pandas、scikit-learn 和 matplotlib。在中国大陆下载较慢时，可以使用清华大学开源软件镜像站。</li>
+      <li>从<a href="downloads.html">资料下载</a>页面下载某个模块的资料包并解压。确保 <code>.ipynb</code> Notebook和 <code>.csv</code> 文件在同一个文件夹里。</li>
+      <li>打开 <strong>Anaconda Navigator</strong>，启动 <strong>JupyterLab</strong>，进入解压后的文件夹并打开Notebook。</li>
+      <li>按 <code>Shift+Enter</code> 从上到下依次运行每个单元。</li>
+    </ol>
+  </section>
+
+  <section class="block">
+    <h2>方式 B：Python + pip</h2>
+    <p>如果你已经安装了 Python 3.10 或更新版本，解压 <a href="../downloads/zh/course-materials-zh.zip">course-materials-zh.zip</a>，然后在终端中运行：</p>
+    <pre class="formula">cd course-materials-zh
+python -m pip install -r requirements.txt
+jupyter lab</pre>
+    <p class="small muted">在中国大陆，pip 下载慢时可加上国内镜像：<code>python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple</code></p>
+  </section>
+
+  <section class="block">
+    <h2>方式 C：Google Colab（无需安装）</h2>
+    <ol class="steps">
+      <li>打开 <a href="https://colab.research.google.com" target="_blank" rel="noopener">colab.research.google.com</a>，选择<em>文件 → 上传Notebook</em>。</li>
+      <li>点击左侧的文件夹图标，上传该模块的 <code>.csv</code> 文件。</li>
+      <li>运行各单元。注意 Colab 会话结束后上传的文件会被删除。在中国大陆可能无法访问 Colab，可改用方式 A 或 B。</li>
+    </ol>
+  </section>
+
+  <section class="block">
+    <h2>常见问题</h2>
+    <ul>
+      <li><strong>找不到 .csv 文件（<code>FileNotFoundError</code>）：</strong>数据文件和Notebook不在同一个文件夹。</li>
+      <li><strong><code>ModuleNotFoundError</code>：</strong>安装缺少的包，例如 <code>pip install scikit-learn</code>。</li>
+      <li><strong>网站提示“Python 启动失败”：</strong>第一次运行需要联网，浏览器版 Python 从 jsDelivr 下载；请换一个浏览器或关闭严格的内容拦截插件。如果所在网络无法访问 jsDelivr，请改用离线方式。</li>
+    </ul>
+  </section>
+</main>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

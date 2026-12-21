@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback · Data Mining and Machine Learning</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/feedback.css">
+</head>
+<body data-root="../">
+<main class="wrap">
+  <h1>Course feedback</h1>
+  <p class="muted">Tell us what helps you learn and what could be better. Your feedback goes straight to the instructor, and you can stay anonymous.</p>
+  <section class="block">
+    <!-- Instructor: set the Formspree form ID in feedback/config.js (shared by the English and Chinese pages). -->
+    <form id="feedback-form" class="fb-form" method="POST" action="https://formspree.io/f/">
+      <fieldset>
+        <div>
+          <label for="fb-about">What is your feedback about?</label>
+          <select id="fb-about" name="about"></select>
+        </div>
+        <div role="radiogroup" aria-labelledby="fb-rating-label">
+          <span class="fb-legend" id="fb-rating-label">Overall rating <span class="hint">(optional)</span></span>
+          <div class="fb-rating">
+          <input type="radio" id="fb-r1" name="rating" value="1"><label for="fb-r1"><b>1</b>Poor</label>
+          <input type="radio" id="fb-r2" name="rating" value="2"><label for="fb-r2"><b>2</b>Fair</label>
+          <input type="radio" id="fb-r3" name="rating" value="3"><label for="fb-r3"><b>3</b>OK</label>
+          <input type="radio" id="fb-r4" name="rating" value="4"><label for="fb-r4"><b>4</b>Good</label>
+          <input type="radio" id="fb-r5" name="rating" value="5"><label for="fb-r5"><b>5</b>Great</label>
+          </div>
+        </div>
+        <div>
+          <label for="fb-helpful">What helped you most?</label>
+          <textarea id="fb-helpful" name="helpful" maxlength="3000"></textarea>
+        </div>
+        <div>
+          <label for="fb-improve">What was confusing, or could be improved?</label>
+          <div class="hint" style="margin:-2px 0 6px">For example: a concept that was unclear, a lab cell that gave an error, an exercise that was too hard or too easy.</div>
+          <textarea id="fb-improve" name="improve" maxlength="3000"></textarea>
+        </div>
+        <div class="fb-two">
+          <div><label for="fb-name">Name <span class="hint">(optional; leave blank to stay anonymous)</span></label><input type="text" id="fb-name" name="name" maxlength="100" autocomplete="name"></div>
+          <div><label for="fb-email">Email <span class="hint">(optional; leave blank to stay anonymous)</span></label><input type="email" id="fb-email" name="email" maxlength="200" autocomplete="email"><div class="hint" style="margin-top:4px">Add your email only if you would like a reply.</div></div>
+        </div>
+        <div class="fb-hp" aria-hidden="true"><label for="fb-gotcha">Leave empty</label><input type="text" id="fb-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="language" value="en">
+        <input type="hidden" name="page" value="">
+      </fieldset>
+      <div class="fb-status" id="fb-status" role="status" aria-live="polite" hidden></div>
+      <button type="submit" class="btn">Send feedback</button>
+      <noscript><p class="muted small">Without JavaScript the form still works: you will see a Formspree confirmation page after sending.</p></noscript>
+    </form>
+  </section>
+  <p class="muted small">Responses are delivered to the instructor through Formspree, a third-party form service. Please do not include passwords or other sensitive personal information.</p>
+</main>
+<script src="../assets/js/site.js"></script>
+<script src="../feedback/config.js"></script>
+<script src="../assets/js/feedback.js"></script>
+</body>
+</html>

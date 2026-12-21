@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模块 2：分类模型与客户流失</title>
+<link rel="stylesheet" href="../../../assets/css/style.css">
+</head>
+<body data-root="../../../" data-lang="zh">
+<div class="module-head wrap">
+  <div class="eyebrow muted">模块 2 · 监督学习：分类 · 约 3 小时</div>
+  <h1>分类模型与客户流失</h1>
+  <p class="muted">学完本模块，你将能够构建为每位客户的流失风险打分的模型，用合适的指标评估它，并选择使挽留活动利润最大化的阈值。</p>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#learn">1 · 学习</a><a href="#case">2 · 案例</a><a href="#data">3 · 数据</a><a href="#lab-section">4 · 实验</a><a href="#practice">5 · 练习</a><a href="#materials">6 · 资料</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="learn">
+  <h2>1 · 学习：分类与逻辑回归</h2>
+  <p>在<strong>分类</strong>问题中，结果是一个类别，例如<em>流失</em>或<em>留存</em>、<em>欺诈</em>或<em>正常</em>、<em>购买</em>或<em>不购买</em>。大多数分类器会输出一个<strong>概率</strong>，再由企业选择一个<strong>阈值</strong>把概率转化为行动。</p>
+  <p><strong>逻辑回归</strong>是最常用的分类器。它像线性回归一样计算加权得分，再把得分压缩成 0 到 1 之间的概率：</p>
+  <div class="formula">得分 = b<sub>0</sub> + b<sub>1</sub>·在网时长 + b<sub>2</sub>·月费 + …  &nbsp;&nbsp;→&nbsp;&nbsp; P(流失) = 1 / (1 + e<sup>−得分</sup>)</div>
+  <p>系数为正会提高流失概率；为负则降低流失概率。</p>
+
+  <h3>动手试试：从得分到概率</h3>
+  <div class="two-col">
+    <canvas id="sig-canvas" width="520" height="260" style="width:100%;border:1px solid var(--line);border-radius:8px;background:#fff" aria-label="逻辑曲线"></canvas>
+    <div>
+      <label>客户得分：<strong id="score-val"></strong><br><input id="score" type="range" min="-6" max="6" step="0.1" value="0" style="width:100%"></label>
+      <p>预测流失概率：<strong id="prob-val"></strong></p>
+      <label>拨打阈值：<strong id="thr-val"></strong><br><input id="thr" type="range" min="0.05" max="0.95" step="0.01" value="0.5" style="width:100%"></label>
+      <p>决策：<strong id="decision"></strong></p>
+    </div>
+  </div>
+  <h3>核心概念</h3>
+  <div class="grid">
+    <div class="card"><h3>混淆矩阵</h3><p>统计每个类别中预测正确和错误的数量：真/假阳性与真/假阴性。</p></div>
+    <div class="card"><h3>精确率与召回率</h3><p><strong>精确率：</strong>被标记的客户中有多少真的流失？<strong>召回率：</strong>所有流失客户中我们找出了多少？</p></div>
+    <div class="card"><h3>ROC AUC</h3><p>模型在所有阈值下把流失客户排在非流失客户前面的能力。0.5 相当于抛硬币，1.0 为完美。</p></div>
+  </div>
+</section>
+
+<section class="block" id="case">
+  <h2>2 · 案例：ConnectCo 的客户挽留活动</h2>
+  <div class="two-col">
+    <div>
+      <p>ConnectCo 销售电话和宽带订阅服务。大约<strong>三分之一</strong>的客户会在一年内退订，而获取一位新客户的成本是留住一位老客户的五倍。</p>
+      <p>挽留团队可以给高风险客户打电话并提供折扣。每次通话加折扣成本约 <strong>40 美元</strong>。留住一位客户带来约 <strong>300 美元</strong>的未来利润，折扣能说服约一半本会流失的客户留下。</p>
+      <p>挽留团队负责人问：<em>“给我一份这个月该打电话的名单，并告诉我客户为什么会离开。”</em></p>
+    </div>
+    <div>
+      <h3>利益相关方</h3>
+      <ul>
+        <li><strong>挽留团队负责人：</strong>呼叫中心人手和预算有限。</li>
+        <li><strong>财务部门：</strong>要求活动盈利，而不仅仅是预测准确。</li>
+        <li><strong>产品团队：</strong>想知道哪些服务问题导致了流失。</li>
+      </ul>
+      <h3>思考问题</h3>
+      <ul>
+        <li>哪种错误代价更大：打电话给忠诚客户，还是漏掉一位要流失的客户？</li>
+        <li>只给部分客户折扣公平吗？</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data">
+  <h2>3 · 数据：<code>telecom_churn.csv</code></h2>
+  <p>3,000 位订阅用户，每人一行，记录其是否在之后 90 天内退订。模拟数据，参照典型的电信流失研究生成。</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>列名</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>customer_id</td><td>文本</td><td>客户编号（不作为特征）</td></tr>
+      <tr><td>tenure_months</td><td>数值</td><td>成为客户的月数（1 到 72）</td></tr>
+      <tr><td>contract</td><td>类别</td><td>Month-to-month（按月）、One year（一年）、Two year（两年）</td></tr>
+      <tr><td>internet_service</td><td>类别</td><td>Fiber（光纤）、DSL 或 None（无）</td></tr>
+      <tr><td>monthly_charges</td><td>数值</td><td>当前月费，美元</td></tr>
+      <tr><td>support_calls_90d</td><td>计数</td><td>过去 90 天拨打客服电话次数</td></tr>
+      <tr><td>payment_method</td><td>类别</td><td>Card (auto) 信用卡自动扣款、Bank transfer (auto) 银行自动转账、Electronic check 电子支票、Mailed check 邮寄支票</td></tr>
+      <tr><td>paperless_billing</td><td>0/1</td><td>只接收电子账单则为 1</td></tr>
+      <tr><td>senior_citizen</td><td>0/1</td><td>65 岁及以上则为 1</td></tr>
+      <tr><td>churned</td><td>0/1</td><td><strong>目标变量：</strong>之后 90 天内退订则为 1</td></tr>
+    </tbody>
+  </table></div>
+  <h3>数据预览</h3>
+  <div class="data-preview" data-file="telecom_churn.csv" data-rows="8"></div>
+</section>
+
+<section class="block" id="lab-section">
+  <h2>4 · 实验：构建流失模型</h2>
+  <p>下面的代码使用真正的 Python <strong>在你的浏览器中运行</strong>，无需安装。修改任意代码单元后再次运行，看看结果有什么变化。图表中的文字保持英文，因为浏览器版 Python 没有中文字体。</p>
+  <div class="lab-toolbar">
+    <button class="btn" id="run-all">▶ 运行全部代码</button>
+    <button class="btn ghost" id="restart">重启 Python</button>
+    <span id="py-status" data-state="idle">运行第一个代码单元时启动 Python</span>
+  </div>
+  <div id="lab"></div>
+</section>
+
+<section class="block" id="practice">
+  <h2>5 · 练习</h2>
+  <ol>
+    <li><strong>成本改变答案。</strong>设 <code>CALL_COST = 100</code>。最佳阈值和拨打的客户数量会怎样变化？请解释原因。</li>
+    <li><strong>试试决策树。</strong>用 <code>sklearn.tree</code> 中的 <code>DecisionTreeClassifier(max_depth=4)</code> 替换逻辑回归，比较 ROC AUC。你更愿意向挽留团队负责人解释哪个模型？</li>
+    <li><strong>产能限制。</strong>呼叫中心只能打 100 通电话。你会选择测试集中的哪 100 位客户？能赚多少利润？</li>
+    <li><strong>给挽留团队负责人写建议。</strong>指出最能提高流失风险的三个特征，并为每个特征提出一项产品改进建议。</li>
+  </ol>
+  <div class="callout"><strong>讨论：</strong>74% 的准确率听起来很一般。为什么在这里准确率不是合适的衡量标准？一个预测“没人流失”的模型能得多少分？</div>
+</section>
+
+<section class="block" id="materials">
+  <h2>6 · 离线练习资料</h2>
+  <ul class="dl-list">
+    <li><span class="ext zip">ZIP</span><a href="../../../downloads/zh/02-classification-churn.zip" download>模块 2 全部资料</a><span class="muted small">笔记本 + 数据 + 课件</span></li>
+    <li><span class="ext ipynb">IPYNB</span><a href="../../../downloads/zh/02-classification-churn/02-classification-churn.ipynb" download>实验笔记本（中文）</a></li>
+    <li><span class="ext csv">CSV</span><a href="../../../downloads/zh/02-classification-churn/telecom_churn.csv" download>telecom_churn.csv</a></li>
+    <li><span class="ext pptx">PPTX</span><a href="../../../downloads/zh/02-classification-churn/02-classification-churn-slides.pptx" download>课件（中文）</a></li>
+  </ul>
+  <p class="small muted">第一次使用 Jupyter？请看<a href="../../setup.html">离线练习指南</a>。<a href="../01-regression-marketing/index.html">← 模块 1 · 线性回归与营销决策</a> · <a href="../03-trees-supreme-court/index.html">模块 3 · 决策树与集成学习：法律分析 →</a></p>
+</section>
+</main>
+<script src="../../../assets/js/data/telecom_churn.js"></script>
+<script src="../../../modules/02-classification-churn/cells.zh.js"></script>
+<script src="../../../assets/js/site.js"></script>
+<script src="../../../assets/js/runner.js"></script>
+<script>
+// Score -> probability widget.
+(function () {
+  const cv = document.getElementById("sig-canvas"), ctx = cv.getContext("2d");
+  const score = document.getElementById("score"), thr = document.getElementById("thr");
+  const W = cv.width, H = cv.height, pad = 36;
+  const px = (z) => pad + (z + 6) / 12 * (W - pad - 12), py = (p) => H - pad - p * (H - pad - 14);
+  const sig = (z) => 1 / (1 + Math.exp(-z));
+  function draw() {
+    const z = +score.value, t = +thr.value, p = sig(z);
+    ctx.clearRect(0, 0, W, H);
+    ctx.font = "12px Segoe UI, sans-serif"; ctx.fillStyle = "#5b6475"; ctx.strokeStyle = "#c9ced8";
+    ctx.beginPath(); ctx.moveTo(pad, 10); ctx.lineTo(pad, H - pad); ctx.lineTo(W - 12, H - pad); ctx.stroke();
+    ctx.fillText("得分", W / 2, H - 8); ctx.fillText("1", 20, py(1) + 4); ctx.fillText("0", 20, py(0) + 4);
+    for (let k = -6; k <= 6; k += 2) ctx.fillText(k, px(k) - 5, H - pad + 15);
+    ctx.setLineDash([5, 4]); ctx.strokeStyle = "#b42318"; ctx.beginPath(); ctx.moveTo(pad, py(t)); ctx.lineTo(W - 12, py(t)); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = "#b42318"; ctx.fillText("阈值", W - 70, py(t) - 6);
+    ctx.strokeStyle = "#1f3a5f"; ctx.lineWidth = 2.5; ctx.beginPath();
+    for (let x = -6; x <= 6.001; x += 0.1) { const X = px(x), Y = py(sig(x)); x === -6 ? ctx.moveTo(X, Y) : ctx.lineTo(X, Y); }
+    ctx.stroke(); ctx.lineWidth = 1;
+    ctx.fillStyle = "#0f766e"; ctx.beginPath(); ctx.arc(px(z), py(p), 6, 0, 7); ctx.fill();
+    document.getElementById("score-val").textContent = z.toFixed(1);
+    document.getElementById("prob-val").textContent = (p * 100).toFixed(1) + "%";
+    document.getElementById("thr-val").textContent = (t * 100).toFixed(0) + "%";
+    document.getElementById("decision").textContent = p >= t ? "打电话给该客户" : "不打电话";
+  }
+  score.addEventListener("input", draw); thr.addEventListener("input", draw); draw();
+})();
+</script>
+</body>
+</html>

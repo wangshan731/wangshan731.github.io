@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 4: Support Vector Machines for Healthcare Quality</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../">
+<div class="module-head wrap">
+  <div class="eyebrow muted">Module 4 · Supervised learning: classification · about 3 hours</div>
+  <h1>Support Vector Machines for Healthcare Quality</h1>
+  <p class="muted">By the end you can train a support vector machine, explain how the kernel, C and gamma shape its decision boundary, tune it by cross-validation, and compare it fairly with logistic regression.</p>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#learn">1 · Learn</a><a href="#case">2 · Case</a><a href="#data">3 · Data</a><a href="#lab-section">4 · Lab</a><a href="#practice">5 · Practice</a><a href="#materials">6 · Materials</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="learn">
+  <h2>1 · Learn: support vector machines</h2>
+  <p>A <strong>support vector machine</strong> (SVM) separates two classes with the boundary that leaves the <strong>widest margin</strong> between them. Only the training points closest to the boundary, the <strong>support vectors</strong>, determine where it goes.</p>
+  <p>Real data overlaps, so SVMs use a <strong>soft margin</strong>: some points may sit on the wrong side, at a cost set by <code>C</code>. A large C punishes mistakes heavily and fits the training data tightly. A small C accepts more mistakes for a smoother, more robust boundary.</p>
+  <p>When a straight line can't separate the classes, a <strong>kernel</strong> lets the SVM draw curved boundaries. The popular RBF kernel has a setting <code>gamma</code>: small gamma gives gentle curves, large gamma lets the boundary wrap tightly around individual points (and overfit).</p>
+  <h3>Key ideas</h3>
+  <div class="grid">
+    <div class="card"><h3>Scale first</h3><p>SVMs compare distances, so a feature measured in hundreds would swamp one measured in units. Scale features to a common range.</p></div>
+    <div class="card"><h3>Grid search</h3><p>Try every combination of kernel, C and gamma, score each by cross-validation, and keep the best.</p></div>
+    <div class="card"><h3>Beyond accuracy</h3><p>When one class is rare, check how many of those cases you catch (sensitivity) and how many false alarms you raise.</p></div>
+  </div>
+</section>
+
+<section class="block" id="case">
+  <h2>2 · Case: flagging patients who receive poor care</h2>
+  <div class="two-col">
+    <div>
+      <p>A health insurer covers thousands of diabetes patients. Some receive <strong>poor-quality care</strong>, such as too many narcotics prescriptions or missed follow-ups, which harms patients and drives up costs. Expert physicians reviewed the claims records of 131 patients and labeled each one as receiving good or poor care.</p>
+      <p>Reviewing every patient by hand is far too expensive. The insurer asks: <em>can a model trained on these 131 expert labels flag poor-care patients from claims data, so that care-management nurses know whom to call?</em></p>
+    </div>
+    <div>
+      <h3>Stakeholders</h3>
+      <ul>
+        <li><strong>Care-management team:</strong> limited nurse hours; needs a short, accurate list.</li>
+        <li><strong>Medical director:</strong> worried about missing patients who need help.</li>
+        <li><strong>Privacy officer:</strong> claims data is sensitive health information.</li>
+      </ul>
+      <h3>Questions to keep in mind</h3>
+      <ul>
+        <li>Which mistake is worse here: a false alarm, or a missed poor-care patient?</li>
+        <li>How much can we trust results from only 131 patients?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data">
+  <h2>3 · Data: <code>quality_of_care.csv</code></h2>
+  <p>131 diabetes patients, one row each, with claims-based measures of their care and an expert label of care quality.</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>Column</th><th>Type</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>MemberID</td><td>id</td><td>Patient number, 1 to 131 (not a feature)</td></tr>
+      <tr><td>InpatientDays</td><td>count</td><td>Days spent in hospital</td></tr>
+      <tr><td>ERVisits</td><td>count</td><td>Visits to the emergency room</td></tr>
+      <tr><td>OfficeVisits</td><td>count</td><td>Visits to any doctor's office</td></tr>
+      <tr><td>Narcotics</td><td>count</td><td>Prescriptions for narcotics</td></tr>
+      <tr><td>DaysSinceLastERVisit</td><td>number</td><td>Days since the last ER visit (set to the maximum, 731, if never)</td></tr>
+      <tr><td>Pain</td><td>count</td><td>Visits where the patient complained of pain</td></tr>
+      <tr><td>TotalVisits</td><td>count</td><td>Total visits to any healthcare provider</td></tr>
+      <tr><td>ProviderCount</td><td>count</td><td>Number of providers who served the patient</td></tr>
+      <tr><td>MedicalClaims</td><td>count</td><td>Days on which the patient had a medical claim</td></tr>
+      <tr><td>ClaimLines</td><td>count</td><td>Total number of medical claims</td></tr>
+      <tr><td>StartedOnCombination</td><td>true/false</td><td>Whether the patient started on a combination of diabetes drugs</td></tr>
+      <tr><td>AcuteDrugGapSmall</td><td>count</td><td>Acute drugs refilled quickly after the prescription ran out</td></tr>
+      <tr><td>PoorCare</td><td>0/1</td><td><strong>Target:</strong> 1 if experts judged the care to be poor</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted"><strong>Source:</strong> MIT OpenCourseWare, <em>15.071 The Analytics Edge</em> (Bertsimas et al.), licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>.</p>
+  <h3>Preview</h3>
+  <div class="data-preview" data-file="quality_of_care.csv" data-rows="8"></div>
+</section>
+
+<section class="block" id="lab-section">
+  <h2>4 · Lab: SVM decision boundaries</h2>
+  <p>The code below runs <strong>in your browser</strong> using real Python. Edit any cell and run it again to see what changes.</p>
+  <div class="lab-toolbar">
+    <button class="btn" id="run-all">▶ Run all cells</button>
+    <button class="btn ghost" id="restart">Restart Python</button>
+    <span id="py-status" data-state="idle">Python starts when you run your first cell</span>
+  </div>
+  <div id="lab"></div>
+</section>
+
+<section class="block" id="practice">
+  <h2>5 · Practice</h2>
+  <ol>
+    <li><strong>More features.</strong> Add <code>ProviderCount</code> and <code>TotalVisits</code>. You can no longer draw the boundary, but does the test AUC improve?</li>
+    <li><strong>Rebalance.</strong> Use <code>SVC(class_weight="balanced")</code>. How many more poor-care patients are caught, and how many extra false alarms does it cost?</li>
+    <li><strong>Overfitting on purpose.</strong> Find a C and gamma that give near 100% training accuracy. What happens on the test set?</li>
+    <li><strong>Plan the nurses' week.</strong> Nurses can review 10 patients a week. Describe how you would use the model's scores to choose them.</li>
+  </ol>
+  <div class="callout"><strong>Discussion:</strong> The test set has only 40 patients. If the SVM catches one more poor-care patient than logistic regression, is it really the better model?</div>
+</section>
+
+<section class="block" id="materials">
+  <h2>6 · Materials for offline practice</h2>
+  <ul class="dl-list">
+    <li><span class="ext zip">ZIP</span><a href="../../downloads/04-svm-quality-of-care.zip" download>Everything for Module 4</a><span class="muted small">notebook + data + slides</span></li>
+    <li><span class="ext ipynb">IPYNB</span><a href="../../downloads/04-svm-quality-of-care/04-svm-quality-of-care.ipynb" download>Lab notebook</a></li>
+    <li><span class="ext csv">CSV</span><a href="../../downloads/04-svm-quality-of-care/quality_of_care.csv" download>quality_of_care.csv</a></li>
+    <li><span class="ext pptx">PPTX</span><a href="../../downloads/04-svm-quality-of-care/04-svm-quality-of-care-slides.pptx" download>Lecture slides</a></li>
+  </ul>
+  <p class="small muted">New to Jupyter? See <a href="../../setup.html">Offline setup</a>. <a href="../03-trees-supreme-court/index.html">← Module 3 · Decision Trees and Ensembles</a> · <a href="../05-clustering-movies/index.html">Module 5 · Clustering for Movie Recommendations →</a></p>
+</section>
+</main>
+<script src="../../assets/js/data/quality_of_care.js"></script>
+<script src="cells.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="../../assets/js/runner.js"></script>
+</body>
+</html>

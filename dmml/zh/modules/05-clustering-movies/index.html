@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模块 5：聚类分析与电影推荐</title>
+<link rel="stylesheet" href="../../../assets/css/style.css">
+</head>
+<body data-root="../../../" data-lang="zh">
+<div class="module-head wrap">
+  <div class="eyebrow muted">模块 5 · 无监督学习：聚类 · 约 3 小时</div>
+  <h1>聚类分析与电影推荐</h1>
+  <p class="muted">学完本模块，你将能够进行层次聚类和 k-means 聚类，选择合理的簇数，用商业语言描述各簇，并把聚类结果转化为简单的推荐。</p>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#learn">1 · 学习</a><a href="#case">2 · 案例</a><a href="#data">3 · 数据</a><a href="#lab-section">4 · 实验</a><a href="#practice">5 · 练习</a><a href="#materials">6 · 资料</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="learn">
+  <h2>1 · 学习：聚类分析</h2>
+  <p>到目前为止，每个模型都有要预测的目标。<strong>聚类</strong>属于<strong>无监督学习</strong>：数据中没有标准答案。我们要找的是由相似对象组成的组，例如购买习惯相似的客户，或类型相似的电影。</p>
+  <p><strong>层次聚类</strong>一开始让每个对象自成一簇，然后不断合并距离最近的两个簇。完整的合并过程画出来就是<strong>树状图</strong>，在某个高度切开树即得到各个簇。<strong>k-means</strong> 则先固定簇数 k，放置 k 个中心，把每个对象分配给最近的中心，再把每个中心移到其成员的平均位置，重复直到不再变化。</p>
+  <p>选择 k 既是科学（肘部图、树状图中的间隙），也是业务判断：营销团队可以针对六个细分市场采取行动，但六十个就不行了。</p>
+  <h3>核心概念</h3>
+  <div class="grid">
+    <div class="card"><h3>距离</h3><p>聚类取决于我们如何衡量相似性。这里，两部电影共享的类型越多就越接近。</p></div>
+    <div class="card"><h3>肘部图</h3><p>随着 k 增大，簇内离散程度总会下降。要找的是再增加簇也帮助不大的那个点。</p></div>
+    <div class="card"><h3>给簇命名</h3><p>只有当你能用文字描述一个簇，比如“家庭动画”或“犯罪惊悚”，它才真正有用。</p></div>
+  </div>
+</section>
+
+<section class="block" id="case">
+  <h2>2 · 案例：StreamFlix 的冷启动问题</h2>
+  <div class="two-col">
+    <div>
+      <p>流媒体平台 StreamFlix 主要根据观看记录做推荐：<em>“看过 X 的人也看过 Y”</em>。但它每个月都会上新还没人看过的影片，所以这些影片从来不会被推荐。这就是<strong>冷启动问题</strong>。</p>
+      <p>产品经理的想法是：按类型对整个片库分组，让新影片从上线第一天起就能出现在<em>“因为你看过……”</em>推荐行中，与相似影片放在一起。</p>
+    </div>
+    <div>
+      <h3>利益相关方</h3>
+      <ul>
+        <li><strong>产品经理：</strong>需要少数几个清晰、可命名的分组。</li>
+        <li><strong>内容团队：</strong>希望新采购的影片能尽快被发现。</li>
+        <li><strong>观众：</strong>想要多样性，而不是一遍又一遍看同类影片。</li>
+      </ul>
+      <h3>思考问题</h3>
+      <ul>
+        <li>对观众来说“相似”意味着什么？类型能体现这一点吗？</li>
+        <li>上线后，你如何判断推荐是否有效？</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data">
+  <h2>3 · 数据：<code>movie_catalogue.csv</code></h2>
+  <p>包含 1,678 部影片的片库（含少量待清洗的重复记录），有 19 个类型标记。一部影片可以同时属于多个类型。</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>列名</th><th>类型</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>Title</td><td>文本</td><td>片名及上映年份</td></tr>
+      <tr><td>Unknown … Western</td><td>各为 0/1</td><td>19 个类型标记：Unknown（未知）、Action（动作）、Adventure（冒险）、Animation（动画）、Childrens（儿童）、Comedy（喜剧）、Crime（犯罪）、Documentary（纪录片）、Drama（剧情）、Fantasy（奇幻）、FilmNoir（黑色电影）、Horror（恐怖）、Musical（歌舞）、Mystery（悬疑）、Romance（爱情）、SciFi（科幻）、Thriller（惊悚）、War（战争）、Western（西部）</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted"><strong>数据来源：</strong><strong>模拟数据</strong>，由 <code>tools/generate_datasets.py</code> 生成，格式与 GroupLens 的 <a href="https://grouplens.org/datasets/movielens/100k/" target="_blank" rel="noopener">MovieLens 100K</a> 数据集中的电影文件相同。原始文件不允许再分发，因此本网站不提供。如需离线使用，请从 GroupLens 下载 <code>ml-100k.zip</code>，并按笔记本开头的说明操作。</p>
+  <h3>数据预览</h3>
+  <div class="data-preview" data-file="movie_catalogue.csv" data-rows="8"></div>
+</section>
+
+<section class="block" id="lab-section">
+  <h2>4 · 实验：对片库进行聚类</h2>
+  <p>下面的代码使用真正的 Python <strong>在你的浏览器中运行</strong>，无需安装。修改任意代码单元后再次运行，看看结果有什么变化。图表中的文字保持英文，因为浏览器版 Python 没有中文字体。</p>
+  <div class="lab-toolbar">
+    <button class="btn" id="run-all">▶ 运行全部代码</button>
+    <button class="btn ghost" id="restart">重启 Python</button>
+    <span id="py-status" data-state="idle">运行第一个代码单元时启动 Python</span>
+  </div>
+  <div id="lab"></div>
+</section>
+
+<section class="block" id="practice">
+  <h2>5 · 练习</h2>
+  <ol>
+    <li><strong>改变 k。</strong>试试 k = 5 和 k = 14。哪一个能为应用提供更有用的推荐行？为什么？</li>
+    <li><strong>随机性。</strong>改变 <code>KMeans</code> 中的 <code>random_state</code>。簇会变化吗？这说明了 k-means 的什么特点？</li>
+    <li><strong>给簇命名。</strong>根据热力图，为每个簇起一个简短、面向观众的名称，就像它在应用里显示的那样。</li>
+    <li><strong>不只是类型。</strong>提出 StreamFlix 可以用来聚类的另外两个特征，并说明只在簇内推荐的一个风险。</li>
+  </ol>
+  <div class="callout"><strong>讨论：</strong>你对这些簇的信任程度，足以改变数百万观众在首页看到的内容吗？你会先做什么测试？</div>
+</section>
+
+<section class="block" id="materials">
+  <h2>6 · 离线练习资料</h2>
+  <ul class="dl-list">
+    <li><span class="ext zip">ZIP</span><a href="../../../downloads/zh/05-clustering-movies.zip" download>模块 5 全部资料</a><span class="muted small">笔记本 + 数据 + 课件</span></li>
+    <li><span class="ext ipynb">IPYNB</span><a href="../../../downloads/zh/05-clustering-movies/05-clustering-movies.ipynb" download>实验笔记本（中文）</a></li>
+    <li><span class="ext csv">CSV</span><a href="../../../downloads/zh/05-clustering-movies/movie_catalogue.csv" download>movie_catalogue.csv</a></li>
+    <li><span class="ext pptx">PPTX</span><a href="../../../downloads/zh/05-clustering-movies/05-clustering-movies-slides.pptx" download>课件（中文）</a></li>
+  </ul>
+  <p class="small muted">第一次使用 Jupyter？请看<a href="../../setup.html">离线练习指南</a>。<a href="../04-svm-quality-of-care/index.html">← 模块 4 · 支持向量机与医疗质量</a> · <a href="../06-neural-networks-car-prices/index.html">模块 6 · 神经网络与二手车定价 →</a></p>
+</section>
+</main>
+<script src="../../../assets/js/data/movie_catalogue.js"></script>
+<script src="../../../modules/05-clustering-movies/cells.zh.js"></script>
+<script src="../../../assets/js/site.js"></script>
+<script src="../../../assets/js/runner.js"></script>
+</body>
+</html>

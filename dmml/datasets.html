@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datasets · Data Mining and Machine Learning</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="">
+<main class="wrap">
+  <h1>Datasets</h1>
+  <p class="muted">Modules 1, 2 and 5 use <strong>synthetic</strong> data, simulated to behave like real business data (recipes in <code>tools/generate_datasets.py</code>). Modules 3, 4 and 6 use published teaching datasets; their sources are listed below. Please cite them if you reuse the data.</p>
+
+  <section class="block">
+    <span class="tag">Module 1</span>
+    <h2>marketing_spend.csv</h2>
+    <p>Weekly sales and advertising spend for BrightMart's four regions, January 2023 to December 2025 (624 rows: 156 weeks × 4 regions).</p>
+    <div class="data-preview" data-file="marketing_spend.csv" data-rows="5"></div>
+    <p><a class="btn" href="data/marketing_spend.csv" download>Download CSV</a> <a class="btn ghost" href="modules/01-regression-marketing/index.html#data">Data dictionary</a></p>
+  </section>
+
+  <section class="block">
+    <span class="tag">Module 2</span>
+    <h2>telecom_churn.csv</h2>
+    <p>One row per ConnectCo subscriber (3,000 customers) with account details and whether they cancelled in the following 90 days.</p>
+    <div class="data-preview" data-file="telecom_churn.csv" data-rows="5"></div>
+    <p><a class="btn" href="data/telecom_churn.csv" download>Download CSV</a> <a class="btn ghost" href="modules/02-classification-churn/index.html#data">Data dictionary</a></p>
+  </section>
+  <section class="block">
+    <span class="tag">Module 3</span>
+    <h2>stevens.csv</h2>
+    <p>566 U.S. Supreme Court cases (1994 to 2001 terms) with Justice Stevens' vote to reverse or affirm. <span class="muted small">From MIT OpenCourseWare 15.071 <em>The Analytics Edge</em>, CC BY-NC-SA 4.0.</span></p>
+    <div class="data-preview" data-file="stevens.csv" data-rows="5"></div>
+    <p><a class="btn" href="data/stevens.csv" download>Download CSV</a> <a class="btn ghost" href="modules/03-trees-supreme-court/index.html#data">Data dictionary</a></p>
+  </section>
+
+  <section class="block">
+    <span class="tag">Module 4</span>
+    <h2>quality_of_care.csv</h2>
+    <p>131 diabetes patients' claims records with an expert label of poor or good care. <span class="muted small">From MIT OpenCourseWare 15.071 <em>The Analytics Edge</em>, CC BY-NC-SA 4.0.</span></p>
+    <div class="data-preview" data-file="quality_of_care.csv" data-rows="5"></div>
+    <p><a class="btn" href="data/quality_of_care.csv" download>Download CSV</a> <a class="btn ghost" href="modules/04-svm-quality-of-care/index.html#data">Data dictionary</a></p>
+  </section>
+
+  <section class="block">
+    <span class="tag">Module 5</span>
+    <h2>movie_catalogue.csv</h2>
+    <p>1,678 catalogue titles (with a few duplicates to clean) and 19 genre flags. <span class="muted small">Synthetic, in the layout of the MovieLens 100K movie file.</span></p>
+    <div class="data-preview" data-file="movie_catalogue.csv" data-rows="5"></div>
+    <p><a class="btn" href="data/movie_catalogue.csv" download>Download CSV</a> <a class="btn ghost" href="modules/05-clustering-movies/index.html#data">Data dictionary</a></p>
+  </section>
+
+  <section class="block">
+    <span class="tag">Module 6</span>
+    <h2>toyota_corolla.csv</h2>
+    <p>1,436 used Toyota Corollas sold by a Dutch dealer in 2004, with price, age, mileage and options. <span class="muted small">From <em>Data Mining for Business Analytics</em> (Shmueli et al., Wiley).</span></p>
+    <div class="data-preview" data-file="toyota_corolla.csv" data-rows="5"></div>
+    <p><a class="btn" href="data/toyota_corolla.csv" download>Download CSV</a> <a class="btn ghost" href="modules/06-neural-networks-car-prices/index.html#data">Data dictionary</a></p>
+  </section>
+
+</main>
+<script src="assets/js/data/marketing_spend.js"></script>
+<script src="assets/js/data/telecom_churn.js"></script>
+<script src="assets/js/data/stevens.js"></script>
+<script src="assets/js/data/quality_of_care.js"></script>
+<script src="assets/js/data/movie_catalogue.js"></script>
+<script src="assets/js/data/toyota_corolla.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

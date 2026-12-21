@@ -1,0 +1,549 @@
+<!DOCTYPE html><html><head>
+      <title>机器学习课程_python环境设定指南_windows版</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:////Users/alexfeng/.vscode/extensions/shd101wyy.markdown-preview-enhanced-0.8.24/crossnote/dependencies/katex/katex.min.css">
+      
+      
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-details{margin:0;padding:0;border:none}.markdown-preview .md-toc summary.md-toc-link-wrapper{cursor:pointer;list-style-position:outside}.markdown-preview .md-toc summary.md-toc-link-wrapper::marker{font-size:.85em}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='0']{margin-left:12px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='1']{margin-left:28px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='2']{margin-left:44px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='3']{margin-left:60px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='4']{margin-left:76px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='5']{margin-left:80px}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-details{margin:0;padding:0;border:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='0']{padding-left:0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='1']{padding-left:16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='2']{padding-left:32px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='3']{padding-left:48px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='4']{padding-left:64px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='5']{padding-left:80px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="机器学习课程-python-环境设定指南windows-版">机器学习课程 Python 环境设定指南：Windows 版 </h1>
+<blockquote>
+<p><strong>适用对象</strong>：修读中山大学管理学院开设的《数据挖掘与机器学习》课程的学生<br>
+<strong>目标</strong>：帮助你完成 Python 编程环境的安装与配置，确保能够运行课程所需的 Python 脚本和 Jupyter Notebook。<br>
+<strong>适用系统</strong>：Windows 10 / Windows 11 64 位系统<br>
+<strong>最后更新</strong>：2026年5月2日</p>
+</blockquote>
+<p>本指南会为课程创建一个独立的虚拟环境，避免影响你电脑上已有的 Anaconda、Miniconda、系统 Python 或其他 Python 环境（若有）。</p>
+<hr>
+<h2 id="重要提示">重要提示 </h2>
+<ul>
+<li>本课程推荐使用 <strong><a href="http://Python.org">Python.org</a> Python 3.11.x</strong>，新安装时推荐 <strong>Python 3.11.9 64-bit</strong>。</li>
+<li>本课程使用 Python 自带的 <code>venv</code> 创建虚拟环境，不使用 Anaconda / Miniconda / conda 创建课程环境。</li>
+<li>本课程环境名称默认使用：<code>ML_Course</code>。</li>
+<li>如果你的电脑上已经有同名环境，可以改用：<code>ML_Course_2026</code>。</li>
+<li>如果你使用 <code>ML_Course_2026</code>，后续命令中的 <code>ML_Course</code> 都需要相应替换为 <code>ML_Course_2026</code>。本文示例仍以 <code>ML_Course</code> 为例。</li>
+<li>本课程所有 Python 包安装命令都推荐使用：</li>
+</ul>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m pip ...
+</code></pre><ul>
+<li>不直接使用裸命令：</li>
+</ul>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>pip install ...
+</code></pre><ul>
+<li>本指南假设你已经安装 VS Code，并已安装 VS Code 的必要扩展，例如：Python、Jupyter、通义灵码（Lingma）等。
+<ul>
+<li>注意：这里是指 VS Code 的扩展，不是系统级 Python 包，也不是单独的“通义灵码”应用软件。</li>
+</ul>
+</li>
+<li>如果还没有安装 VS Code 或相关扩展，请先按照课程提供的 VS Code 安装指南完成。</li>
+</ul>
+<hr>
+<h2 id="1-打开普通-windows-命令提示符-cmd">1. 打开普通 Windows 命令提示符 cmd </h2>
+<p>本课程环境安装时，请使用 <strong>普通用户权限的 Windows 命令提示符 Command Prompt / cmd</strong>。</p>
+<p>推荐打开方式：</p>
+<ol>
+<li>
+<p>按键盘 “Win + R” 打开运行窗口。”Win“指的是 Windows 徽标键，通常在键盘左下角。</p>
+</li>
+<li>
+<p>输入：<code>cmd</code>， 然后按回车键 Enter。</p>
+</li>
+</ol>
+<p>打开后，命令行通常类似：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>C:\Users\你的用户名&gt;
+</code></pre><p>这里的 <code>你的用户名</code> 是一个占位符，请将 <code>你的用户名</code> 替换为该电脑上真实的用户名，下同。</p>
+<p>例如：</p>
+<blockquote>
+<p>C:\Users\zhangsan&gt;</p>
+</blockquote>
+<p>这是正常的，表示当前目录是你的用户目录。</p>
+<h3 id="注意不要使用以下终端安装环境">注意：不要使用以下终端安装环境 </h3>
+<p>本课程环境安装时，请不要使用下列方式：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Windows PowerShell
+Windows PowerShell (x86)
+Windows PowerShell ISE
+Windows PowerShell ISE (x86)
+Anaconda Powershell Prompt
+Anaconda Prompt
+以管理员身份运行的 cmd
+</code></pre><p>原因：</p>
+<ul>
+<li>PowerShell 激活虚拟环境时可能遇到执行策略问题。</li>
+<li>Anaconda / Miniconda 相关 Prompt 可能自动激活 conda <code>base</code> 环境。</li>
+<li>管理员权限可能让路径和权限问题更混乱。</li>
+<li>x86 版本可能引入 32 位路径混淆。</li>
+</ul>
+<h3 id="确认当前是普通-cmd">确认当前是普通 cmd </h3>
+<p>在刚打开的 cmd 中运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>echo %ComSpec%
+</code></pre><p>正常情况下应看到类似：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>C:\WINDOWS\system32\cmd.exe
+</code></pre><p>这说明你当前使用的是系统自带的<code>cmd</code>。</p>
+<p>如果命令行前面出现：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>(base)
+</code></pre><p>说明 conda 环境被自动激活了,这时你要注意了，请运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>conda deactivate
+</code></pre><p>如果运行一次后仍然有 <code>(base)</code>，就再运行一次，直到前面没有 <code>(base)</code>。</p>
+<p>目标状态大致应类似：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>C:\Users\你的用户名&gt;
+</code></pre><hr>
+<h2 id="2-检查是否已有可用的-python-311">2. 检查是否已有可用的 Python 3.11 </h2>
+<p>在普通 cmd 中逐行运行下列命令：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>where py
+py -0p
+py -3.11 --version
+where python
+python --version
+</code></pre><h3 id="情况-a已经有可用-python-311">情况 A：已经有可用 Python 3.11 </h3>
+<p>如果：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>py -3.11 --version
+</code></pre><p>显示类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Python 3.11.x
+</code></pre><p>说明你已经有可用的 Python 3.11，可以跳到 <code>安装 Microsoft Visual C++ Redistributable x64</code></p>
+<h3 id="情况-b没有-py-命令或者找不到-python-311">情况 B：没有 <code>py</code> 命令，或者找不到 Python 3.11 </h3>
+<p>如果出现：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>'py' is not recognized as an internal or external command
+</code></pre><p>或者：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>No installed Python found
+</code></pre><p>说明你的电脑上没有可用的 Python Launcher 或没有 Python 3.11。请按下一节安装<code>Python.org Python 3.11.9</code>。</p>
+<h3 id="情况-cpy--0p-显示-anaconda--miniconda">情况 C：<code>py -0p</code> 显示 Anaconda / Miniconda </h3>
+<p>你可能看到类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>-V:3.11 *        C:\Users\你的用户名\AppData\Local\Programs\Python\Python311\python.exe
+-V:ContinuumAnalytics/Anaconda39-64 C:\Users\你的用户名\miniconda3\python.exe
+</code></pre><p>这不一定是错误。</p>
+<p>只要命令<code>py -3.11 --version</code>能显示</p>
+<blockquote>
+<p>Python 3.11.x</p>
+</blockquote>
+<p>就说明你已经有可用的 Python 3.11，可以跳到 <code>安装 Microsoft Visual C++ Redistributable x64</code></p>
+<h3 id="情况-dwhere-python-只显示-windowsapps">情况 D：<code>where python</code> 只显示 WindowsApps </h3>
+<p>如果：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>where python
+</code></pre><p>只显示类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\AppData\Local\Microsoft\WindowsApps\python.exe
+</code></pre><p>不要使用这个 Python。它是 Windows 的 Microsoft Store alias / shim，不是本课程推荐使用的 <a href="http://Python.org">Python.org</a> Python。</p>
+<p>这时需要按下一节安装 <a href="http://Python.org">Python.org</a> Python 3.11.9。</p>
+<hr>
+<h2 id="3-安装-pythonorg-python-3119-64-bit">3. 安装 <a href="http://Python.org">Python.org</a> Python 3.11.9 64-bit </h2>
+<p>如果上一节已经确认 <code>py -3.11 --version</code> 能显示 Python 3.11.x，可以跳过本节。</p>
+<p>如果按照上面的步骤，发现需要安装合适的Python，请到 Python 官方页面下载 Python 3.11.9：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>https://www.python.org/ftp/python/3.11.9/
+</code></pre><p>下载 Windows 64 位安装包，其文件名通常类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>python-3.11.9-amd64.exe
+</code></pre><p><strong>注意：</strong> 如果你的电脑是 ARM 架构（你需要自行确定），请下载：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>python-3.11.9-arm64.exe
+</code></pre><p>注意amd64与arm64看上去很像，但后者是ARM架构CPU下使用的，你需要确认一下你的Windows PC是否是ARM架构的。</p>
+<p>下载完成后，双击安装包。在第一个安装界面，请勾选：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Add python.exe to PATH
+</code></pre><p>并保留或勾选（若有此选项）：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Install launcher for all users (recommended)
+</code></pre><p>然后点击：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Install Now
+</code></pre><p>如果弹出管理员权限确认，可以允许。这只是 Python 安装程序需要权限，不是让你用管理员 cmd 安装课程包。</p>
+<p>安装完成后，关闭旧 cmd，重新打开一个新的普通 cmd：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Win + R → cmd → Enter
+</code></pre><p>然后逐行运行下列命令：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>where py
+py -0p
+py -3.11 --version
+where python
+python --version
+</code></pre><p>理想情况下应看到：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>where py
+C:\Windows\py.exe
+</code></pre><p>以及：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>py -3.11 --version
+Python 3.11.9
+</code></pre><p>如果 <code>where python</code> 同时显示 <a href="http://Python.org">Python.org</a> 路径和 WindowsApps 路径，例如：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\AppData\Local\Programs\Python\Python311\python.exe
+C:\Users\你的用户名\AppData\Local\Microsoft\WindowsApps\python.exe
+</code></pre><p>这可以接受。只要第一行是我们想要的Python，且 <code>py -3.11 --version</code> 正常即可。</p>
+<hr>
+<h2 id="4-安装-microsoft-visual-c-redistributable-x64">4. 安装 Microsoft Visual C++ Redistributable x64 </h2>
+<p>Windows 下部分机器学习包需要 Microsoft Visual C++ 运行库，尤其是 TensorFlow、XGBoost 等。</p>
+<p>请安装：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Microsoft Visual C++ Redistributable v14 x64
+</code></pre><p>操作步骤：</p>
+<ol>
+<li>打开 Microsoft 官方页面：</li>
+</ol>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+</code></pre><ol start="2">
+<li>找到：</li>
+</ol>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Latest supported v14
+</code></pre><ol start="3">
+<li>
+<p>下载你电脑CPU对应架构的版本，通常为X64 版， 但不排除小部分Windows PC使用Arm架构，这时需要下载Arm64版本.<br>
+按你的实践情况选择 vc_redist.x64.exe 或者 vc_redist.arm64.exe</p>
+</li>
+<li>
+<p>双击运行。</p>
+</li>
+<li>
+<p>如果显示 <code>Install</code>，就安装。</p>
+</li>
+<li>
+<p>如果显示 <code>Repair</code>，说明已经装过，可以点击 <code>Repair</code> 修复一次。</p>
+</li>
+</ol>
+<p>本课程使用 64 位 Python，所以不要安装 X86 版本 （32位）。</p>
+<hr>
+<h2 id="5-创建课程虚拟环境">5. 创建课程虚拟环境 </h2>
+<p>在普通 cmd 中，先回到用户目录：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>cd %USERPROFILE%
+</code></pre><p>创建课程虚拟环境：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>py -3.11 -m venv ML_Course
+</code></pre><p>如果提示 <code>ML_Course</code> 已经存在，不要急着删除。你可以改用新名字：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>py -3.11 -m venv ML_Course_2026
+</code></pre><p>本文后续仍以 <code>ML_Course</code> 为例。如果你使用 <code>ML_Course_2026</code>，请把后续命令中的 <code>ML_Course</code> 替换成 <code>ML_Course_2026</code>。</p>
+<p>激活课程环境：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>ML_Course\Scripts\activate.bat
+</code></pre><p>激活成功后，命令行前面通常会出现：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>(ML_Course)
+</code></pre><p>例如：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>(ML_Course) C:\Users\你的用户名&gt;
+</code></pre><hr>
+<h2 id="6-检查当前-python-和-pip-是否来自课程环境">6. 检查当前 Python 和 pip 是否来自课程环境 </h2>
+<p>确认环境已经激活后，逐行运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python --version
+where python
+python -m pip --version
+</code></pre><p>正确情况应类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Python 3.11.9
+</code></pre><p>并且：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>where python
+</code></pre><p>第一行应类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course\Scripts\python.exe
+</code></pre><p><code>python -m pip --version</code> 的输出路径应包含：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course\Lib\site-packages\pip
+</code></pre><p>只要满足这些，就说明当前 <code>python</code> 和 <code>pip</code> 都来自课程虚拟环境。</p>
+<p>如果 <code>where python</code> 的第一行不是：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>...\ML_Course\Scripts\python.exe
+</code></pre><p>说明虚拟环境没有正确激活。请不要继续安装包，应重新运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>cd %USERPROFILE%
+ML_Course\Scripts\activate.bat
+</code></pre><h3 id="不要主动升级-pip">不要主动升级 pip </h3>
+<p>课程教学团队没有明确要求，请不要运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m pip install --upgrade pip
+</code></pre><p>也不要运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>pip install --upgrade pip
+</code></pre><p>课程安装默认使用当前 venv 自带的 pip。</p>
+<hr>
+<h2 id="7-安装基础机器学习包">7. 安装基础机器学习包 </h2>
+<p>确认当前命令行前面仍有：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>(ML_Course)
+</code></pre><p>即我们创建的环境是激活的。然后先安装基础机器学习包：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple "numpy&lt;2" matplotlib pandas scikit-learn scipy wordcloud xgboost seaborn statsmodels ipykernel openpyxl
+</code></pre><p>注意：Windows cmd 中必须写成带引号的格式<code>"numpy&lt;2"</code>，不能直接写成<code>numpy&lt;2</code>, 因为 <code>&lt;</code> 在 cmd 中会被当成输入重定向符号。</p>
+<p>如果清华镜像安装失败，可以改用官方 PyPI：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m pip install "numpy&lt;2" matplotlib pandas scikit-learn scipy wordcloud xgboost seaborn statsmodels ipykernel openpyxl
+</code></pre><p>安装完成后，运行基础包导入测试：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -c "import numpy, matplotlib, pandas, sklearn, scipy, wordcloud, xgboost, seaborn, statsmodels, ipykernel, openpyxl; print('basic packages OK')"
+</code></pre><p>如果看到没有报错，且输出：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>basic packages OK
+</code></pre><p>说明基础包安装成功。</p>
+<hr>
+<h2 id="8-安装-tensorflow">8. 安装 TensorFlow </h2>
+<p>继续保持课程环境激活状态：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>(ML_Course) C:\Users\你的用户名&gt;
+</code></pre><p>安装 TensorFlow：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple tensorflow
+</code></pre><p>如果清华镜像失败，改用官方 PyPI：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m pip install tensorflow
+</code></pre><p>安装完成后测试：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -c "import tensorflow as tf; print('tensorflow version:', tf.__version__); print(tf.reduce_sum(tf.random.normal([100, 100])))"
+</code></pre><p>如果最后能看到类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>tensorflow version: 2.x.x
+tf.Tensor(...)
+</code></pre><p>说明 TensorFlow 测试通过。</p>
+<h3 id="关于-tensorflow-的-onednn--cpu-提示">关于 TensorFlow 的 oneDNN / CPU 提示 </h3>
+<p>测试 TensorFlow 时，你可能看到类似字眼：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>oneDNN custom operations are on
+This TensorFlow binary is optimized to use available CPU instructions
+WARNING: All log messages before absl::InitializeLog()...
+</code></pre><p>这些通常不是错误。</p>
+<p>判断 TensorFlow 是否通过，看三点：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>1. 能显示 tensorflow version
+2. 能输出 tf.Tensor(...)
+3. 没有 Traceback
+</code></pre><p>如果满足以上三点，就可以继续。</p>
+<hr>
+<h2 id="9-安装-pytorch-和-torchvisioncpu-only">9. 安装 PyTorch 和 torchvision（CPU-only） </h2>
+<p>本课程 Windows 版官方 baseline 使用 CPU-only，不要求配置 CUDA/GPU。</p>
+<p>安装 PyTorch 和 torchvision：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+</code></pre><p>安装完成后测试：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -c "import torch, torchvision; print('torch version:', torch.__version__); print('torchvision version:', torchvision.__version__); print(torch.rand(3, 3)); print('CUDA available:', torch.cuda.is_available())"
+</code></pre><p>如果看到类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>torch version: ...
+torchvision version: ...
+tensor(...)
+CUDA available: False
+</code></pre><p>说明测试通过。</p>
+<p>其中：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>CUDA available: False
+</code></pre><p>是正常的，因为本课程环境不要求 GPU。</p>
+<hr>
+<h2 id="10-完整导入测试">10. 完整导入测试 </h2>
+<p>TensorFlow 和 PyTorch 都安装完成后，运行完整导入测试：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -c "import numpy, matplotlib, pandas, sklearn, scipy, wordcloud, xgboost, seaborn, statsmodels, ipykernel, openpyxl, tensorflow, torch, torchvision; print('ALL COURSE PACKAGES OK')"
+</code></pre><p>如果最后看到：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>ALL COURSE PACKAGES OK
+</code></pre><p>且没有 <code>Traceback</code>，说明课程 Python 包安装成功。</p>
+<p>如果过程中出现 TensorFlow 的 oneDNN / CPU 提示，但最后仍出现：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>ALL COURSE PACKAGES OK
+</code></pre><p>也算通过。</p>
+<hr>
+<h2 id="11-注册-jupyter-notebook-内核">11. 注册 Jupyter Notebook 内核 </h2>
+<p>确保课程环境仍然处于激活状态：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>(ML_Course) C:\Users\你的用户名&gt;
+</code></pre><p>注册 Jupyter kernel：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m ipykernel install --user --name Py3.11_ML_Course --display-name "Py3.11_ML_Course"
+</code></pre><p>成功后通常会看到类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Installed kernelspec Py3.11_ML_Course in ...
+</code></pre><p>检查 kernel 是否存在：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>jupyter kernelspec list
+</code></pre><p>如果 <code>jupyter</code> 命令不可用，运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m jupyter kernelspec list
+</code></pre><p>你应能看到类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>py3.11_ml_course    C:\Users\你的用户名\AppData\Roaming\jupyter\kernels\py3.11_ml_course
+</code></pre><p>如果同时看到其他 kernel，例如：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>python3
+base
+conda
+</code></pre><p>不一定是错误。后面在 VS Code 里请选择：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Py3.11_ML_Course
+</code></pre><hr>
+<h2 id="12-在-vs-code-中使用课程环境">12. 在 VS Code 中使用课程环境 </h2>
+<h3 id="121-打开正确的课程文件夹">12.1 打开正确的课程文件夹 </h3>
+<p>请先建立或选择一个课程文件夹，例如：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course_Files
+</code></pre><p>在 VS Code 中打开这个课程文件夹：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>File → Open Folder... → 选择 C:\Users\你的用户名\ML_Course_Files
+</code></pre><p>不要打开：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>VS Code 安装目录
+Python 安装目录
+ML_Course 虚拟环境目录本身
+Anaconda / Miniconda 目录
+</code></pre><p>也就是说，不要把下面这些目录作为课程工作目录：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\AppData\Local\Programs\Microsoft VS Code
+C:\Users\你的用户名\AppData\Local\Programs\Python\Python311
+C:\Users\你的用户名\ML_Course
+C:\Users\你的用户名\miniconda3
+</code></pre><h3 id="122-选择-notebook-kernel">12.2 选择 Notebook Kernel </h3>
+<p>在 VS Code 中打开 <code>.ipynb</code> notebook 文件。</p>
+<p>点击右上角 kernel 选择器，优先选择：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Py3.11_ML_Course
+</code></pre><p>如果看到：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>ML_Course (Python 3.11.9)
+</code></pre><p>也可以使用。</p>
+<p>不要随便选择名字不明确的 kernel，例如：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>python3
+base
+conda
+Anaconda
+Python 3.x
+WindowsApps Python
+</code></pre><h3 id="123-在-notebook-中测试-kernel">12.3 在 notebook 中测试 kernel </h3>
+<p>在 notebook 新建一个 code cell，运行：</p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token keyword keyword-import">import</span> sys
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span>sys<span class="token punctuation">.</span>executable<span class="token punctuation">)</span>
+</code></pre><p>正确输出应类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course\Scripts\python.exe
+</code></pre><p>然后运行完整 notebook 测试：</p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token keyword keyword-import">import</span> sys
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span>sys<span class="token punctuation">.</span>executable<span class="token punctuation">)</span>
+
+<span class="token keyword keyword-import">import</span> numpy <span class="token keyword keyword-as">as</span> np
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span><span class="token string">"numpy"</span><span class="token punctuation">,</span> np<span class="token punctuation">.</span>__version__<span class="token punctuation">)</span>
+
+<span class="token keyword keyword-import">import</span> matplotlib
+<span class="token keyword keyword-import">import</span> pandas
+<span class="token keyword keyword-import">import</span> sklearn
+<span class="token keyword keyword-import">import</span> scipy
+<span class="token keyword keyword-import">import</span> wordcloud
+<span class="token keyword keyword-import">import</span> xgboost
+<span class="token keyword keyword-import">import</span> seaborn
+<span class="token keyword keyword-import">import</span> statsmodels
+<span class="token keyword keyword-import">import</span> ipykernel
+<span class="token keyword keyword-import">import</span> openpyxl
+
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span><span class="token string">"basic packages OK"</span><span class="token punctuation">)</span>
+
+<span class="token keyword keyword-import">import</span> tensorflow <span class="token keyword keyword-as">as</span> tf
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span><span class="token string">"tensorflow"</span><span class="token punctuation">,</span> tf<span class="token punctuation">.</span>__version__<span class="token punctuation">)</span>
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span>tf<span class="token punctuation">.</span>constant<span class="token punctuation">(</span><span class="token punctuation">[</span><span class="token punctuation">[</span><span class="token number">1</span><span class="token punctuation">,</span> <span class="token number">2</span><span class="token punctuation">]</span><span class="token punctuation">,</span> <span class="token punctuation">[</span><span class="token number">3</span><span class="token punctuation">,</span> <span class="token number">4</span><span class="token punctuation">]</span><span class="token punctuation">]</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+
+<span class="token keyword keyword-import">import</span> torch
+<span class="token keyword keyword-import">import</span> torchvision
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span><span class="token string">"torch"</span><span class="token punctuation">,</span> torch<span class="token punctuation">.</span>__version__<span class="token punctuation">)</span>
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span><span class="token string">"torchvision"</span><span class="token punctuation">,</span> torchvision<span class="token punctuation">.</span>__version__<span class="token punctuation">)</span>
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span>torch<span class="token punctuation">.</span>rand<span class="token punctuation">(</span><span class="token number">2</span><span class="token punctuation">,</span> <span class="token number">3</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span><span class="token string">"VS CODE NOTEBOOK KERNEL OK"</span><span class="token punctuation">)</span>
+</code></pre><p>如果最后看到：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>VS CODE NOTEBOOK KERNEL OK
+</code></pre><p>说明 VS Code notebook 已经正确使用课程环境。</p>
+<hr>
+<h2 id="13-注意vs-code-的-terminal-和-notebook-kernel-是两回事">13. 注意：VS Code 的 Terminal 和 Notebook Kernel 是两回事 </h2>
+<p>VS Code 里的 notebook kernel 正确，不代表 VS Code terminal 也自动使用同一个 Python。</p>
+<p>如果你在 VS Code 中打开：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Terminal → New Terminal
+</code></pre><p>看到前面有：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>(base)
+</code></pre><p>或者运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -c "import sys; print(sys.executable)"
+</code></pre><p>发现不是课程环境路径：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course\Scripts\python.exe
+</code></pre><p>这是正常现象，特别是如果你的电脑上安装了 Anaconda 或 Miniconda，更可能默认进入 <code>base</code> 环境。</p>
+<p>如果需要在 VS Code terminal 中运行课程命令，请先手动激活课程环境：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>cd %USERPROFILE%
+ML_Course\Scripts\activate.bat
+</code></pre><p>然后检查：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -c "import sys; print(sys.executable)"
+</code></pre><p>必须看到类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course\Scripts\python.exe
+</code></pre><p>当你想退出课程环境，可以运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>deactivate
+</code></pre><p>这时前面的 <code>(ML_Course)</code> 标识会消失，说明已经退出课程环境。</p>
+<hr>
+<h2 id="14-常见问题">14. 常见问题 </h2>
+<h3 id="141-py-不是内部或外部命令">14.1 <code>py</code> 不是内部或外部命令 </h3>
+<p>如果看到：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>'py' is not recognized as an internal or external command
+</code></pre><p>说明没有安装 Python Launcher，或者 <a href="http://Python.org">Python.org</a> Python 安装不完整。</p>
+<p>请重新安装 <a href="http://Python.org">Python.org</a> Python 3.11.9 64-bit，并确认安装时勾选：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Install launcher for all users (recommended)
+Add python.exe to PATH
+</code></pre><h3 id="142-where-python-显示-windowsapps">14.2 <code>where python</code> 显示 WindowsApps </h3>
+<p>如果：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>where python
+</code></pre><p>只显示：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\AppData\Local\Microsoft\WindowsApps\python.exe
+</code></pre><p>不要使用它。请安装 <a href="http://Python.org">Python.org</a> Python 3.11.9，然后优先使用：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>py -3.11
+</code></pre><h3 id="143-py--0p-显示-anaconda--miniconda">14.3 <code>py -0p</code> 显示 Anaconda / Miniconda </h3>
+<p>这不一定是错误。</p>
+<p>只要：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>py -3.11 --version
+</code></pre><p>能显示 Python 3.11.x，就可以继续。</p>
+<p>后续创建环境时使用：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>py -3.11 -m venv ML_Course
+</code></pre><p>不要用 conda 创建课程环境。</p>
+<h3 id="144-激活后-where-python-第一行不是-ml_course">14.4 激活后 <code>where python</code> 第一行不是 ML_Course </h3>
+<p>如果激活后：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>where python
+</code></pre><p>第一行不是：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course\Scripts\python.exe
+</code></pre><p>说明虚拟环境没有正确激活。请重新运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>cd %USERPROFILE%
+ML_Course\Scripts\activate.bat
+</code></pre><h3 id="145-tensorflow-显示-onednn--cpu-instruction-提示">14.5 TensorFlow 显示 oneDNN / CPU instruction 提示 </h3>
+<p>这通常不是错误。</p>
+<p>只要最后能显示 TensorFlow 版本号，并能输出 <code>tf.Tensor(...)</code>，且没有 <code>Traceback</code>，就算通过。</p>
+<h3 id="146-pytorch-显示-cuda-available-false">14.6 PyTorch 显示 <code>CUDA available: False</code> </h3>
+<p>这是正常的。</p>
+<p>本课程 Windows 官方 baseline 是 CPU-only，不要求配置 CUDA/GPU。</p>
+<h3 id="147-vs-code-报-isort-clientserver-crashed">14.7 VS Code 报 isort client/server crashed </h3>
+<p>如果 VS Code 弹出类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>isort client crashed
+isort server crashed
+</code></pre><p>通常不是课程 Python 环境失败。</p>
+<p>isort 只是整理 Python import 顺序的工具，本课程不依赖它。</p>
+<p>可以在 VS Code 左侧 Extensions 中搜索：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>isort
+</code></pre><p>然后选择：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Disable
+</code></pre><p>或：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Disable (Workspace)
+</code></pre><p>之后重新打开 notebook，再选择课程 kernel 测试。</p>
+<h3 id="148-vs-code-打开了错误目录">14.8 VS Code 打开了错误目录 </h3>
+<p>如果 VS Code 把下面目录当作 workspace：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\AppData\Local\Programs\Microsoft VS Code
+</code></pre><p>这是错误的。</p>
+<p>请关闭 VS Code，然后重新打开课程文件夹，例如：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course_Files
+</code></pre><hr>
+<h2 id="15-不要做的事情">15. 不要做的事情 </h2>
+<ul>
+<li>不要把课程包安装到系统 Python、conda <code>base</code> 环境或已有项目环境中。</li>
+<li>不要使用 Anaconda Prompt 或 Anaconda Powershell Prompt 安装本课程环境。</li>
+<li>不要使用 PowerShell 作为本课程安装的默认终端。</li>
+<li>不要用管理员权限的 cmd 安装课程包。</li>
+<li>不要直接运行：</li>
+</ul>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>pip install ...
+</code></pre><ul>
+<li>不要随意运行：</li>
+</ul>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -m pip install --upgrade pip
+</code></pre><p>除非教学团队明确要求，或安装过程明确提示必须升级。</p>
+<ul>
+<li>不要用 conda 安装 TensorFlow / PyTorch 作为本课程官方环境。</li>
+<li>不要为本课程配置 CUDA / GPU。高级用户可以自行配置，但课程官方 baseline 不负责排查 GPU 环境问题。</li>
+<li>不要删除、修改或移动 <code>ML_Course</code> 文件夹，除非你明确知道自己在做什么。</li>
+</ul>
+<hr>
+<h2 id="16-关于结果复现的小提醒">16. 关于结果复现的小提醒 </h2>
+<p>不同电脑的 CPU、线程数、包版本和随机种子可能不同，同一段机器学习代码在不同电脑上可能出现很小的数值差异。</p>
+<p>课堂案例中，这通常不影响结论。</p>
+<p>TensorFlow 在 Windows CPU 下可能启用 oneDNN 优化，不同机器之间出现极小数值差异是正常现象。</p>
+<hr>
+<h2 id="17-最终成功标准">17. 最终成功标准 </h2>
+<p>你的设置成功需要满足两个条件。</p>
+<h3 id="171-cmd-中成功">17.1 cmd 中成功 </h3>
+<p>在普通 cmd 中激活课程环境：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>cd %USERPROFILE%
+ML_Course\Scripts\activate.bat
+</code></pre><p>然后运行：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -c "import sys; print(sys.executable)"
+</code></pre><p>输出应类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course\Scripts\python.exe
+</code></pre><p>并且完整导入测试：</p>
+<pre data-role="codeBlock" data-info="bat" class="language-bat bat"><code>python -c "import numpy, matplotlib, pandas, sklearn, scipy, wordcloud, xgboost, seaborn, statsmodels, ipykernel, openpyxl, tensorflow, torch, torchvision; print('ALL COURSE PACKAGES OK')"
+</code></pre><p>最后显示：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>ALL COURSE PACKAGES OK
+</code></pre><h3 id="172-vs-code-notebook-中成功">17.2 VS Code Notebook 中成功 </h3>
+<p>notebook kernel 选择：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Py3.11_ML_Course
+</code></pre><p>运行：</p>
+<pre data-role="codeBlock" data-info="python" class="language-python python"><code><span class="token keyword keyword-import">import</span> sys
+<span class="token keyword keyword-print">print</span><span class="token punctuation">(</span>sys<span class="token punctuation">.</span>executable<span class="token punctuation">)</span>
+</code></pre><p>输出应类似：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>C:\Users\你的用户名\ML_Course\Scripts\python.exe
+</code></pre><p>并且 notebook 导入测试显示：</p>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>VS CODE NOTEBOOK KERNEL OK
+</code></pre><p>完成以上步骤后，课程 Python 开发环境即配置完成。</p>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>

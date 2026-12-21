@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI商业分析实践 · 数据挖掘与机器学习</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../" data-lang="zh">
+<script src="../../practice/config.js"></script><!-- Instructor: set the data link in practice/config.js -->
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">第六章 · 企业真实项目</div>
+    <h1>AI商业分析实践</h1>
+    <p>课程最后一部分，各小组从五个企业真实项目中选择一个。项目数据来自京东、网易云音乐、Intel、Amazon 与日日顺物流为 M&amp;SOM 数据驱动研究挑战赛等公开的运营数据。每个项目都要求把一项管理决策转写为机器学习问题，完成可复现的分析，并给出能落地的决策建议。</p>
+  </div>
+</div>
+<main class="wrap">
+  <h2>项目怎么进行</h2>
+  <ol class="pr-steps" style="margin-bottom:28px"><li><strong>选择项目</strong>阅读下面五个项目的介绍和指导书，以小组为单位五选一。</li><li><strong>获取数据</strong>通过下方的数据链接下载项目数据，仅限本课程使用。</li><li><strong>三次检查点</strong>第 10、12、14 次课分别检查数据理解与基线、改进实验、决策建议初稿。</li><li><strong>提交与答辩</strong>第 16 次课提交可复现 Notebook 与报告，并进行 15 分钟答辩。</li></ol>
+
+  <h2>五个项目</h2>
+  <div class="pr-grid">
+    <article class="pr-card">
+      <span><span class="tag">项目 1</span><span class="tag grey">京东</span></span>
+      <h3>平台促销与履约联动：从点击到订单的需求响应</h3>
+      <p class="muted">基于京东一个月的交易数据，估计各类促销真正带来的增量毛利，并把 SKU 级需求预测与各仓的备货决策联系起来。</p>
+      <dl>
+        <dt>数据</dt><dd>2018 年 3 月 · 250 万用户 · 486,928 笔订单 · 31,868 个 SKU</dd>
+        <dt>方法</dt><dd>转化模型、面板固定效应、双重差分或倾向得分、LightGBM 需求预测</dd>
+        <dt>交付</dt><dd>价格弹性区间表、促销与分仓补货建议、一页决策备忘录</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../../downloads/zh/ai_ba_practice/project1.pdf" download>项目指导书（PDF）</a><a class="btn ghost" href="../../downloads/ai_ba_practice/project1_en.pdf" download lang="en">English</a></div>
+    </article>
+    <article class="pr-card">
+      <span><span class="tag">项目 2</span><span class="tag grey">网易云音乐</span></span>
+      <h3>曝光与反馈的双边优化：云村推荐位的流量分配</h3>
+      <p class="muted">5,775 万次曝光逐条记录了推荐位位置。先把“位置好”和“内容好”区分开，再设计兼顾当期点击与长期创作者供给的流量策略。</p>
+      <dl>
+        <dt>数据</dt><dd>2019 年 11 月 · 209 万用户 · 252,955 张内容卡 · 90,534 位创作者</dd>
+        <dt>方法</dt><dd>逻辑回归与 GBDT 排序、NDCG、逆倾向加权、Uplift 与生存分析</dd>
+        <dt>交付</dt><dd>位置偏差诊断报告、策略对比表、冷启动流量建议</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../../downloads/zh/ai_ba_practice/project2.pdf" download>项目指导书（PDF）</a><a class="btn ghost" href="../../downloads/ai_ba_practice/project2_en.pdf" download lang="en">English</a></div>
+    </article>
+    <article class="pr-card">
+      <span><span class="tag">项目 3</span><span class="tag grey">Intel</span></span>
+      <h3>预测偏差诊断与代际组合：五个分销中心的周度需求</h3>
+      <p class="muted">五个分销中心、86 个微处理器 SKU 的周度预测平均高估需求两倍以上。找出偏差来源，完成偏差校正与层次协调，并提出配额与校准规则。</p>
+      <dl>
+        <dt>数据</dt><dd>187 周 · 5 个分销中心 · 86 个 SKU · 26,114 条周度记录</dd>
+        <dt>方法</dt><dd>MPE 与 WMAPE、偏差校正、层次预测协调、ARIMAX、异常检测</dd>
+        <dt>交付</dt><dd>偏差分解表、含敏感性分析的成本比较、制度建议</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../../downloads/zh/ai_ba_practice/project3.pdf" download>项目指导书（PDF）</a><a class="btn ghost" href="../../downloads/ai_ba_practice/project3_en.pdf" download lang="en">English</a></div>
+    </article>
+    <article class="pr-card">
+      <span><span class="tag">项目 4</span><span class="tag grey">Amazon</span></span>
+      <h3>学习“老司机”的停靠顺序：最后一公里路径排序</h3>
+      <p class="muted">以 9,184 条带质量评级的真实配送路线为样本，学习经验丰富的司机如何安排停靠顺序，在时间窗与载重约束下保证可执行，并与运筹学启发式方法比较。</p>
+      <dl>
+        <dt>数据</dt><dd>2018 年 · 5 个都会区 · 9,184 条路线 · 平均每条约 148 个停靠点</dd>
+        <dt>方法</dt><dd>路径启发式、序列到序列或学习排序、自适应大邻域搜索</dd>
+        <dt>交付</dt><dd>留出城市上的基线对比、可行性校验模块、600 字论证短文</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../../downloads/zh/ai_ba_practice/project4.pdf" download>项目指导书（PDF）</a><a class="btn ghost" href="../../downloads/ai_ba_practice/project4_en.pdf" download lang="en">English</a></div>
+    </article>
+    <article class="pr-card">
+      <span><span class="tag">项目 5</span><span class="tag grey">日日顺物流</span></span>
+      <h3>送装一体的时效承诺：家电物流网络的调拨与预约</h3>
+      <p class="muted">约 72% 的家电订单晚于系统估计时间送达，但只有 0.52% 真正错过与消费者约定的时间。重建订单作业节点，用分位数方法预测时长，并在网点产能约束下设定区域承诺档位。</p>
+      <dl>
+        <dt>数据</dt><dd>2018 年 10 月至 2019 年 9 月 · 1,470 万订单 · 103 个仓 · 6,000 余个网点</dd>
+        <dt>方法</dt><dd>分位数回归、不平衡分类（PR-AUC）、生存分析、混合整数规划</dd>
+        <dt>交付</dt><dd>分区域承诺档位测算表、网点瓶颈清单、三角权衡报告</dd>
+      </dl>
+      <div class="actions"><a class="btn" href="../../downloads/zh/ai_ba_practice/project5.pdf" download>项目指导书（PDF）</a><a class="btn ghost" href="../../downloads/ai_ba_practice/project5_en.pdf" download lang="en">English</a></div>
+    </article>
+  </div>
+
+  <section class="block" id="data">
+    <h2>项目数据</h2>
+    <div class="pr-data" id="pr-data"><span class="placeholder">数据下载链接待公布。</span></div>
+    <p class="muted small" style="margin-bottom:0">数据为企业公开竞赛数据的教学子集，仅限本课程使用，不得外传或上传至外部平台。</p>
+  </section>
+
+  <section class="block" id="rubric">
+    <h2>评分标准</h2>
+    <p>期末小组大作业的要求、提交材料结构和评分细则。</p>
+    <p style="margin-bottom:0"><a class="btn" href="../../downloads/zh/ai_ba_practice/coursework.html">查看评分标准</a> <a class="btn ghost" href="../../downloads/ai_ba_practice/coursework_en.html">English version</a></p>
+  </section>
+</main>
+<script>
+  (function () {
+    var c = window.PRACTICE || {}, box = document.getElementById("pr-data");
+    var url = String(c.dataUrl || "").trim();
+    if (!/^https?:\/\//i.test(url)) return;
+    box.textContent = "";
+    var a = document.createElement("a");
+    a.className = "btn"; a.href = url; a.target = "_blank"; a.rel = "noopener";
+    a.textContent = "下载项目数据 ↗";
+    box.appendChild(a);
+    var note = String(c.dataNoteZh || "").trim();
+    if (note) { var s = document.createElement("span"); s.className = "muted"; s.textContent = note; box.appendChild(s); }
+  })();
+</script>
+<script src="../../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 6: Neural Networks for Used-Car Pricing</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-root="../../">
+<div class="module-head wrap">
+  <div class="eyebrow muted">Module 6 · Supervised learning: neural networks · about 3 hours</div>
+  <h1>Neural Networks for Used-Car Pricing</h1>
+  <p class="muted">By the end you can prepare data for a neural network, train and tune a multi-layer perceptron, read its learning curve, and decide whether it beats a simple benchmark enough to justify its complexity.</p>
+</div>
+<nav class="section-tabs"><div class="wrap">
+  <a href="#learn">1 · Learn</a><a href="#case">2 · Case</a><a href="#data">3 · Data</a><a href="#lab-section">4 · Lab</a><a href="#practice">5 · Practice</a><a href="#materials">6 · Materials</a>
+</div></nav>
+<main class="wrap">
+
+<section class="block" id="learn">
+  <h2>1 · Learn: neural networks</h2>
+  <p>A <strong>neural network</strong> is built from simple units called neurons. Each neuron takes a weighted sum of its inputs and passes it through an <strong>activation function</strong> such as tanh or ReLU. Neurons are arranged in <strong>layers</strong>: an input layer (the features), one or more <strong>hidden layers</strong>, and an output layer (here, the predicted price).</p>
+  <div class="formula">neuron output = activation( w<sub>1</sub>·x<sub>1</sub> + w<sub>2</sub>·x<sub>2</sub> + … + b )</div>
+  <p>With hidden layers, the network can learn curved relationships and interactions, such as mileage mattering more for older cars, that linear regression misses. It learns its weights by <strong>gradient descent</strong>: predict, measure the error, nudge every weight slightly in the direction that reduces the error, and repeat over many <strong>epochs</strong>.</p>
+  <p>The flexibility comes at a price. Networks need scaled inputs, have many settings to tune, can overfit small datasets, and are hard to explain. Deep learning, with many layers trained on images, text or sequences, builds on exactly these ideas.</p>
+  <h3>Key ideas</h3>
+  <div class="grid">
+    <div class="card"><h3>Learning curve</h3><p>Plot training loss by epoch. If it is still falling, train longer; if validation loss rises, you are overfitting.</p></div>
+    <div class="card"><h3>Regularization</h3><p>A penalty on large weights (alpha) and early stopping keep the network from memorizing the training data.</p></div>
+    <div class="card"><h3>Benchmark</h3><p>Always compare with linear regression. A complex model must earn its place with clearly better results.</p></div>
+  </div>
+</section>
+
+<section class="block" id="case">
+  <h2>2 · Case: pricing trade-ins at a Toyota dealer</h2>
+  <div class="two-col">
+    <div>
+      <p>A Toyota dealer in the Netherlands buys used Corollas from customers and resells them. Pricing is done by experienced salespeople, but prices vary from person to person and new staff take months to learn.</p>
+      <p>The owner has records of 1,436 Corollas sold in 2004, with each car's age, mileage, engine, options and final price. The question: <em>can a model suggest a fair price for any car that comes in, and is a neural network better at this than a simple regression?</em></p>
+    </div>
+    <div>
+      <h3>Stakeholders</h3>
+      <ul>
+        <li><strong>Owner:</strong> wants consistent prices and better margins.</li>
+        <li><strong>Salespeople:</strong> need a number they can justify to customers.</li>
+        <li><strong>Customers:</strong> want a fair offer for their trade-in.</li>
+      </ul>
+      <h3>Questions to keep in mind</h3>
+      <ul>
+        <li>Is a €50 improvement in average error worth a model nobody can explain?</li>
+        <li>Will a model trained on 2004 sales still work today?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="data">
+  <h2>3 · Data: <code>toyota_corolla.csv</code></h2>
+  <p>1,436 used Toyota Corollas sold by a Dutch dealer in 2004, with 39 columns. The lab uses the 15 features below; the rest are available for your own experiments.</p>
+  <div class="table-scroll"><table class="dict">
+    <thead><tr><th>Column</th><th>Type</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>Price</td><td>number</td><td><strong>Target:</strong> selling price, euros</td></tr>
+      <tr><td>Age_08_04</td><td>months</td><td>Age of the car in August 2004</td></tr>
+      <tr><td>KM</td><td>number</td><td>Kilometers driven</td></tr>
+      <tr><td>Fuel_Type</td><td>category</td><td>Petrol, Diesel or CNG</td></tr>
+      <tr><td>HP</td><td>number</td><td>Horsepower</td></tr>
+      <tr><td>Automatic</td><td>0/1</td><td>1 if automatic transmission</td></tr>
+      <tr><td>Doors</td><td>count</td><td>Number of doors</td></tr>
+      <tr><td>Quarterly_Tax</td><td>number</td><td>Road tax per quarter, euros</td></tr>
+      <tr><td>Mfr_Guarantee</td><td>0/1</td><td>1 if the manufacturer's guarantee is still valid</td></tr>
+      <tr><td>Guarantee_Period</td><td>months</td><td>Length of the dealer's guarantee</td></tr>
+      <tr><td>Airco, Automatic_airco</td><td>0/1</td><td>Air conditioning, automatic climate control</td></tr>
+      <tr><td>CD_Player, Powered_Windows</td><td>0/1</td><td>Options fitted</td></tr>
+      <tr><td>Sport_Model, Tow_Bar</td><td>0/1</td><td>Sport version, tow bar fitted</td></tr>
+      <tr><td>Model, Color, Weight, …</td><td>various</td><td>Other columns not used in the lab</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted"><strong>Source:</strong> Companion data of Shmueli, Bruce, Gedeck and Patel, <em>Data Mining for Business Analytics</em> (Wiley). Non-ASCII spaces in model names were removed.</p>
+  <h3>Preview</h3>
+  <div class="data-preview" data-file="toyota_corolla.csv" data-rows="8"></div>
+</section>
+
+<section class="block" id="lab-section">
+  <h2>4 · Lab: train and tune a neural network</h2>
+  <p>The code below runs <strong>in your browser</strong> using real Python. Edit any cell and run it again to see what changes.</p>
+  <div class="lab-toolbar">
+    <button class="btn" id="run-all">▶ Run all cells</button>
+    <button class="btn ghost" id="restart">Restart Python</button>
+    <span id="py-status" data-state="idle">Python starts when you run your first cell</span>
+  </div>
+  <div id="lab"></div>
+</section>
+
+<section class="block" id="practice">
+  <h2>5 · Practice</h2>
+  <ol>
+    <li><strong>Network size.</strong> Try <code>hidden_layer_sizes</code> of <code>(2,)</code>, <code>(16, 8)</code> and <code>(64, 32, 16)</code>. Plot test MAE against size. Is bigger always better?</li>
+    <li><strong>No log transform.</strong> Predict <code>cars["Price"]</code> directly and retrain. What happens to errors on expensive cars?</li>
+    <li><strong>More features.</strong> Add <code>Weight</code> and <code>CC</code>. Which model benefits more, linear regression or the network?</li>
+    <li><strong>Explain a price.</strong> The dealer asks why the model priced a car at a particular number. Which model can you explain, and does the accuracy gain justify the network?</li>
+  </ol>
+  <div class="callout"><strong>Discussion:</strong> The two models disagree by more than €1,500 on the trade-in example. What would you tell the salesperson, and how would you investigate the gap?</div>
+</section>
+
+<section class="block" id="materials">
+  <h2>6 · Materials for offline practice</h2>
+  <ul class="dl-list">
+    <li><span class="ext zip">ZIP</span><a href="../../downloads/06-neural-networks-car-prices.zip" download>Everything for Module 6</a><span class="muted small">notebook + data + slides</span></li>
+    <li><span class="ext ipynb">IPYNB</span><a href="../../downloads/06-neural-networks-car-prices/06-neural-networks-car-prices.ipynb" download>Lab notebook</a></li>
+    <li><span class="ext csv">CSV</span><a href="../../downloads/06-neural-networks-car-prices/toyota_corolla.csv" download>toyota_corolla.csv</a></li>
+    <li><span class="ext pptx">PPTX</span><a href="../../downloads/06-neural-networks-car-prices/06-neural-networks-car-prices-slides.pptx" download>Lecture slides</a></li>
+  </ul>
+  <p class="small muted">New to Jupyter? See <a href="../../setup.html">Offline setup</a>. <a href="../05-clustering-movies/index.html">← Module 5 · Clustering for Movie Recommendations</a></p>
+</section>
+</main>
+<script src="../../assets/js/data/toyota_corolla.js"></script>
+<script src="cells.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="../../assets/js/runner.js"></script>
+</body>
+</html>

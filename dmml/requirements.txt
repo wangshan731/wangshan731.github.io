@@ -1,0 +1,9 @@
+# Python packages for the offline notebooks and for rebuilding course materials
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyterlab
+# only needed by tools/build_materials.py
+nbformat
+python-pptx
